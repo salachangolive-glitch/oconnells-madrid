@@ -9,37 +9,24 @@ const HIDE_SCRIPT = `(function(){if(Date.now()>=${HIDE_FROM_MS}){var e=document.
 const VIDEO_SRC = "/videos/barca-atletico-02dic/barcelona-atletico-02-12-2026.mp4";
 const POSTER = "/videos/barca-atletico-02dic/barcelona-atletico-02-12-2026-poster.webp";
 
-/** Owner-approved EN copy (29 Nov 2026) — do not use «Clásico». */
+/** Owner-approved EN copy (29 Nov 2026) — same indexable text on / and /es; do not use «Clásico». */
 const COPY = {
-  en: {
-    headline: "FC BARCELONA vs ATLÉTICO MADRID — LIVE IN MADRID",
-    when: "Wednesday, 2 December · 9:30 PM",
-    body:
-      "Watch the big game live near Puerta del Sol. Barcelona and Atlético Madrid fans are equally welcome! Join us before, during and after the match. No reservations required. First come, first served.",
-    directions: "Get Directions",
-    videoAria:
-      "Video: FC Barcelona v Atlético Madrid, Wednesday 2 December 2026, live near Puerta del Sol",
-    posterAlt:
-      "FC Barcelona v Atlético Madrid — live near Puerta del Sol, Wednesday 2 December 2026",
-  },
-  es: {
-    headline: "FC BARCELONA vs ATLÉTICO DE MADRID — EN DIRECTO EN MADRID",
-    when: "Miércoles, 2 de diciembre · 21:30",
-    body:
-      "Vive el partido en directo junto a Puerta del Sol. Aficionados del Barça y del Atlético, todos bienvenidos. Venid antes, durante y después del partido. Sin reservas. Por orden de llegada.",
-    directions: "Cómo llegar",
-    videoAria:
-      "Vídeo: FC Barcelona–Atlético de Madrid, miércoles 2 de diciembre de 2026, en directo junto a Sol",
-    posterAlt:
-      "FC Barcelona–Atlético de Madrid en directo junto a Sol, miércoles 2 de diciembre de 2026",
-  },
+  headline: "FC BARCELONA vs ATLÉTICO MADRID — LIVE IN MADRID",
+  when: "Wednesday, 2 December · 9:30 PM",
+  body:
+    "Watch the big game live near Puerta del Sol. Barcelona and Atlético Madrid fans are equally welcome! Join us before, during and after the match. No reservations required. First come, first served.",
+  directions: "Get Directions",
+  videoAria:
+    "Video: FC Barcelona v Atlético Madrid, Wednesday 2 December 2026, live near Puerta del Sol",
+  posterAlt:
+    "FC Barcelona v Atlético Madrid — live near Puerta del Sol, Wednesday 2 December 2026",
 } as const;
 
-export function HomeBarcaAtleticoDec2Block({ locale }: { locale: "en" | "es" }) {
+export function HomeBarcaAtleticoDec2Block({ locale: _locale }: { locale: "en" | "es" }) {
   const today = madridTodayYmd(agendaBuildNow());
   if (today > SHOW_UNTIL_YMD) return null;
   if (Date.now() >= HIDE_FROM_MS) return null;
-  const c = COPY[locale];
+  const c = COPY;
   return (
     <>
       <section
