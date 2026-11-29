@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { HomeWeekendVideo2829 } from "@/components/HomeWeekendVideo2829";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { PostMatchBanner } from "@/components/PostMatchBanner";
 import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Block";
@@ -41,7 +40,7 @@ export default function EsHomePage() {
       altLangHref="/"
       cover={
         <>
-          <HomeWeekendVideo2829 locale="es" />
+          <HomeBarcaAtleticoDec2Block locale="es" />
           <VenueHero
             variant="hero"
             alt="Fachada del pub irlandés O'Connell St, Calle de Espoz y Mina 7, Madrid"
@@ -49,7 +48,6 @@ export default function EsHomePage() {
         </>
       }
     >
-      <HomeBarcaAtleticoDec2Block locale="es" />
       <PostMatchBanner locale="es" />
       <RugbyFinalsWeekendBanner locale="es" />
       <HomeBayernBasketDec15Block locale="es" />
