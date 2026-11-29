@@ -153,6 +153,7 @@ export function visitingFansNewsJsonLd(opts: {
             addressCountry: "ES",
           },
         },
+        organizer: org,
       },
     ],
   };

@@ -133,6 +133,7 @@ function jsonLd(d: MatchArticleData, l: MatchLocale) {
             name: d.venue,
             address: { "@type": "PostalAddress", addressLocality: d.venueLocality ?? "Madrid", addressCountry: "ES" },
           },
+          organizer: org,
         },
       },
     ],
