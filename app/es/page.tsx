@@ -2,7 +2,6 @@ import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Block";
 import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
-import { RugbyFinalsWeekendBanner } from "@/components/RugbyFinalsWeekendBanner";
 import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNotice";
 import { HomeComingUp } from "@/components/HomeComingUp";
 import { FixtureStrip } from "@/components/FixtureStrip";
@@ -46,7 +45,6 @@ export default function EsHomePage() {
         </>
       }
     >
-      <RugbyFinalsWeekendBanner locale="es" />
       <HomeBayernBasketDec15Block locale="es" />
       <header className="mb-8 max-w-2xl text-center sm:mx-auto">
         <h1 className="font-serif text-2xl font-bold leading-snug text-cream sm:text-3xl lg:text-4xl">
