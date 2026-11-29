@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { HomeWeekendVideo2829 } from "@/components/HomeWeekendVideo2829";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { PostMatchBanner } from "@/components/PostMatchBanner";
 import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Block";
@@ -40,12 +39,11 @@ export default function HomePage() {
       altLangHref="/es"
       cover={
         <>
-          <HomeWeekendVideo2829 locale="en" />
+          <HomeBarcaAtleticoDec2Block locale="en" />
           <VenueHero variant="hero" />
         </>
       }
     >
-      <HomeBarcaAtleticoDec2Block locale="en" />
       <PostMatchBanner locale="en" />
       <RugbyFinalsWeekendBanner locale="en" />
       <HomeBayernBasketDec15Block locale="en" />
