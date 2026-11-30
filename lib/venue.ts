@@ -77,6 +77,27 @@ export const HOURS = {
 } as const;
 
 /**
+ * Confirmed one-day opening exceptions (owner / DG). venueHoursForNight uses
+ * these so the agenda lists events after the exceptional open, and still hides
+ * anything that starts before it. Do not invent dates or times here.
+ */
+export const HOURS_EXCEPTIONS: Record<
+  string,
+  { open: string; close: string; source: string }
+> = {
+  "2026-11-08": {
+    open: "12:00",
+    close: "03:00",
+    source: "Owner via DG, 5 Nov 2026 19:17 — one-day exception only; habitual Sunday stays 14:00",
+  },
+  "2026-11-28": {
+    open: "14:00",
+    close: "03:30",
+    source: "Owner/DG 25 Nov 2026 19:10 — one-day exception only; habitual Saturday stays 15:00",
+  },
+};
+
+/**
  * Public-safe facts for copy & JSON-LD.
  * INTERNAL (never on page): no terrace; no habitual live music; not an official
  * club/league partner; Thursday is commercially prioritised for the international crowd.

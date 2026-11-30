@@ -25,7 +25,7 @@
  * Finished = kickoff + SPORT_DURATION_MIN for the sport (see table below).
  */
 
-import { HOURS } from "./venue";
+import { HOURS, HOURS_EXCEPTIONS } from "./venue";
 
 export type Fixture = {
   id: string;
@@ -68,6 +68,13 @@ export type Fixture = {
    * listed until the venue closes that night (no invented end time shown).
    */
   pubEvent?: boolean;
+  /**
+   * When false, the kick-off stays on file but the row is not listed as a
+   * live screening (What's On, home strip, Event JSON-LD). Use when kick-off
+   * is at habitual opening and we must not promise "come at opening / live
+   * on our screens" (P1 29 Nov 2026: door closed at Sunday 14:00).
+   */
+  listAsLiveScreening?: boolean;
 };
 
 /**
@@ -475,7 +482,7 @@ export const FIXTURES: Fixture[] = [
   // MotoGP Valencia (season finale), Circuit Ricardo Tormo: https://www.motogp.com/en/news/2026/11/25/time-schedule-motul-grand-prix-of-valencia/1268060
   // (local time UTC+1 = Madrid; read 2026-11-27). Sat 28 doors 14:00 (exception), Sun doors 14:00 = race start.
   { id: "2026-11-28-valencia-gp-sprint", competition: "MotoGP", homeTeam: "Valencia Grand Prix", awayTeam: "", title: { en: "Valencia Grand Prix – Tissot Sprint", es: "Gran Premio de la Comunitat Valenciana – Tissot Sprint" }, date: "2026-11-28", kickoffMadrid: "15:00", note: "Season finale, Ricardo Tormo; motogp.com time schedule Sat 28 Nov 15:00 UTC+1 = 15:00 CET (read 2026-11-27); channel not named; LIVE: owner order 26 Nov 2026 11:13; DG 27 Nov", line: { en: "MotoGP Tissot Sprint from Valencia on Saturday at 15:00: live on our screens near Sol.", es: "Tissot Sprint de MotoGP en Valencia el sábado a las 15:00: en directo en nuestras pantallas junto a Sol." } },
-  { id: "2026-11-29-valencia-gp-race", competition: "MotoGP", homeTeam: "Valencia Grand Prix", awayTeam: "", title: { en: "Valencia Grand Prix – MotoGP race", es: "Gran Premio de la Comunitat Valenciana – carrera de MotoGP" }, date: "2026-11-29", kickoffMadrid: "14:00", note: "Season finale, Ricardo Tormo; motogp.com time schedule Sun 29 Nov 14:00 UTC+1 = 14:00 CET (read 2026-11-27); channel not named; Sun doors 14:00 = race start; LIVE: owner order 26 Nov 2026 11:13; DG 27 Nov", line: { en: "MotoGP season finale in Valencia on Sunday at 14:00: we open at 14:00, live on our screens near Sol.", es: "Última carrera de MotoGP en Valencia el domingo a las 14:00: abrimos a las 14:00, en directo en nuestras pantallas junto a Sol." } },
+  { id: "2026-11-29-valencia-gp-race", competition: "MotoGP", homeTeam: "Valencia Grand Prix", awayTeam: "", title: { en: "Valencia Grand Prix – MotoGP race", es: "Gran Premio de la Comunitat Valenciana – carrera de MotoGP" }, date: "2026-11-29", kickoffMadrid: "14:00", listAsLiveScreening: false, note: "Season finale, Ricardo Tormo; motogp.com time schedule Sun 29 Nov 14:00 UTC+1 = 14:00 CET (read 2026-11-27); channel not named. P1 30 Nov 2026: not listed as a live screening — a customer found the door closed at 14:00 on Sun 29 Nov (habitual Sunday open). Kick-off kept on file.", line: { en: "MotoGP season finale in Valencia was on Sunday at 14:00, at Sunday opening. We do not list a live screening at the door at that hour.", es: "La última carrera de MotoGP en Valencia fue el domingo a las 14:00, a la hora de apertura dominical. No la anunciamos como emisión en directo en la puerta a esa hora." } },
   { id: "2026-11-29-qatar-gp", competition: "Formula 1", homeTeam: "Qatar Grand Prix", awayTeam: "", title: { en: "Qatar Grand Prix", es: "Gran Premio de Catar" }, date: "2026-11-29", kickoffMadrid: "17:00", note: "Lusail; formula1.com/en/racing/2026/qatar schema 'Race - Qatar Grand Prix' startDate 2026-11-29T16:00:00Z = 17:00 CET (read 2026-11-27); channel not named; LIVE: owner order 26 Nov 2026 11:13; DG order 27 Nov 09:45", line: { en: "Formula 1 Qatar Grand Prix on Sunday at 17:00: live on our screens near Sol.", es: "Gran Premio de Catar de Fórmula 1 el domingo a las 17:00: en directo en nuestras pantallas junto a Sol." } },
   { id: "2026-11-29-arsenal-mancity", competition: "Premier League", homeTeam: "Arsenal", awayTeam: "Manchester City", date: "2026-11-29", kickoffMadrid: "17:30", note: "MW12; premierleague.com API fixture 129033 (read 2026-11-17) 16:30 GMT; DAZN", channel: "DAZN", line: { en: "Arsenal v Manchester City on Sunday afternoon: Premier League at an Irish pub near Sol.", es: "Arsenal–Manchester City el domingo por la tarde: Premier League en un pub irlandés junto a Sol." } },
   { id: "2026-11-27-forest-chelsea", competition: "Premier League", homeTeam: "Nottingham Forest", awayTeam: "Chelsea", date: "2026-11-27", kickoffMadrid: "21:00", note: "MW12; premierleague.com API match 2645313 2026-11-27 20:00 GMT = 21:00 CET (read 2026-11-20); DAZN; daily rebuild step 0", channel: "DAZN", line: { en: "Nottingham Forest v Chelsea on Friday night: Premier League at an Irish pub near Sol.", es: "Nottingham Forest–Chelsea el viernes por la noche: Premier League en un pub irlandés junto a Sol." } },
@@ -560,7 +567,7 @@ export const FIXTURES: Fixture[] = [
   // FUENTES-PARTIDOS-COMPARTIDAS.md not in agencia-digital-operaciones (main / PR #15 branch);
   // verified on laliga.com match pages __NEXT_DATA__ (read 2026-11-26). Sun doors 14:00.
   { id: "2026-12-06-atletico-betis", competition: "LaLiga", homeTeam: "Atlético Madrid", awayTeam: "Real Betis", date: "2026-12-06", kickoffMadrid: "21:00", note: "J15, Riyadh Air Metropolitano; laliga.com 2026-12-06T20:00:00+00:00 = 21:00 CET (read 2026-11-26); https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-real-betis-15; channel not named; DG order 26 Nov 2026", line: { en: "Betis fans travelling up from Sevilla: meet near Sol before the Metropolitano and come back after the final whistle.", es: "Béticos que suben desde Sevilla: quedad junto a Sol antes del Metropolitano y volved después del pitido final." } },
-  { id: "2026-12-13-atletico-valencia", competition: "LaLiga", homeTeam: "Atlético Madrid", awayTeam: "Valencia", date: "2026-12-13", kickoffMadrid: "14:00", note: "J16, Riyadh Air Metropolitano; laliga.com 2026-12-13T13:00:00+00:00 = 14:00 CET (read 2026-11-26); https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16; channel not named; DG order 26 Nov 2026; Sun doors 14:00 = kick-off", line: { en: "Atlético v Valencia on Sunday at 14:00: we open at 14:00, so come at opening.", es: "Atlético–Valencia el domingo a las 14:00: abrimos a las 14:00, así que venid a la apertura." } },
+  { id: "2026-12-13-atletico-valencia", competition: "LaLiga", homeTeam: "Atlético Madrid", awayTeam: "Valencia", date: "2026-12-13", kickoffMadrid: "14:00", listAsLiveScreening: false, note: "J16, Riyadh Air Metropolitano; laliga.com 2026-12-13T13:00:00+00:00 = 14:00 CET (read 2026-11-26); https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-atletico-de-madrid-valencia-cf-16; channel not named. P1 30 Nov 2026: not listed as a live screening at 14:00 (habitual Sunday open) after the door was closed at 14:00 on Sun 29 Nov; pending DG if a live screening at opening is confirmed. Kick-off kept on file.", line: { en: "Atlético v Valencia on Sunday at 14:00, at Sunday opening: come after we open for the second half or the post-match.", es: "Atlético–Valencia el domingo a las 14:00, a la hora de apertura dominical: pasa después de abrir a ver el segundo tiempo o el post-partido." } },
   { id: "2026-12-13-realmadrid-osasuna", competition: "LaLiga", homeTeam: "Real Madrid", awayTeam: "Osasuna", date: "2026-12-13", kickoffMadrid: "21:00", note: "J16, Bernabéu; laliga.com 2026-12-13T20:00:00+00:00 = 21:00 CET (read 2026-11-26); https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-real-madrid-ca-osasuna-16; channel not named; DG order 26 Nov 2026", line: { en: "Real Madrid v Osasuna on Sunday night: LaLiga live at an Irish pub near Sol.", es: "Real Madrid–Osasuna el domingo por la noche: LaLiga en directo en un pub irlandés junto a Sol." } },
   { id: "2026-11-29-sunderland-spurs", competition: "Premier League", homeTeam: "Sunderland", awayTeam: "Tottenham Hotspur", date: "2026-11-29", kickoffMadrid: "15:05", note: "MW12; premierleague.com API match 2645314 2026-11-29 14:05:00 = 15:05 CET (read 2026-11-22); https://www.premierleague.com/en/match/2645314; channel not named; Confirmed broadcast: owner order 20 Nov 2026 14:42 (all football leagues); weekly check 23–29 Nov", line: { en: "Sunderland v Tottenham Hotspur on Sunday afternoon: Premier League live at an Irish pub near Sol.", es: "Sunderland–Tottenham Hotspur el domingo por la tarde: Premier League en directo en un pub irlandés junto a Sol." } },
   // Weekly audit 2026-10-18 ~09:40 Madrid (DG order: week Mon 19 – Sun 25 Oct, owner rule: every
@@ -764,6 +771,7 @@ export function isConfirmedFixture(f: Fixture): boolean {
   return Boolean(
     f.kickoffMadrid &&
       /^\d{2}:\d{2}$/.test(f.kickoffMadrid) &&
+      f.listAsLiveScreening !== false &&
       isWithinVenueHours(f),
   );
 }
@@ -778,8 +786,10 @@ function hhmmToMin(t: string): number {
   return h * 60 + m;
 }
 
-/** Opening hours (lib/venue.ts HOURS) for the night that starts on `nightYmd`. */
+/** Opening hours (lib/venue.ts HOURS, or a confirmed one-day exception) for the night that starts on `nightYmd`. */
 export function venueHoursForNight(nightYmd: string): { open: string; close: string } {
+  const exceptional = HOURS_EXCEPTIONS[nightYmd];
+  if (exceptional) return { open: exceptional.open, close: exceptional.close };
   const dow = new Date(`${nightYmd}T12:00:00Z`).getUTCDay(); // 0 = Sunday
   if (dow === 0) return HOURS.sun;
   if (dow >= 1 && dow <= 4) return HOURS.monThu;
@@ -899,6 +909,7 @@ const COMPETITION_SPORT: Record<string, Sport> = {
   "MLB World Series": "baseball",
   NHL: "hockey",
   "Formula 1": "f1",
+  MotoGP: "f1",
   "ATP Finals": "tennis",
   UFC: "combat",
   Boxing: "combat",
