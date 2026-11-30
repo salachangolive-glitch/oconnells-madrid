@@ -139,10 +139,10 @@ export default function WhatsOnPage() {
           </a>
         </p>
       ) : null}
-      {/* Atlético v Valencia 14:00 is at Sunday opening: not listed as a live screening (P1 30 Nov 2026). Real Madrid v Osasuna 21:00 is the live screening. LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. */}
+      {/* Atlético v Valencia 14:00 + Real Madrid v Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Sunday doors 14:00 (owner via DG 30 Nov 2026 12:37) = Atlético kick-off. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga, Sunday 13 December:</strong> Real Madrid v Osasuna at 21:00 (Bernabéu), live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. Atlético de Madrid v Valencia kicks off at 14:00, at Sunday opening: come after we open for the second half or the post-match.{" "}
+          <strong className="text-cream">LaLiga double, Sunday 13 December:</strong> Atlético de Madrid v Valencia at 14:00 (Riyadh Air Metropolitano) and Real Madrid v Osasuna at 21:00 (Bernabéu), both live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. On Sundays we open at 14:00, the same time as the Atlético kick-off, so come at opening.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"

@@ -50,30 +50,32 @@ export const GBP_GEO = { latitude: 40.4157515, longitude: -3.7022636 } as const;
 export const NEIGHBOURHOOD = "near Puerta del Sol";
 
 /**
- * Opening hours — aligned with GBP live card (re-verified 2026-10-02).
- * Mon–Thu 18:00–03:00; Fri 16:00–03:30; Sat 15:00–03:30; Sun 14:00–03:00 (Madrid local).
- * Sat 15:00 / Sun 14:00 opening confirmed by owner via DG, 2026-10-24 23:53.
+ * Opening hours (Madrid local). Sat and Sun open at 14:00 — owner via DG,
+ * 2026-11-30 12:37. Close unchanged: Sat 03:30, Sun 03:00.
+ * Mon–Thu 18:00–03:00; Fri 16:00–03:30; Sat 14:00–03:30; Sun 14:00–03:00.
+ * Supersedes Sat 15:00 (owner via DG 2026-10-24). The 2 Oct 2026 GBP card
+ * may still show Saturday 15:00 until it is updated outside this repo.
  */
 export const HOURS = {
   monThu: { open: "18:00", close: "03:00" },
   fri: { open: "16:00", close: "03:30" },
-  sat: { open: "15:00", close: "03:30" },
+  sat: { open: "14:00", close: "03:30" },
   sun: { open: "14:00", close: "03:00" },
   linesEn: [
     "Mon–Thu: 18:00–03:00",
     "Fri: 16:00–03:30",
-    "Sat: 15:00–03:30",
+    "Sat: 14:00–03:30",
     "Sun: 14:00–03:00",
   ],
   linesEs: [
     "Lun–jue: 18:00–03:00",
     "Vie: 16:00–03:30",
-    "Sáb: 15:00–03:30",
+    "Sáb: 14:00–03:30",
     "Dom: 14:00–03:00",
   ],
-  summaryEn: "Mon–Thu 18:00–03:00 · Fri 16:00–03:30 · Sat 15:00–03:30 · Sun 14:00–03:00",
-  summaryEs: "Lun–jue 18:00–03:00 · Vie 16:00–03:30 · Sáb 15:00–03:30 · Dom 14:00–03:00",
-  summaryDe: "Mo–Do 18:00–03:00 · Fr 16:00–03:30 · Sa 15:00–03:30 · So 14:00–03:00",
+  summaryEn: "Mon–Thu 18:00–03:00 · Fri 16:00–03:30 · Sat 14:00–03:30 · Sun 14:00–03:00",
+  summaryEs: "Lun–jue 18:00–03:00 · Vie 16:00–03:30 · Sáb 14:00–03:30 · Dom 14:00–03:00",
+  summaryDe: "Mo–Do 18:00–03:00 · Fr 16:00–03:30 · Sa 14:00–03:30 · So 14:00–03:00",
 } as const;
 
 /**
@@ -93,7 +95,7 @@ export const HOURS_EXCEPTIONS: Record<
   "2026-11-28": {
     open: "14:00",
     close: "03:30",
-    source: "Owner/DG 25 Nov 2026 19:10 — one-day exception only; habitual Saturday stays 15:00",
+    source: "Owner/DG 25 Nov 2026 19:10 — now redundant: habitual Saturday is also 14:00 (owner via DG 30 Nov 2026 12:37). Left in place, no effect.",
   },
 };
 

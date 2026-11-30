@@ -4,7 +4,7 @@
  * Titles here are without the brand suffix unless they already contain it.
  */
 export const SEO_SHORT: Record<string, { title?: string; description?: string }> = {
-  "/": {"title": "Irish pub and sports bar near Puerta del Sol | O'Connell St", "description": "Irish pub and sports bar near Puerta del Sol, Espoz y Mina 7. Live sport on the screens. Mon–Thu 18:00–03:00 · Fri 16:00–03:30 · Sat 15:00–03:30 · Sun 14:00–03:00."},
+  "/": {"title": "Irish pub and sports bar near Puerta del Sol | O'Connell St", "description": "Irish pub and sports bar near Puerta del Sol, Espoz y Mina 7. Live sport on the screens. Mon–Thu 18:00–03:00 · Fri 16:00–03:30 · Sat 14:00–03:30 · Sun 14:00–03:00."},
   "/about": {"title": "About O'Connell St: Irish pub near Puerta del Sol", "description": "O'Connell St is an Irish pub and sports bar near Puerta del Sol, at Espoz y Mina 7, with European football on the screens. Open every day until 03:00 or 03:30."},
   "/champions-league": {"title": "Champions League pub in Madrid, by Sol", "description": "UCL at Espoz y Mina 7 off Sol. Named ties when What's On marks Confirmed. Madrid time. GET DIRECTIONS."},
   "/tuesday-wednesday-european-nights-this-door": {"title": "European nights: this weeknight door | O'Connell St", "description": "Tue/Wed European football at Espoz y Mina 7: door unlocks 18:00 Mon–Thu. Confirmed Champions nights in Madrid time. GET DIRECTIONS."},
@@ -17,7 +17,7 @@ export const SEO_SHORT: Record<string, { title?: string; description?: string }>
   "/es/ficha-numero-siete-pin-maps-oconnell-esta-puerta": {"title": "Número 7: pin O'Connell St en Maps", "description": "Espoz y Mina 7: usa el pin de O'Connell St para el fútbol en esta puerta. CID en ficha. Confirmados en la Agenda."},
   "/de": {"title": "O'Connell St Madrid: Irish Pub an der Puerta del Sol"},
   "/de/oktoberfest-madrid-sol": {"title": "Irish Pub an der Puerta del Sol", "description": "O'Connell St, Calle de Espoz y Mina 7, gleich an der Puerta del Sol: Irish Pub mit Live-Sport. Die aktuelle Übersicht steht auf der deutschen Startseite."},
-  "/es": {"title": "Pub irlandés y bar deportivo junto a Sol | O'Connell St", "description": "Pub irlandés y bar deportivo junto a Puerta del Sol, Espoz y Mina 7. Deporte en directo. Lun–jue 18:00–03:00 · vie 16:00–03:30 · sáb 15:00–03:30 · dom 14:00–03:00."},
+  "/es": {"title": "Pub irlandés y bar deportivo junto a Sol | O'Connell St", "description": "Pub irlandés y bar deportivo junto a Puerta del Sol, Espoz y Mina 7. Deporte en directo. Lun–jue 18:00–03:00 · vie 16:00–03:30 · sáb 14:00–03:30 · dom 14:00–03:00."},
   "/es/about": {"title": "Sobre O'Connell St: pub irlandés cerca de Puerta del Sol", "description": "O'Connell St es un pub irlandés y bar deportivo cerca de Puerta del Sol, en Espoz y Mina 7, con fútbol europeo. Abierto a diario hasta las 03:00 o 03:30."},
   "/es/champions-league": {"title": "Ver la Champions en Madrid, junto a Sol", "description": "Champions en Espoz y Mina 7 junto a Sol. Cruces nombrados si la Agenda marca Confirmado. CÓMO LLEGAR."},
   "/es/noches-europeas-martes-miercoles-esta-puerta": {"title": "Noches europeas entre semana, esta puerta | O'Connell St", "description": "Fútbol europeo mar/mié en Espoz y Mina 7: abre 18:00 lun–jue. Champions confirmada en hora de Madrid. CÓMO LLEGAR."},

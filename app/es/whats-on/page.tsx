@@ -147,10 +147,10 @@ export default function EsWhatsOnPage() {
           </a>
         </p>
       ) : null}
-      {/* Atlético–Valencia 14:00 coincide con la apertura dominical: no se anuncia como emisión en directo (P1 30 nov 2026). Real Madrid–Osasuna 21:00 sí. LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. */}
+      {/* Atlético–Valencia 14:00 + Real Madrid–Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Apertura dominical 14:00 (dueño vía DG 30 nov 2026 12:37) = saque del Atlético. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga, domingo 13 de diciembre:</strong> Real Madrid–Osasuna a las 21:00 (Bernabéu), en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Atlético de Madrid–Valencia saca a las 14:00, a la hora de apertura dominical: pasa después de abrir a ver el segundo tiempo o el post-partido.{" "}
+          <strong className="text-cream">Doble de LaLiga, domingo 13 de diciembre:</strong> Atlético de Madrid–Valencia a las 14:00 (Riyadh Air Metropolitano) y Real Madrid–Osasuna a las 21:00 (Bernabéu), los dos en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos a las 14:00, la misma hora del saque del Atlético, así que venid a la apertura.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
