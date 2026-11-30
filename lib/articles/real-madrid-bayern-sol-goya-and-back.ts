@@ -97,6 +97,7 @@ export const BAYERN_SOL_GOYA_AND_BACK = {
         { href: "/news/movistar-arena-bayern-fans-bar", label: "Movistar Arena Bayern Fans Bar — Real Madrid v Bayern, 15 Dec" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Opening hours and location" },
+        { href: "/news/real-madrid-bayern-match-day-timing-sol", label: "Match-day timing plan from Sol" },
         { href: "/de/real-madrid-bayern-hin-und-zurueck-sol-goya", label: "Hin und zurück: Sol – Goya (Deutsch)" },
       ],
       other: {
@@ -161,6 +162,7 @@ export const BAYERN_SOL_GOYA_AND_BACK = {
         { href: "/de/real-madrid-bayern-basketball-treffpunkt-sol", label: "Bayern Fans Madrid Treffpunkt — Real Madrid–Bayern, 15. Dez." },
         { href: "/de", label: "O'Connell St auf Deutsch" },
         { href: "/whats-on", label: "What's On (Englisch)" },
+        { href: "/de/real-madrid-bayern-spieltag-zeitplan-sol", label: "Spieltag-Zeitplan ab Sol" },
         { href: "/news/real-madrid-bayern-sol-goya-and-back", label: "Sol to Goya and back (English)" },
       ],
       other: {

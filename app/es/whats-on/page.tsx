@@ -180,6 +180,14 @@ export default function EsWhatsOnPage() {
           <Link href="/de/real-madrid-bayern-hin-und-zurueck-sol-goya" hrefLang="de" className="text-gold underline">
             Hin und zurück: Sol – Goya (alemán)
           </Link>
+          {" · "}
+          <Link href="/news/real-madrid-bayern-match-day-timing-sol" hrefLang="en" className="text-gold underline">
+            Horario del día de partido desde Sol (inglés)
+          </Link>
+          {" · "}
+          <Link href="/de/real-madrid-bayern-spieltag-zeitplan-sol" hrefLang="de" className="text-gold underline">
+            Spieltag-Zeitplan ab Sol (alemán)
+          </Link>
         </p>
       ) : null}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-25" ? (

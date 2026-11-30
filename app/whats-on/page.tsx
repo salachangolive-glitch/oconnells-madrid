@@ -172,6 +172,14 @@ export default function WhatsOnPage() {
           <Link href="/de/real-madrid-bayern-hin-und-zurueck-sol-goya" hrefLang="de" className="text-gold underline">
             Hin und zurück: Sol – Goya (Deutsch)
           </Link>
+          {" · "}
+          <Link href="/news/real-madrid-bayern-match-day-timing-sol" className="text-gold underline">
+            Match-day timing plan from Sol
+          </Link>
+          {" · "}
+          <Link href="/de/real-madrid-bayern-spieltag-zeitplan-sol" hrefLang="de" className="text-gold underline">
+            Spieltag-Zeitplan ab Sol (Deutsch)
+          </Link>
         </p>
       ) : null}
       {/* Atlético v Viking FK, UCL MD5 (owner 25 Nov 08:00 — Champions lead before EuroLeague and rugby). */}

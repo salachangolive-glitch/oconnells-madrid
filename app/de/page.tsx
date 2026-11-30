@@ -26,6 +26,11 @@ const DE_UPCOMING: DeItem[] = [
     title: "Real Madrid–Bayern: Von Sol zur Movistar Arena und zurück",
     text: "Metro-Linie 2 von Sol nach Goya ohne Umstieg, zurück Richtung Cuatro Caminos — Treffpunkt im O'Connell St vor und nach dem Spiel, Di 15. Dez. bis 03:00 Uhr.",
   },
+  {
+    href: "/de/real-madrid-bayern-spieltag-zeitplan-sol",
+    title: "Real Madrid–Bayern Spieltag: Zeitplan ab Sol",
+    text: "Ab 18:00 Uhr Treffpunkt im O'Connell St, rechtzeitig los zur Movistar Arena (Anpfiff 20:45 Uhr), nach dem Spiel zurück bis 03:00 Uhr.",
+  },
 ];
 
 export const metadata = buildMetadata({

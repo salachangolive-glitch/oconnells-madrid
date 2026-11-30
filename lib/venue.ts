@@ -158,6 +158,7 @@ export const EN_PATHS = [
   "/news/france-south-africa-rugby-final-sunday-sol",
   "/news/scotland-argentina-rugby-sunday-sol",
   "/news/real-madrid-bayern-sol-goya-and-back",
+  "/news/real-madrid-bayern-match-day-timing-sol",
   "/news/czechia-spain-thursday-night-sol",
   "/news/england-croatia-thursday-night-sol",
   "/news/germany-netherlands-monday-night-sol",
@@ -281,6 +282,7 @@ export const DE_PATHS = [
   "/de",
   "/de/real-madrid-bayern-basketball-treffpunkt-sol",
   "/de/real-madrid-bayern-hin-und-zurueck-sol-goya",
+  "/de/real-madrid-bayern-spieltag-zeitplan-sol",
 ] as const;
 
 export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS] as const;
@@ -401,6 +403,10 @@ export const HREFLANG_GROUPS: Record<
   "/news/real-madrid-bayern-sol-goya-and-back": {
     en: "/news/real-madrid-bayern-sol-goya-and-back",
     de: "/de/real-madrid-bayern-hin-und-zurueck-sol-goya",
+  },
+  "/news/real-madrid-bayern-match-day-timing-sol": {
+    en: "/news/real-madrid-bayern-match-day-timing-sol",
+    de: "/de/real-madrid-bayern-spieltag-zeitplan-sol",
   },
 };
 
