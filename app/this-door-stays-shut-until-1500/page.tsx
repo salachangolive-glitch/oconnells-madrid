@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo";
 import { ADDRESS } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "This door stays shut until 15:00 — O'Connell's, Espoz y Mina 7",
+  title: "This door stays shut until 14:00 — O'Connell's, Espoz y Mina 7",
   description:
-    "O'Connell's is the later lock on Espoz y Mina 7: Saturday from 15:00. Meetup 18:00–19:00 after we open. Four Corner Sunday 14:00 with sports screens. Maps for all four bars.",
+    "O'Connell's is the later lock on Espoz y Mina 7: Saturday from 14:00. Meetup 18:00–19:00 after we open. Four Corner Sunday 14:00 with sports screens. Maps for all four bars.",
   path: PATHS.laterDoorEn,
 });
 
@@ -19,18 +19,18 @@ export default function LaterDoorPage() {
     <PageShell locale="en" altLangHref={PATHS.laterDoorEs}>
       <PageHero
         eyebrow="Past event · Saturday 7 November 2026 · red facade, gold lettering"
-        title="This door stays shut until 15:00"
-        lead="On Saturday this pub still opens at 15:00. Saturday 7 November 2026 had no NFL kickoff. Independent Irish room on Espoz y Mina 7."
+        title="This door stays shut until 14:00"
+        lead="On Saturday this pub opens at 14:00. Saturday 7 November 2026 had no NFL kickoff. Independent Irish room on Espoz y Mina 7."
       />
       <PastEventNotice locale="en" />
 
       <Section title="The later lock on this street" featured>
         <p>
           {ADDRESS.full}. Same street as Dubliners, later door. They are already
-          pouring from 12:00. We are the red facade with green trim: 15:00 until
+          pouring from 12:00. We are the red facade with green trim: 14:00 until
           03:30. If you want kitchen and a terrace first, that is
           O&apos;Reilly&apos;s at Pasaje de Matheu 4 from 11:30 — then walk round
-          to this lettering after three.
+          to this lettering after two.
         </p>
         <p>
           There was no NFL kickoff on Saturday 7 November. Valencia vs
@@ -40,8 +40,8 @@ export default function LaterDoorPage() {
 
       <Section title="Meetup after the lock turns">
         <p>
-          The 18:00–19:00 meetup is not a closed-door appointment. It is three
-          hours after we open: O&apos;Connell&apos;s, Dubliners on this street,
+          The 18:00–19:00 meetup is not a closed-door appointment. It is after
+          we open at 14:00: O&apos;Connell&apos;s, Dubliners on this street,
           O&apos;Reilly&apos;s around the corner. Four Corner on Calle de la
           Victoria 6 is not in tonight&apos;s window.
         </p>

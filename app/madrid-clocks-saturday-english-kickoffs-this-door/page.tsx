@@ -10,7 +10,7 @@ import { ADDRESS, HOURS } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Saturday English kick-offs: Madrid clocks | O'Connell St",
   description:
-    "UK Saturday kick-offs at Espoz y Mina 7: Madrid is one hour ahead. What's On is already Madrid time. Saturday open 15:00. GET DIRECTIONS.",
+    "UK Saturday kick-offs at Espoz y Mina 7: Madrid is one hour ahead. What's On is already Madrid time. Saturday open 14:00. GET DIRECTIONS.",
   path: SATURDAY_CLOCK_PATHS.en,
 });
 
@@ -43,7 +43,7 @@ export default function SaturdayEnglishMadridClocksPage() {
           column. Do not add a second hour on top of it.
         </p>
       </Section>
-      <Section title="This Saturday door unlocks at 15:00">
+      <Section title="This Saturday door unlocks at 14:00">
         <p>
           Saturday here is {HOURS.sat.open}–{HOURS.sat.close} — the published
           Saturday line, not a new hour. A 12:30 UK / 13:30 Madrid kickoff
