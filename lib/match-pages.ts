@@ -62,6 +62,8 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/de/real-madrid-bayern-hin-und-zurueck-sol-goya", null, "2026-12-15T20:45:00+01:00"),
   ...pair("/news/real-madrid-bayern-match-day-timing-sol", null, "2026-12-15T20:45:00+01:00"),
   ...pair("/de/real-madrid-bayern-spieltag-zeitplan-sol", null, "2026-12-15T20:45:00+01:00"),
+  ...pair("/news/lask-fans-madrid-meeting-point-sol", null, "2027-01-19T21:00:00+01:00"),
+  ...pair("/de/real-madrid-lask-treffpunkt-sol", null, "2027-01-19T21:00:00+01:00"),
   // Visiting-fans match guides (lib/fan-campaign-three-bars.ts eventDay + kickoff).
   ...pair("/news/psv-fans-three-bars-sol", "/news/psv-fans-drie-bars-sol", "2026-11-24T21:00:00+01:00"),
   ...pair("/news/viking-fans-three-bars-sol", "/news/viking-fans-tre-barer-sol", "2026-11-25T21:00:00+01:00"),

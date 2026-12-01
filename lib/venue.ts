@@ -200,6 +200,7 @@ export const EN_PATHS = [
   "/news/zalgiris-fans-trys-barai-sol",
   "/news/real-madrid-psv-tuesday-night-sol",
   "/news/movistar-arena-bayern-fans-bar",
+  "/news/lask-fans-madrid-meeting-point-sol",
   "/news/real-madrid-zalgiris-wednesday-night-sol",
   "/news/after-real-madrid-zalgiris-goya-to-sol",
   "/news/atletico-viking-wednesday-night-sol",
@@ -303,6 +304,7 @@ export const ES_PATHS = [
 
 export const DE_PATHS = [
   "/de",
+  "/de/real-madrid-lask-treffpunkt-sol",
   "/de/real-madrid-bayern-basketball-treffpunkt-sol",
   "/de/real-madrid-bayern-hin-und-zurueck-sol-goya",
   "/de/real-madrid-bayern-spieltag-zeitplan-sol",
@@ -418,6 +420,10 @@ export const HREFLANG_GROUPS: Record<
   "/news/zalgiris-fans-three-bars-sol": {
     en: "/news/zalgiris-fans-three-bars-sol",
     lt: "/news/zalgiris-fans-trys-barai-sol",
+  },
+  "/news/lask-fans-madrid-meeting-point-sol": {
+    en: "/news/lask-fans-madrid-meeting-point-sol",
+    de: "/de/real-madrid-lask-treffpunkt-sol",
   },
   "/news/movistar-arena-bayern-fans-bar": {
     en: "/news/movistar-arena-bayern-fans-bar",
