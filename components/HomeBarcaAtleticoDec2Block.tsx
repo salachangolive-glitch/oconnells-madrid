@@ -1,9 +1,10 @@
 import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
+import { BARCA_ATLETI_HIDE_MS } from "@/lib/home-champions-dec7-13";
 import { GBP_MAPS_CID_URL } from "@/lib/venue";
 
-/** Owner 26 Nov 2026 00:30 Madrid — hide from Thu 3 Dec 00:00 (Europe/Madrid). */
+/** LaLiga Wed 2 Dec 21:30 — hero until 23:30 Madrid (after the match). */
 const SHOW_UNTIL_YMD = "2026-12-02";
-const HIDE_FROM_MS = Date.parse("2026-12-03T00:00:00+01:00");
+const HIDE_FROM_MS = BARCA_ATLETI_HIDE_MS;
 const HIDE_SCRIPT = `(function(){if(Date.now()>=${HIDE_FROM_MS}){var e=document.querySelectorAll("[data-home-barca-atleti='2026-12-02']");for(var i=0;i<e.length;i++){var v=e[i].querySelector("video");if(v){v.pause();}e[i].style.display="none";e[i].setAttribute("hidden","")}}})();`;
 
 const VIDEO_SRC = "/videos/barca-atletico-02dic/barcelona-atletico-02-12-2026.mp4";

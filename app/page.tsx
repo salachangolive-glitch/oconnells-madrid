@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Block";
+import { HomeChampionsLeagueDec712Block } from "@/components/HomeChampionsLeagueDec712Block";
 import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
 import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNotice";
 import { HomeComingUp } from "@/components/HomeComingUp";
@@ -37,6 +38,7 @@ export default function HomePage() {
       cover={
         <>
           <HomeBarcaAtleticoDec2Block locale="en" />
+          <HomeChampionsLeagueDec712Block locale="en" />
           <VenueHero variant="hero" />
         </>
       }

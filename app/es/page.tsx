@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Block";
+import { HomeChampionsLeagueDec712Block } from "@/components/HomeChampionsLeagueDec712Block";
 import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
 import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNotice";
 import { HomeComingUp } from "@/components/HomeComingUp";
@@ -38,6 +39,7 @@ export default function EsHomePage() {
       cover={
         <>
           <HomeBarcaAtleticoDec2Block locale="es" />
+          <HomeChampionsLeagueDec712Block locale="es" />
           <VenueHero
             variant="hero"
             alt="Fachada del pub irlandés O'Connell St, Calle de Espoz y Mina 7, Madrid"
