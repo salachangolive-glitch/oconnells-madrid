@@ -26,6 +26,12 @@ export type MatchCopy = {
   sections: { title: string; paras?: string[]; list?: string[]; note?: string; extra?: { lang: string; text: string } }[];
   links: { href: string; label: string }[];
   more: string;
+  /** Optional follow-on fixtures after a past (or soon-past) match article. */
+  whatsOnNext?: {
+    title: string;
+    paras: string[];
+    links: { href: string; label: string }[];
+  };
   find: string;
   dir: string;
   other: { href: string; label: string; lang: string };
@@ -215,6 +221,22 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
         </Section>
       ))}
       {data.pastEvent ? <PastEventNotice locale={locale} /> : null}
+      {c.whatsOnNext ? (
+        <Section title={c.whatsOnNext.title}>
+          {c.whatsOnNext.paras.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+          <ul className="space-y-1">
+            {c.whatsOnNext.links.map((x) => (
+              <li key={x.href}>
+                <Link href={x.href} className="text-cream underline">
+                  {x.label} →
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
       <Section title={c.find}>
         <p>
           {ADDRESS.full} ·{" "}

@@ -1,5 +1,6 @@
 import type { MatchArticleData } from "@/components/MatchNewsArticle";
 import { ADDRESS } from "@/lib/venue";
+import { WHATS_ON_NEXT } from "@/lib/whats-on-next";
 
 const CRTM_L10_AVISO =
   "https://crtm.es/comunicacion/actualidad-del-servicio/avisos/19032026-alternativas-de-transporte-suspension-l10-metro-cuzco-nuevos-ministerios/";
@@ -84,6 +85,7 @@ export const RM_PSV_TUESDAY: MatchArticleData = {
         { href: "/whats-on", label: "What's On — Real Madrid v PSV listed" },
         { href: "/location", label: "Opening hours and location" },
       ],
+      whatsOnNext: WHATS_ON_NEXT.en,
       other: {
         href: "/es/noticias/real-madrid-psv-martes-sol",
         label: "Leer en español",
@@ -135,6 +137,7 @@ export const RM_PSV_TUESDAY: MatchArticleData = {
         { href: "/es/whats-on", label: "Agenda — Real Madrid–PSV" },
         { href: "/es/location", label: "Horario y ubicación" },
       ],
+      whatsOnNext: WHATS_ON_NEXT.es,
       other: {
         href: "/news/real-madrid-psv-tuesday-night-sol",
         label: "Read in English",

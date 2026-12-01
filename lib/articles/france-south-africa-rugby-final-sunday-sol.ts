@@ -1,5 +1,6 @@
 import type { MatchArticleData } from "@/components/MatchNewsArticle";
 import { OWNER_PHOTOS_17NOV } from "@/lib/owner-photos-17nov";
+import { WHATS_ON_NEXT } from "@/lib/whats-on-next";
 
 /**
  * France v South Africa — Nations Championship Final, Sun 29 Nov 2026 17:40 Madrid.
@@ -79,6 +80,7 @@ export const FRANCE_SOUTH_AFRICA_RUGBY_FINAL: MatchArticleData = {
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Opening hours" },
       ],
+      whatsOnNext: WHATS_ON_NEXT.en,
       other: {
         href: "/es/noticias/final-rugby-francia-sudafrica-domingo-sol",
         label: "Leer en español",
@@ -138,6 +140,7 @@ export const FRANCE_SOUTH_AFRICA_RUGBY_FINAL: MatchArticleData = {
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Horario" },
       ],
+      whatsOnNext: WHATS_ON_NEXT.es,
       other: {
         href: "/news/france-south-africa-rugby-final-sunday-sol",
         label: "Read in English",
