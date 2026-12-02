@@ -119,13 +119,13 @@ export const HOME_COMING_UP: ComingUpItem[] = [
       href: "/whats-on",
       label: "Real Madrid v Valencia Basket · Thu 17 Dec",
       detail:
-        "EuroLeague, Thursday 17 December, 19:45 (Movistar Arena). Meeting point before and after — live on our screens near Sol.",
+        "EuroLeague, Thursday 17 December, 20:45 (Movistar Arena). Meeting point before and after — live on our screens near Sol.",
     },
     es: {
       href: "/es/whats-on",
       label: "Real Madrid–Valencia Basket · jue 17 dic",
       detail:
-        "Euroliga, jueves 17 de diciembre, 19:45 (Movistar Arena). Punto de encuentro antes y después — en directo en nuestras pantallas junto a Sol.",
+        "Euroliga, jueves 17 de diciembre, 20:45 (Movistar Arena). Punto de encuentro antes y después — en directo en nuestras pantallas junto a Sol.",
     },
   },
   {

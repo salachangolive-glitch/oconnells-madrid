@@ -9,12 +9,12 @@ const HIDE_SCRIPT = `(function(){var t=Date.now(),on=t<${HIDE_FROM_MS};var e=doc
 
 const COPY = {
   en: {
-    title: "Real Madrid v Valencia Basket · Thu 17 Dec · 19:45 · Movistar Arena",
+    title: "Real Madrid v Valencia Basket · Thu 17 Dec · 20:45 · Movistar Arena",
     line: "EuroLeague — meeting point before and after the game, and live on our screens near Sol.",
     route: "Get directions",
   },
   es: {
-    title: "Real Madrid–Valencia Basket · jue 17 dic · 19:45 · Movistar Arena",
+    title: "Real Madrid–Valencia Basket · jue 17 dic · 20:45 · Movistar Arena",
     line: "Euroliga — punto de encuentro antes y después, y en directo en nuestras pantallas junto a Sol.",
     route: "Cómo llegar",
   },
