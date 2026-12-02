@@ -152,6 +152,15 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
+      {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}
+      {madridTodayYmd(agendaBuildNow()) >= "2026-12-24" && madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          New Year&apos;s Eve near Sol, Thursday 31 December: a practical guide to before and after the chimes, the walk to Espoz y Mina 7 and nearby Metro stations.{" "}
+          <Link href="/news/new-years-eve-sol-practical-guide" className="text-gold underline">
+            New Year&apos;s Eve near Sol: practical guide
+          </Link>
+        </p>
+      ) : null}
       {/* Atlético v Valencia 14:00 + Real Madrid v Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Sunday doors 14:00 (owner via DG 30 Nov 2026 12:37) = Atlético kick-off. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

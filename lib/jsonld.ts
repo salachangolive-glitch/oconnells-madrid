@@ -98,6 +98,37 @@ export function barOrPubJsonLd(locale: SchemaLocale = "en") {
   };
 }
 
+/**
+ * Plain guide Article (no Event node): practical guide pages that must not claim an event
+ * at the pub (e.g. New Year's Eve logistics near Sol).
+ */
+export function guideArticleJsonLd(opts: {
+  path: string;
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified?: string;
+  inLanguage: string;
+}): Record<string, unknown> {
+  const site = getSiteUrl();
+  const url = `${site}${opts.path}`;
+  const org = { "@type": "Organization", name: SITE_NAME, url: `${site}/` };
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: opts.headline,
+    description: opts.description,
+    inLanguage: opts.inLanguage,
+    url,
+    mainEntityOfPage: url,
+    datePublished: opts.datePublished,
+    dateModified: opts.dateModified ?? opts.datePublished,
+    image: [`${site}/og.jpg`],
+    author: org,
+    publisher: org,
+  };
+}
+
 /** NewsArticle + stadium SportsEvent. No pub screening Event. */
 export function visitingFansNewsJsonLd(opts: {
   path: string;

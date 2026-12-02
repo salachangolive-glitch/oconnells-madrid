@@ -111,6 +111,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/de/real-madrid-bayern-spieltag-zeitplan-sol": "2026-12-15",
   "/news/lask-fans-madrid-meeting-point-sol": "2027-01-20",
   "/de/real-madrid-lask-treffpunkt-sol": "2027-01-20",
+  "/news/new-years-eve-sol-practical-guide": "2026-12-31",
+  "/es/noticias/nochevieja-sol-guia-practica": "2026-12-31",
   "/news/scotland-argentina-rugby-sunday-sol": "2026-11-29",
   "/es/noticias/escocia-argentina-rugby-domingo-sol": "2026-11-29",
   "/es/noticias/atletico-viking-miercoles-sol": "2026-11-25",

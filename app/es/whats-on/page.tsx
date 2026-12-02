@@ -160,6 +160,15 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       ) : null}
+      {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}
+      {madridTodayYmd(agendaBuildNow()) >= "2026-12-24" && madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          Nochevieja junto a Sol, jueves 31 de diciembre: guía práctica para antes y después de las campanadas, a pie hasta Espoz y Mina 7 y estaciones de metro cercanas.{" "}
+          <Link href="/es/noticias/nochevieja-sol-guia-practica" className="text-gold underline">
+            Nochevieja junto a Sol: guía práctica
+          </Link>
+        </p>
+      ) : null}
       {/* Atlético–Valencia 14:00 + Real Madrid–Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Apertura dominical 14:00 (dueño vía DG 30 nov 2026 12:37) = saque del Atlético. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

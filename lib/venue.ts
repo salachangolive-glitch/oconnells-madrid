@@ -211,6 +211,7 @@ export const EN_PATHS = [
   "/news/getafe-brighton-thursday-night-sol",
   "/news/real-madrid-crvena-zvezda-thursday-sol",
   "/news/real-madrid-barcelona-basketball-thursday-sol",
+  "/news/new-years-eve-sol-practical-guide",
   "/news/where-to-watch-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol",
   "/news/before-after-bernabeu-nfl-sol",
@@ -288,6 +289,7 @@ export const ES_PATHS = [
   "/es/noticias/getafe-inter-escaldes-jueves-sol",
   "/es/noticias/real-madrid-crvena-zvezda-jueves-sol",
   "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol",
+  "/es/noticias/nochevieja-sol-guia-practica",
   "/es/noticias/donde-ver-nfl-madrid-sol",
   "/es/noticias/punto-encuentro-nfl-sol",
   "/es/noticias/antes-despues-bernabeu-nfl-sol",
@@ -381,6 +383,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/real-madrid-crvena-zvezda-thursday-sol": "/es/noticias/real-madrid-crvena-zvezda-jueves-sol",
   "/news/real-madrid-barcelona-basketball-thursday-sol":
     "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol",
+  "/news/new-years-eve-sol-practical-guide": "/es/noticias/nochevieja-sol-guia-practica",
   "/news/where-to-watch-nfl-madrid-sol": "/es/noticias/donde-ver-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol": "/es/noticias/punto-encuentro-nfl-sol",
   "/news/before-after-bernabeu-nfl-sol": "/es/noticias/antes-despues-bernabeu-nfl-sol",

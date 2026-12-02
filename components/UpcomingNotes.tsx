@@ -18,6 +18,7 @@ const NOTES: { day: string; en?: [string, string]; es?: [string, string] }[] = [
   { day: "2026-11-28", en: ["/news/real-madrid-alaves-saturday-night-sol", "Real Madrid v Alavés · Sat 28 Nov"] },
   { day: "2026-11-29", en: ["/news/arsenal-manchester-city-sunday-sol", "Arsenal v Man City · Sun 29 Nov"], es: ["/es/noticias/arsenal-manchester-city-domingo-sol", "Arsenal–Man City · dom 29 nov"] },
   { day: "2026-12-03", en: ["/news/real-madrid-barcelona-basketball-thursday-sol", "Real Madrid v Barça basketball · Thu 3 Dec"], es: ["/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol", "Real Madrid–Barça baloncesto · jue 3 dic"] },
+  { day: "2026-12-31", en: ["/news/new-years-eve-sol-practical-guide", "New Year's Eve near Sol: practical guide · Thu 31 Dec"], es: ["/es/noticias/nochevieja-sol-guia-practica", "Nochevieja junto a Sol: guía práctica · jue 31 dic"] },
 ];
 
 export function UpcomingNotes({ locale = "en" }: { locale?: "en" | "es" }) {
