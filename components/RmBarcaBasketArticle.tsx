@@ -5,12 +5,19 @@ import { JsonLd } from "@/components/JsonLd";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { RM_BARCA_BASKET_DEC3 } from "@/lib/articles/real-madrid-barcelona-basket-dec3";
+import type { RmBarcaBasketData } from "@/lib/articles/rm-barca-basket-types";
 import { visitingFansNewsJsonLd } from "@/lib/jsonld";
 import { MAPS_URL } from "@/lib/venue";
 
 /** Real Madrid–FC Barcelona basketball, Thu 3 Dec 2026 20:45 — ES primary + EN twin. */
-export function RmBarcaBasketArticle({ locale }: { locale: "es" | "en" }) {
-  const { paths, published, start, arenaUrl, copy } = RM_BARCA_BASKET_DEC3;
+export function RmBarcaBasketArticle({
+  locale,
+  data = RM_BARCA_BASKET_DEC3,
+}: {
+  locale: "es" | "en";
+  data?: RmBarcaBasketData;
+}) {
+  const { paths, published, start, arenaUrl, copy } = data;
   const c = copy[locale];
   const s = c.sections;
   return (

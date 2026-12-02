@@ -158,6 +158,10 @@ export default function EsWhatsOnPage() {
           <Link href="/news/real-madrid-barcelona-basketball-thursday-sol" hrefLang="en" className="text-gold underline">
             Basketball&apos;s El Clásico (inglés)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol" className="text-gold underline">
+            Afición del Barça en Madrid: punto de encuentro junto a Sol
+          </Link>
         </p>
       ) : null}
       {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}
