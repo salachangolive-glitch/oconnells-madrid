@@ -139,6 +139,19 @@ export default function WhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {/* Real Madrid v FC Barcelona, EuroLeague R15 (E2026 game 145 + Movistar Arena: Thu 3 Dec 20:45 Madrid): build-time date gate. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-03" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          EuroLeague: Real Madrid v FC Barcelona, Thursday 3 December, 20:45 (Movistar Arena). Meeting point near Sol from 18:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/real-madrid-barcelona-basketball-thursday-sol" className="text-gold underline">
+            Basketball&apos;s El Clásico: meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol" hrefLang="es" className="text-gold underline">
+            El Clásico de baloncesto (español)
+          </Link>
+        </p>
+      ) : null}
       {/* Atlético v Valencia 14:00 + Real Madrid v Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Sunday doors 14:00 (owner via DG 30 Nov 2026 12:37) = Atlético kick-off. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

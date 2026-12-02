@@ -147,6 +147,19 @@ export default function EsWhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {/* Real Madrid–FC Barcelona, Euroliga J15 (E2026 partido 145 + Movistar Arena: jue 3 dic 20:45 Madrid): build-time date gate. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-03" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          Euroliga: Real Madrid–FC Barcelona, jueves 3 de diciembre, 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes y después del partido, y en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol" className="text-gold underline">
+            El Clásico de baloncesto: punto de encuentro junto a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-barcelona-basketball-thursday-sol" hrefLang="en" className="text-gold underline">
+            Basketball&apos;s El Clásico (inglés)
+          </Link>
+        </p>
+      ) : null}
       {/* Atlético–Valencia 14:00 + Real Madrid–Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Apertura dominical 14:00 (dueño vía DG 30 nov 2026 12:37) = saque del Atlético. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

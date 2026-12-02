@@ -210,6 +210,7 @@ export const EN_PATHS = [
   "/news/real-madrid-inter-womens-champions-league-sol",
   "/news/getafe-brighton-thursday-night-sol",
   "/news/real-madrid-crvena-zvezda-thursday-sol",
+  "/news/real-madrid-barcelona-basketball-thursday-sol",
   "/news/where-to-watch-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol",
   "/news/before-after-bernabeu-nfl-sol",
@@ -286,6 +287,7 @@ export const ES_PATHS = [
   "/es/noticias/getafe-brighton-jueves-sol",
   "/es/noticias/getafe-inter-escaldes-jueves-sol",
   "/es/noticias/real-madrid-crvena-zvezda-jueves-sol",
+  "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol",
   "/es/noticias/donde-ver-nfl-madrid-sol",
   "/es/noticias/punto-encuentro-nfl-sol",
   "/es/noticias/antes-despues-bernabeu-nfl-sol",
@@ -377,6 +379,8 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/atletico-viking-wednesday-night-sol":
     "/es/noticias/atletico-viking-miercoles-sol",
   "/news/real-madrid-crvena-zvezda-thursday-sol": "/es/noticias/real-madrid-crvena-zvezda-jueves-sol",
+  "/news/real-madrid-barcelona-basketball-thursday-sol":
+    "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol",
   "/news/where-to-watch-nfl-madrid-sol": "/es/noticias/donde-ver-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol": "/es/noticias/punto-encuentro-nfl-sol",
   "/news/before-after-bernabeu-nfl-sol": "/es/noticias/antes-despues-bernabeu-nfl-sol",
