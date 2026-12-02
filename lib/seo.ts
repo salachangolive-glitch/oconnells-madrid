@@ -38,7 +38,7 @@ function resolveEnKey(path: string): string | undefined {
     return group?.[0];
   }
   const groupByPath = Object.entries(HREFLANG_GROUPS).find(([, g]) =>
-    [g.en, g.es, g.de, g.nl, g.no, g.lt].filter(Boolean).includes(path),
+    [g.en, g.es, g.de, g.ca, g.nl, g.no, g.lt].filter(Boolean).includes(path),
   );
   if (groupByPath) return groupByPath[0];
   return path;
@@ -59,6 +59,7 @@ function buildLanguages(path: string): Record<string, string> | undefined {
     if (group.nl) languages.nl = absoluteUrl(group.nl);
     if (group.no) languages.no = absoluteUrl(group.no);
     if (group.lt) languages.lt = absoluteUrl(group.lt);
+    if (group.ca) languages.ca = absoluteUrl(group.ca);
     return languages;
   }
 

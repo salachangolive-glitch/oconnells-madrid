@@ -284,6 +284,7 @@ export const ES_PATHS = [
   "/es/noticias/real-madrid-inter-champions-femenina-sol",
   "/es/noticias/aficionados-inter-madrid-champions-femenina-sol",
   "/es/noticias/getafe-brighton-jueves-sol",
+  "/es/noticias/getafe-inter-escaldes-jueves-sol",
   "/es/noticias/real-madrid-crvena-zvezda-jueves-sol",
   "/es/noticias/donde-ver-nfl-madrid-sol",
   "/es/noticias/punto-encuentro-nfl-sol",
@@ -310,7 +311,9 @@ export const DE_PATHS = [
   "/de/real-madrid-bayern-spieltag-zeitplan-sol",
 ] as const;
 
-export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS] as const;
+export const CA_PATHS = ["/ca/getafe-inter-escaldes-punt-trobada-sol"] as const;
+
+export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS, ...CA_PATHS] as const;
 
 /** EN path → ES mirror (undefined = no ES page). */
 export const HREFLANG_PAIRS: Record<string, string | undefined> = {
@@ -397,7 +400,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
  */
 export const HREFLANG_GROUPS: Record<
   string,
-  { en: string; es?: string; de?: string; nl?: string; no?: string; lt?: string }
+  { en: string; es?: string; de?: string; ca?: string; nl?: string; no?: string; lt?: string }
 > = {
   /** Home EN/ES + German index /de (27 Oct 2026). */
   "/": {
@@ -436,6 +439,11 @@ export const HREFLANG_GROUPS: Record<
   "/news/real-madrid-bayern-match-day-timing-sol": {
     en: "/news/real-madrid-bayern-match-day-timing-sol",
     de: "/de/real-madrid-bayern-spieltag-zeitplan-sol",
+  },
+  "/ca/getafe-inter-escaldes-punt-trobada-sol": {
+    en: "/ca/getafe-inter-escaldes-punt-trobada-sol",
+    es: "/es/noticias/getafe-inter-escaldes-jueves-sol",
+    ca: "/ca/getafe-inter-escaldes-punt-trobada-sol",
   },
 };
 

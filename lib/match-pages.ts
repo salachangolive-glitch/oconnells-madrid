@@ -21,6 +21,7 @@ const pair = (en: string, es: string | null, iso: string): [string, string][] =>
 export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntries([
   // Shared match template (components/MatchNewsArticle) — startDate from lib/articles/*.
   ...pair("/news/getafe-brighton-thursday-night-sol", "/es/noticias/getafe-brighton-jueves-sol", "2026-11-05T21:00:00+01:00"),
+  ...pair("/ca/getafe-inter-escaldes-punt-trobada-sol", "/es/noticias/getafe-inter-escaldes-jueves-sol", "2026-12-10T18:45:00+01:00"),
   ...pair("/news/before-after-bernabeu-nfl-sol", "/es/noticias/antes-despues-bernabeu-nfl-sol", "2026-11-08T15:30:00+01:00"),
   ...pair("/news/nfl-meeting-point-sol", "/es/noticias/punto-encuentro-nfl-sol", "2026-11-08T15:30:00+01:00"),
   ...pair("/news/where-to-watch-nfl-madrid-sol", "/es/noticias/donde-ver-nfl-madrid-sol", "2026-11-08T15:30:00+01:00"),

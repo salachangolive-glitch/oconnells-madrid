@@ -23,26 +23,30 @@ function localeFor(file) {
   const rel = file.slice(OUT.length).replace(/\\/g, "/");
   if (rel === "/es.html" || rel.startsWith("/es/")) return "es";
   if (rel === "/de.html" || rel.startsWith("/de/")) return "de";
+  if (rel.startsWith("/ca/")) return "ca";
   return null;
 }
 
 const files = walk(OUT);
-let esN = 0, esChanged = 0, deN = 0, deChanged = 0;
+let esN = 0, esChanged = 0, deN = 0, deChanged = 0, caN = 0, caChanged = 0;
 for (const file of files) {
   const lang = localeFor(file);
   if (!lang) continue;
   if (lang === "es") esN++;
   if (lang === "de") deN++;
+  if (lang === "ca") caN++;
   const before = readFileSync(file, "utf8");
   const after = before.replace(/<html\s+lang="en"/, `<html lang="${lang}"`);
   if (after !== before) {
     writeFileSync(file, after);
     if (lang === "es") esChanged++;
     if (lang === "de") deChanged++;
+    if (lang === "ca") caChanged++;
   }
 }
 console.log(`[fix-es-lang] updated lang=es on ${esChanged}/${esN} ES HTML files`);
 console.log(`[fix-es-lang] updated lang=de on ${deChanged}/${deN} DE HTML files`);
+console.log(`[fix-es-lang] updated lang=ca on ${caChanged}/${caN} CA HTML files`);
 if (esN === 0) {
   console.error("[fix-es-lang] no ES HTML under out/ — run after next build");
   process.exit(1);

@@ -97,6 +97,38 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
+    id: "uecl-getafe-escaldes-dec10",
+    hideAfterYmd: "2026-12-10",
+    en: {
+      href: "/ca/getafe-inter-escaldes-punt-trobada-sol",
+      label: "Getafe v Inter Club d'Escaldes · Thu 10 Dec",
+      detail:
+        "Getafe v Inter Club d'Escaldes, UEFA Conference League, Thursday 10 December, 18:45 (Coliseum). Meeting point and live on our screens near Sol — guide in Catalan.",
+    },
+    es: {
+      href: "/es/noticias/getafe-inter-escaldes-jueves-sol",
+      label: "Getafe–Inter Club d'Escaldes · jue 10 dic",
+      detail:
+        "Getafe–Inter Club d'Escaldes, UEFA Conference League, jueves 10 de diciembre, 18:45 (Coliseum). Punto de encuentro y en directo en nuestras pantallas junto a Sol.",
+    },
+  },
+  {
+    id: "euroleague-rm-valencia-dec17",
+    hideAfterYmd: "2026-12-17",
+    en: {
+      href: "/whats-on",
+      label: "Real Madrid v Valencia Basket · Thu 17 Dec",
+      detail:
+        "EuroLeague, Thursday 17 December, 19:45 (Movistar Arena). Meeting point before and after — live on our screens near Sol.",
+    },
+    es: {
+      href: "/es/whats-on",
+      label: "Real Madrid–Valencia Basket · jue 17 dic",
+      detail:
+        "Euroliga, jueves 17 de diciembre, 19:45 (Movistar Arena). Punto de encuentro antes y después — en directo en nuestras pantallas junto a Sol.",
+    },
+  },
+  {
     id: "euroleague-rm-bayern-dec15",
     hideAfterYmd: "2026-12-15",
     en: {

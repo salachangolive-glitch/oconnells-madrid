@@ -4,6 +4,8 @@ import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Bl
 import { HomeChampionsDecemberVideoBlock } from "@/components/HomeChampionsDecemberVideoBlock";
 import { HomeChampionsLeagueDec712Block } from "@/components/HomeChampionsLeagueDec712Block";
 import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
+import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
+import { HomeValenciaBasketDec17Block } from "@/components/HomeValenciaBasketDec17Block";
 import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNotice";
 import { HomeComingUp } from "@/components/HomeComingUp";
 import { FixtureStrip } from "@/components/FixtureStrip";
@@ -46,6 +48,8 @@ export default function HomePage() {
       }
     >
       <HomeBayernBasketDec15Block locale="en" />
+      <HomeGetafeEscaldesDec10Block locale="en" />
+      <HomeValenciaBasketDec17Block locale="en" />
       {/* Hero text + CTAs */}
       <header className="mb-8 max-w-2xl text-center sm:mx-auto">
         <h1 className="font-serif text-2xl font-bold leading-snug text-cream sm:text-3xl lg:text-4xl">
