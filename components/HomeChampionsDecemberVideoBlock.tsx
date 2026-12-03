@@ -1,4 +1,5 @@
 import { HomeChampionsDecemberVideoPlayer } from "@/components/HomeChampionsDecemberVideoPlayer";
+import { agendaBuildNow } from "@/lib/fixtures";
 import { UCL_HOME_HIDE_MS } from "@/lib/home-champions-dec7-13";
 
 const HIDE_SCRIPT = `(function(){if(Date.now()>=${UCL_HOME_HIDE_MS}){var e=document.querySelectorAll("[data-home-champions-dec-video-wrap='2026-12']");for(var i=0;i<e.length;i++){var v=e[i].querySelector("video");if(v){v.pause();}e[i].style.display="none";e[i].setAttribute("hidden","")}}})();`;
@@ -18,7 +19,7 @@ const COPY = {
 
 /** Champions League MP4 hero — visible from deploy; sits under Barça until Barça hides 2 Dec 23:30 Madrid. */
 export function HomeChampionsDecemberVideoBlock({ locale }: { locale: "en" | "es" }) {
-  if (Date.now() >= UCL_HOME_HIDE_MS) return null;
+  if (agendaBuildNow().getTime() >= UCL_HOME_HIDE_MS) return null;
   const c = COPY[locale];
   return (
     <>

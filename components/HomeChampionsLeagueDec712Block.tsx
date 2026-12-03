@@ -1,4 +1,5 @@
 import { DirectionsButton } from "@/components/HowToGetHere";
+import { agendaBuildNow } from "@/lib/fixtures";
 import {
   UCL_HOME_GATE_SCRIPT,
   UCL_HOME_HIDE_MS,
@@ -9,10 +10,12 @@ import {
 } from "@/lib/home-champions-dec7-13";
 
 export function HomeChampionsLeagueDec712Block({ locale }: { locale: "en" | "es" }) {
-  if (Date.now() >= UCL_HOME_HIDE_MS) return null;
+  const buildNow = agendaBuildNow();
+  const buildMs = buildNow.getTime();
+  if (buildMs >= UCL_HOME_HIDE_MS) return null;
   const matches = homeChampionsLeagueMatches();
   if (!matches.length) return null;
-  const visibleNow = homeChampionsLeagueActive();
+  const visibleNow = homeChampionsLeagueActive(buildMs);
   const c = homeChampionsCopy(locale);
   return (
     <>
