@@ -49,6 +49,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/getafe-brighton-jueves-sol": "2026-11-05",
   "/ca/getafe-inter-escaldes-punt-trobada-sol": "2026-12-10",
   "/es/noticias/getafe-inter-escaldes-jueves-sol": "2026-12-10",
+  "/news/tottenham-fulham-thursday-night-sol": "2026-12-03",
+  "/es/noticias/tottenham-fulham-jueves-sol": "2026-12-03",
   "/news/duran-duran-madrid-gig-night-sol": "2026-11-07",
   "/liverpool-1500-usual-lock-oconnells": "2026-11-08",
   "/es/liverpool-1500-cerrojo-habitual-oconnells": "2026-11-08",
