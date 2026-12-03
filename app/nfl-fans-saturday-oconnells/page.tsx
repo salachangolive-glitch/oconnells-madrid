@@ -12,7 +12,7 @@ export const metadata = buildMetadata({
   noindex: true,
   title: "NFL fans in Madrid Saturday 7 Nov — past event",
   description:
-    "Saturday 7 November 2026 at O'Connell's, Espoz y Mina 7: open 15:00–03:30, no live NFL that day. That Saturday has taken place. Usual Sundays from 14:00. See What's On.",
+    "Saturday 7 November 2026 at O'Connell's, Espoz y Mina 7: open 15:00–03:30, no live NFL that day. That Saturday has taken place. Usual Sundays now open at 16:00. See What's On.",
   path: PATHS.saturdayEn,
 });
 

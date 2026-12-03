@@ -5,7 +5,7 @@ import type { MatchArticleData } from "@/components/MatchNewsArticle";
  * routine "eventos importantes", Radar 15 Nov: OC).
  * footballapi.pulselive.com (premierleague.com) read 15 Nov 2026: Sun 22 Nov
  * 2026 16:30 GMT = 17:30 Madrid, Anfield. lib/fixtures row
- * 2026-11-22-liverpool-manchesterunited (DAZN). Sunday doors 14:00.
+ * 2026-11-22-liverpool-manchesterunited (DAZN). Sunday doors now 16:00 (owner via DG 3 Dec 2026).
  */
 export const LIVERPOOL_MANUNITED: MatchArticleData = {
   paths: {
@@ -46,7 +46,7 @@ export const LIVERPOOL_MANUNITED: MatchArticleData = {
           title: "Getting to O'Connell St",
           paras: [
             "We are at Calle de Espoz y Mina 7, a short walk from Puerta del Sol. Sol station (Metro and Cercanías) comes out right on the square; from there head for Calle de Espoz y Mina and look for number 7, a red facade with gold O'CONNELL ST. lettering above the door. The directions link below opens the Maps pin for this pub — two Irish pub listings can share number 7, so follow the O'Connell St one.",
-            "On Sundays O'Connell St opens at 14:00 and stays open until 03:00, so there is time for lunch in the centre before kick-off and the evening LaLiga games afterwards. If other matches overlap, ask at the bar which screen has Anfield.",
+            "On Sundays O'Connell St opens at 16:00 and stays open until 03:00. If other matches overlap, ask at the bar which screen has Anfield.",
           ],
         },
         {
@@ -105,7 +105,7 @@ export const LIVERPOOL_MANUNITED: MatchArticleData = {
           title: "Cómo llegar a O'Connell St",
           paras: [
             "Estamos en la calle de Espoz y Mina 7, a pocos pasos de Puerta del Sol. La estación de Sol (Metro y Cercanías) sale a la misma plaza; desde ahí ve a la calle de Espoz y Mina y busca el número 7: fachada roja con letras doradas O'CONNELL ST. sobre la puerta.",
-            "Los domingos O'Connell St abre a las 14:00 y cierra a las 03:00. Si coinciden varios partidos, pregunta en barra qué pantalla tiene el de Anfield.",
+            "Los domingos O'Connell St abre a las 16:00 y cierra a las 03:00. Si coinciden varios partidos, pregunta en barra qué pantalla tiene el de Anfield.",
           ],
         },
         {

@@ -76,8 +76,8 @@ export const GETAFE_INTER_ESCALDES = {
           list: [
             "Dill–dj: 18:00–03:00",
             "Div: 16:00–03:30",
-            "Diss: 14:00–03:30",
-            "Dium: 14:00–03:00",
+            "Diss: 16:00–03:30",
+            "Dium: 16:00–03:00",
           ],
         },
       ],

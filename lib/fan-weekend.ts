@@ -10,9 +10,9 @@ export const FAN_WEEKEND = {
 
 export const WEEKEND_HOURS = {
   sun8NovNoteEn:
-    "That Sunday we opened from 12:00 (usual Sundays from 14:00).",
+    "That Sunday we opened from 12:00, a one-day exception. Usual Sundays now open at 16:00.",
   sun8NovNoteEs:
-    "Aquel domingo abrimos desde las 12:00 (los domingos habituales, desde las 14:00).",
+    "Aquel domingo abrimos desde las 12:00, excepción de un día. Los domingos habituales abren ahora a las 16:00.",
 } as const;
 
 export const PATHS = {

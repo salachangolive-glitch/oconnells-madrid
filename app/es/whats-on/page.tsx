@@ -84,10 +84,10 @@ export default function EsWhatsOnPage() {
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
         <NflSunday15NovWhatsOn locale="es" />
       ) : null}
-      {/* España–Inglaterra, Liga de Naciones; Radar file verificado UEFA; en La 1. Domingo 14:00–03:00. */}
+      {/* España–Inglaterra, Liga de Naciones; Radar file verificado UEFA; en La 1. Apertura dominical 16:00–03:00. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          Liga de Naciones: España–Inglaterra, domingo 15 de noviembre, 20:45 (Riyadh Air Metropolitano), en La 1, en directo en pantalla grande cerca de Sol. Los domingos desde las 14:00, abierto hasta las 03:00. Aficionados ingleses: punto de encuentro junto a Sol. Sin reservas: por orden de llegada.{" "}
+          Liga de Naciones: España–Inglaterra, domingo 15 de noviembre, 20:45 (Riyadh Air Metropolitano), en La 1, en directo en pantalla grande cerca de Sol. Los domingos desde las 16:00, abierto hasta las 03:00. Aficionados ingleses: punto de encuentro junto a Sol. Sin reservas: por orden de llegada.{" "}
           <Link href="/es/noticias/espana-inglaterra-domingo-sol" className="text-gold underline">
             España–Inglaterra: domingo de fútbol en Sol
           </Link>
@@ -95,7 +95,7 @@ export default function EsWhatsOnPage() {
       ) : null}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-22" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          Premier League: Liverpool–Manchester United, domingo 22 de noviembre, 17:30 (Anfield), en directo junto a Sol. Los domingos abrimos a las 14:00.{" "}
+          Premier League: Liverpool–Manchester United, domingo 22 de noviembre, 17:30 (Anfield), en directo junto a Sol. Los domingos abrimos a las 16:00.{" "}
           <Link href="/es/noticias/liverpool-manchester-united-domingo-sol" className="text-gold underline">
             Liverpool–Man United: domingo de Premier junto a Sol
           </Link>
@@ -120,7 +120,7 @@ export default function EsWhatsOnPage() {
       {/* Atlético–Real Betis, LaLiga J15 (laliga.com 2026-12-06T20:00Z = 21:00 Madrid, Metropolitano): build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-06" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga: Atlético de Madrid–Real Betis, domingo 6 de diciembre, 21:00</strong> (Riyadh Air Metropolitano). Béticos que suben desde Sevilla: quedad junto a Sol antes del partido y volved después del pitido final — en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos desde las 14:00. Por orden de llegada.{" "}
+          <strong className="text-cream">LaLiga: Atlético de Madrid–Real Betis, domingo 6 de diciembre, 21:00</strong> (Riyadh Air Metropolitano). Béticos que suben desde Sevilla: quedad junto a Sol antes del partido y volved después del pitido final — en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos desde las 16:00. Por orden de llegada.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
@@ -173,10 +173,10 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Atlético–Valencia 14:00 + Real Madrid–Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Apertura dominical 14:00 (dueño vía DG 30 nov 2026 12:37) = saque del Atlético. */}
+      {/* Real Madrid–Osasuna 21:00, LaLiga J16. Atlético–Valencia 14:00 queda antes de la apertura dominical (16:00, dueño vía DG 3 dic 2026 01:21) y no se anuncia. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Doble de LaLiga, domingo 13 de diciembre:</strong> Atlético de Madrid–Valencia a las 14:00 (Riyadh Air Metropolitano) y Real Madrid–Osasuna a las 21:00 (Bernabéu), los dos en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos a las 14:00, la misma hora del saque del Atlético, así que venid a la apertura.{" "}
+          <strong className="text-cream">LaLiga, domingo 13 de diciembre:</strong> Real Madrid–Osasuna a las 21:00 (Bernabéu), en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos a las 16:00. Por orden de llegada.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
@@ -269,7 +269,7 @@ export default function EsWhatsOnPage() {
           LaLiga: Real Madrid–Alavés, sábado 28 de noviembre, 21:00 (Bernabéu), en directo junto a Sol. Punto de encuentro junto a Sol antes o después.{" "}
           {sat28Nov14NoticeActive()
             ? "Sábado 28 de noviembre abrimos excepcionalmente a las 14:00."
-            : "Los sábados abrimos a las 15:00."}{" "}
+            : "Los sábados abrimos a las 16:00."}{" "}
           <Link href="/news/real-madrid-alaves-saturday-night-sol" className="text-gold underline">
             Real Madrid–Alavés: sábado por la noche junto a Sol
           </Link>
@@ -277,7 +277,7 @@ export default function EsWhatsOnPage() {
       ) : null}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-29" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          Premier League: Arsenal–Manchester City, domingo 29 de noviembre, 17:30 (Emirates Stadium), en directo junto a Sol. Los domingos abrimos a las 14:00.{" "}
+          Premier League: Arsenal–Manchester City, domingo 29 de noviembre, 17:30 (Emirates Stadium), en directo junto a Sol. Los domingos abrimos a las 16:00.{" "}
           <Link href="/es/noticias/arsenal-manchester-city-domingo-sol" className="text-gold underline">
             Arsenal–Man City: domingo de Premier junto a Sol
           </Link>

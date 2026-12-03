@@ -75,7 +75,7 @@ export const NATIONS_FINALS_WEEKEND_PLAN: MatchArticleData = {
             "17:40 — England v New Zealand (second-place match)",
           ],
           paras: [
-            "England v New Zealand is the Saturday headline. Agree a meeting time with your group well before 17:40 and come early. For Wales v Japan at 14:10: on Saturday 28 November we open exceptionally at 14:00.",
+            "England v New Zealand is the Saturday headline. Agree a meeting time with your group well before 17:40 and come early. For Wales v Japan at 14:10: on Saturday 28 November we opened exceptionally at 14:00.",
           ],
         },
         {
@@ -85,7 +85,7 @@ export const NATIONS_FINALS_WEEKEND_PLAN: MatchArticleData = {
             "17:40 — France v South Africa (the final)",
           ],
           paras: [
-            "Sunday doors open at 14:00, just before Scotland v Argentina. For the final, arrive well before 17:40. No reservations: first come, first served.",
+            "That Sunday doors opened at 14:00, just before Scotland v Argentina. For the final, arrive well before 17:40. No reservations: first come, first served. Usual Sundays now open at 16:00.",
           ],
         },
         {
@@ -170,7 +170,7 @@ export const NATIONS_FINALS_WEEKEND_PLAN: MatchArticleData = {
             "17:40 — Francia–Sudáfrica (la final)",
           ],
           paras: [
-            "El domingo abrimos a las 14:00, justo antes de Escocia–Argentina. Para la final, llega con margen antes de las 17:40. Sin reservas: por orden de llegada.",
+            "Aquel domingo abrimos a las 14:00, justo antes de Escocia–Argentina. Para la final, llega con margen antes de las 17:40. Sin reservas: por orden de llegada. Los domingos habituales abren ahora a las 16:00.",
           ],
         },
         {

@@ -20,13 +20,13 @@ export default function EsLiverpool1500Page() {
     <PageShell locale="es" altLangHref={PL_PATHS.liverpoolEn}>
       <PageHero
         eyebrow="Domingo 8 de noviembre · rótulo dorado, Espoz y Mina 7"
-        title="Liverpool es a las 15:00. Ese es el cerrojo habitual de esta puerta."
-        lead="Crystal Palace–Liverpool pita a las 15:00 hora de Madrid. El resto de domingos, esa es la hora en que O'Connell's gira la llave. Este domingo la fachada roja ya está abierta desde las 12:00. Pub irlandés independiente. No prometemos Liverpool en una pantalla con nombre — preguntad qué partido hay."
+        title="Liverpool fue a las 15:00. Aquel domingo la puerta abrió antes."
+        lead="Crystal Palace–Liverpool pitó a las 15:00 hora de Madrid el domingo 8 de noviembre de 2026. Aquel domingo la fachada roja ya estaba abierta desde las 12:00, excepción de un día. Los domingos habituales abren ahora a las 16:00. Pub irlandés independiente."
       />
 
-      <Section title="La pizarra sigue diciendo 14:00" featured>
+      <Section title="Aquella semana la pizarra decía 14:00" featured>
         <p>
-          {ADDRESS.full}. El domingo habitual es a las 14:00. El reloj inglés
+          {ADDRESS.full}. Aquella semana la apertura habitual del domingo era a las 14:00; los domingos habituales abren ahora a las 16:00. El reloj inglés
           de esta semana pone Palace–Liverpool a las{" "}
           {PL_KICKOFFS.palaceLiverpool.madrid} — una hora después de esa
           pizarra, y la misma hora que un viajero sigue tratando como “cuando
@@ -76,7 +76,7 @@ export default function EsLiverpool1500Page() {
         </p>
         <p>
           <Link href={PATHS.usualSundayEs} className="text-gold underline">
-            El domingo habitual es a las 14:00
+            Horario habitual del domingo
           </Link>
           {" · "}
           <Link href={PATHS.hubEs} className="text-gold underline">

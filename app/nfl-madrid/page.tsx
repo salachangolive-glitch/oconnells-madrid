@@ -34,7 +34,7 @@ const faq = [
   },
   {
     q: "What time do you open on Sunday?",
-    a: "Usual Sundays open at 14:00 and close at 03:00.",
+    a: "Usual Sundays open at 16:00 and close at 03:00.",
   },
 ];
 
@@ -75,7 +75,7 @@ export default function NflMadridPage() {
       <PageHero
         eyebrow="NFL near Puerta del Sol · Espoz y Mina 7"
         title="Watch NFL Madrid at this Irish pub near Sol"
-        lead="O'Connell St at Espoz y Mina 7, by Puerta del Sol, puts NFL on the screens when we are showing it, alongside European football. Independent Irish pub and sports bar; usual Sundays open at 14:00. Confirmed games, with Madrid times, are on What's On. Ask which game is on."
+        lead="O'Connell St at Espoz y Mina 7, by Puerta del Sol, puts NFL on the screens when we are showing it, alongside European football. Independent Irish pub and sports bar; usual Sundays open at 16:00. Confirmed games, with Madrid times, are on What's On. Ask which game is on."
       />
       <InteriorPhoto
         src="/images/interior/sports-aisle.webp"

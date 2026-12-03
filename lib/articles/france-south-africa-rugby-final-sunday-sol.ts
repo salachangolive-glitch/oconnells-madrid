@@ -46,7 +46,7 @@ export const FRANCE_SOUTH_AFRICA_RUGBY_FINAL: MatchArticleData = {
             "17:40 — France v South Africa (the final, Allianz Stadium, Twickenham)",
           ],
           paras: [
-            "Sunday doors open at 14:00, so the final is the second match of the afternoon. Arriving for Scotland v Argentina is the easy way to be settled long before the final kicks off.",
+            "That Sunday doors opened at 14:00, so the final was the second match of the afternoon. Arriving for Scotland v Argentina was the easy way to be settled long before the final kicked off. Usual Sundays now open at 16:00.",
           ],
         },
         {
@@ -106,7 +106,7 @@ export const FRANCE_SOUTH_AFRICA_RUGBY_FINAL: MatchArticleData = {
             "17:40 — Francia–Sudáfrica (la final, Allianz Stadium, Twickenham)",
           ],
           paras: [
-            "El domingo abrimos a las 14:00, así que la final es el segundo partido de la tarde. Venir para Escocia–Argentina es la forma más sencilla de estar bien colocado mucho antes de que empiece la final.",
+            "Aquel domingo abrimos a las 14:00, así que la final fue el segundo partido de la tarde. Venir para Escocia–Argentina era la forma más sencilla de estar bien colocado mucho antes de que empezara la final. Los domingos habituales abren ahora a las 16:00.",
           ],
         },
         {

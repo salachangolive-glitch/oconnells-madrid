@@ -31,12 +31,12 @@ export const SUNDAY_FOOTBALL_SOL: MatchArticleData = {
         {
           title: "The Sunday stack",
           list: [
-            "12:00 — doors opened (one-day exception; usual Sundays from 14:00)",
+            "12:00 — doors opened (one-day exception; usual Sundays now open at 16:00)",
             "15:30 — Bengals at Falcons, NFL Madrid Game at the Bernabéu, on our screens (DAZN · Cuatro)",
             "19:00+ — more Sunday NFL on the screens",
             "21:00 — Atlético Madrid v Barcelona, LaLiga",
           ],
-          note: "Usual Sundays open at 14:00. Confirmed times for what is next are on What's On.",
+          note: "Usual Sundays now open at 16:00. Confirmed times for what is next are on What's On.",
         },
         {
           title: "One room, a long Sunday",
@@ -69,12 +69,12 @@ export const SUNDAY_FOOTBALL_SOL: MatchArticleData = {
         {
           title: "El domingo, en orden",
           list: [
-            "12:00 — abrimos (excepción de un solo día; los domingos habituales, desde las 14:00)",
+            "12:00 — abrimos (excepción de un solo día; los domingos habituales abren ahora a las 16:00)",
             "15:30 — Bengals–Falcons, partido NFL en el Bernabéu, en nuestras pantallas (DAZN · Cuatro)",
             "19:00+ — más NFL del domingo en las pantallas",
             "21:00 — Atlético de Madrid–Barcelona, LaLiga",
           ],
-          note: "Los domingos habituales abrimos a las 14:00. Lo que viene, con hora confirmada, está en la Agenda.",
+          note: "Los domingos habituales abrimos ahora a las 16:00. Lo que viene, con hora confirmada, está en la Agenda.",
         },
         {
           title: "Una sala, un domingo largo",

@@ -77,8 +77,8 @@ export const GETAFE_BRIGHTON: MatchArticleData = {
           list: [
             "Monday to Thursday: 18:00–03:00",
             "Friday: from 16:00",
-            "Saturday: from 15:00",
-            "Sunday: from 14:00",
+            "Saturday: from 16:00",
+            "Sunday: from 16:00",
           ],
         },
       ],
@@ -138,8 +138,8 @@ export const GETAFE_BRIGHTON: MatchArticleData = {
           list: [
             "De lunes a jueves: 18:00–03:00",
             "Viernes: desde las 16:00",
-            "Sábado: desde las 15:00",
-            "Domingo: desde las 14:00",
+            "Sábado: desde las 16:00",
+            "Domingo: desde las 16:00",
           ],
         },
       ],

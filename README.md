@@ -3,7 +3,7 @@
 Production-ready **Next.js (App Router) + TypeScript + Tailwind** static site for **O'Connell St**, Irish pub & sports bar near Puerta del Sol.
 
 **Address:** Calle de Espoz y Mina 7, 28012 Madrid  
-**Hours:** Mon–Thu 18:00–03:00 · Fri–Sat 16:00–03:30 · Sun 14:00–03:00 (GBP audit 2026-09-15)
+**Hours:** Mon–Thu 18:00–03:00 · Fri 16:00–03:30 · Sat 16:00–03:30 · Sun 16:00–03:00 (owner via DG 3 Dec 2026)
 
 Phone is **not** shown on the public site (web contact = form). Internal GBP phone constants remain in `lib/venue.ts` for ops only.
 

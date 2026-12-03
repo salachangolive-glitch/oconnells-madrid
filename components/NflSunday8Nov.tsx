@@ -87,8 +87,8 @@ export function NflSunday8Nov({
       </p>
       <p className="mt-3 text-sm font-semibold text-gold sm:text-base">
         {es
-          ? "Excepción domingo 8 nov: abrimos desde las 12:00 (los domingos habituales, desde las 14:00)."
-          : "Exception Sunday 8 Nov: open from 12:00 (usual Sundays from 14:00)."}
+          ? "Excepción domingo 8 nov: abrimos desde las 12:00 (los domingos habituales abren ahora a las 16:00)."
+          : "Exception Sunday 8 Nov: open from 12:00 (usual Sundays now open at 16:00)."}
       </p>
       {context === "home" ? (
         <p data-oc-sat="" className="mt-3 text-sm text-cream-muted sm:text-base">

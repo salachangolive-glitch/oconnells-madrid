@@ -12,7 +12,7 @@ export const metadata = buildMetadata({
   noindex: true,
   title: "Domingo 8 nov en O'Connell's — domingo NFL pasado",
   description:
-    "Domingo 8 de noviembre de 2026 en O'Connell's, Espoz y Mina 7: abrimos 12:00, Bengals–Falcons 15:30. Aquel día ya ha tenido lugar. Domingos habituales desde las 14:00. Consulta la Agenda.",
+    "Domingo 8 de noviembre de 2026 en O'Connell's, Espoz y Mina 7: abrimos 12:00, Bengals–Falcons 15:30. Aquel día ya ha tenido lugar. Los domingos habituales abren ahora a las 16:00. Consulta la Agenda.",
   path: PATHS.sundayEs,
   locale: "es",
 });
@@ -23,13 +23,13 @@ export default function EsSundayNflPage() {
       <PageHero
         eyebrow="Evento pasado · domingo 8 de noviembre de 2026"
         title="Domingo NFL en O'Connell's, junto a Sol"
-        lead="Aquel domingo abrimos desde las 12:00 (el domingo habitual es a las 14:00). Pub irlandés en Espoz y Mina 7, junto a Puerta del Sol. Bengals–Falcons fue a las 15:30."
+        lead="Aquel domingo abrimos desde las 12:00, excepción de un día. Los domingos habituales abren ahora a las 16:00. Pub irlandés en Espoz y Mina 7, junto a Puerta del Sol. Bengals–Falcons fue a las 15:30."
       />
       <PastEventNotice locale="es" />
 
       <Section title="Por qué abrimos a mediodía" featured>
         <p>
-          {ADDRESS.full}. Los domingos habituales empezamos a las 14:00. El
+          {ADDRESS.full}. Los domingos habituales abrimos ahora a las 16:00. El
           domingo 8 de noviembre abrimos a las 12:00 para que la sala ya estuviera
           en marcha antes del partido de Madrid. {WEEKEND_HOURS.sun8NovNoteEs}
         </p>

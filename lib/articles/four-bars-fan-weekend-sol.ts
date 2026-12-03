@@ -39,9 +39,9 @@ export const FOUR_BARS_FAN_WEEKEND_SOL: MatchArticleData = {
         {
           title: "At O'Connell's, Espoz y Mina 7",
           paras: [
-            "This Irish pub is at Calle de Espoz y Mina 7 — the same street as Dubliners, a short walk from O'Reilly's and from Four Corner. On Sunday 8 November at O'Connell's we opened from 12:00 (usual Sundays from 14:00). Bengals at Falcons at 15:30 was on our screens (DAZN · Cuatro).",
+            "This Irish pub is at Calle de Espoz y Mina 7 — the same street as Dubliners, a short walk from O'Reilly's and from Four Corner. On Sunday 8 November at O'Connell's we opened from 12:00 (a one-day exception; usual Sundays now open at 16:00). Bengals at Falcons at 15:30 was on our screens (DAZN · Cuatro).",
           ],
-          note: "Usual Sundays open at 14:00. Confirmed times for what is next are on What's On.",
+          note: "Usual Sundays now open at 16:00. Confirmed times for what is next are on What's On.",
         },
       ],
       find: "Find us",
@@ -75,9 +75,9 @@ export const FOUR_BARS_FAN_WEEKEND_SOL: MatchArticleData = {
         {
           title: "En O'Connell's, Espoz y Mina 7",
           paras: [
-            "Este pub irlandés está en la Calle de Espoz y Mina 7 — la misma calle que Dubliners, a un paso de O'Reilly's y de Four Corner. El domingo 8 de noviembre en O'Connell's abrimos desde las 12:00 (los domingos habituales, desde las 14:00). Bengals–Falcons a las 15:30 estuvo en nuestras pantallas (DAZN · Cuatro).",
+            "Este pub irlandés está en la Calle de Espoz y Mina 7 — la misma calle que Dubliners, a un paso de O'Reilly's y de Four Corner. El domingo 8 de noviembre en O'Connell's abrimos desde las 12:00 (excepción de un día; los domingos habituales abren ahora a las 16:00). Bengals–Falcons a las 15:30 estuvo en nuestras pantallas (DAZN · Cuatro).",
           ],
-          note: "Los domingos habituales abrimos a las 14:00. Lo que viene, con hora confirmada, está en la Agenda.",
+          note: "Los domingos habituales abrimos ahora a las 16:00. Lo que viene, con hora confirmada, está en la Agenda.",
         },
       ],
       find: "Dónde estamos",

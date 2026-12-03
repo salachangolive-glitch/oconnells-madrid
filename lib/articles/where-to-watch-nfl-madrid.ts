@@ -5,7 +5,7 @@ import type { MatchArticleData } from "@/components/MatchNewsArticle";
  * Archived 9 Nov 2026: past event, no 301, stays indexable and in the sitemap.
  * Facts:
  *  - Address: Calle de Espoz y Mina 7, 28012 Madrid (lib/venue).
- *  - Sunday 8 Nov opened from 12:00 (one-day exception; habitual Sunday 14:00 in venue.ts).
+ *  - Sunday 8 Nov opened from 12:00 (one-day exception). Usual Sundays now open at 16:00.
  *  - Bengals at Falcons 15:30 Madrid, Bernabéu, nfl.com REG 9; ES channel DAZN · Cuatro.
  * Banned in copy: oficial/official, best/mejor/beste, proyector/projector/Beamer.
  */
@@ -35,12 +35,12 @@ export const WHERE_TO_WATCH_NFL: MatchArticleData = {
         {
           title: "Sunday 8 November at O'Connell St",
           list: [
-            "Doors opened from 12:00 that Sunday (usual Sundays from 14:00)",
+            "Doors opened from 12:00 that Sunday (a one-day exception; usual Sundays now open at 16:00)",
             "Bengals at Falcons, 15:30 Madrid time — NFL Madrid Game at the Bernabéu, on our screens (DAZN · Cuatro)",
             "From 19:00, more Sunday NFL on the screens",
             "Atlético Madrid v Barcelona, 21:00, the same day",
           ],
-          note: "Usual Sundays open at 14:00. Confirmed times for what is next are on What's On.",
+          note: "Usual Sundays now open at 16:00. Confirmed times for what is next are on What's On.",
         },
         {
           title: "An Irish pub meeting point near Sol",
@@ -79,12 +79,12 @@ export const WHERE_TO_WATCH_NFL: MatchArticleData = {
         {
           title: "Domingo 8 de noviembre en O'Connell St",
           list: [
-            "Aquel domingo abrimos desde las 12:00 (los domingos habituales, desde las 14:00)",
+            "Aquel domingo abrimos desde las 12:00 (excepción de un día; los domingos habituales abren ahora a las 16:00)",
             "Bengals–Falcons, 15:30 hora de Madrid — partido NFL en el Bernabéu, en nuestras pantallas (DAZN · Cuatro)",
             "Desde las 19:00, más NFL del domingo en las pantallas",
             "Atlético de Madrid–Barcelona, 21:00, el mismo día",
           ],
-          note: "Los domingos habituales abrimos a las 14:00. Lo que viene, con hora confirmada, está en la Agenda.",
+          note: "Los domingos habituales abrimos ahora a las 16:00. Lo que viene, con hora confirmada, está en la Agenda.",
         },
         {
           title: "Un pub irlandés, punto de encuentro junto a Sol",

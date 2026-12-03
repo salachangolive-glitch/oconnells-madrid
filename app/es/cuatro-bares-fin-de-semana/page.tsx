@@ -54,7 +54,7 @@ export default function EsFourBarsHubPage() {
           </Link>
           {" · "}
           <Link href={PATHS.usualSundayEs} className="text-gold underline">
-            El domingo habitual es a las 14:00
+            Horario habitual del domingo
           </Link>
         </p>
       </Section>

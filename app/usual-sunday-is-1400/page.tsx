@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo";
 import { ADDRESS } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Usual Sunday is 14:00 — 8 Nov 12:00 was a one-day exception",
+  title: "Usual Sunday is 16:00 — 8 Nov 12:00 was a one-day exception",
   description:
-    "O'Connell's usual Sunday is 14:00. Sunday 8 November 2026 opened at 12:00 as a one-day exception. That day has taken place. Usual hours are on the location page.",
+    "O'Connell's usual Sunday is 16:00. Sunday 8 November 2026 opened at 12:00 as a one-day exception. That day has taken place. Usual hours are on the location page.",
   path: PATHS.usualSundayEn,
 });
 
@@ -19,8 +19,8 @@ export default function UsualSundayPage() {
     <PageShell locale="en" altLangHref={PATHS.usualSundayEs}>
       <PageHero
         eyebrow="Past event · Sunday 8 November 2026 · one-day hours exception"
-        title="Usual Sunday is 14:00. That one was not."
-        lead="The hours on this pub still read Sunday from 14:00. Keep that for every other week. Sunday 8 November 2026 the lock turned at 12:00 so the room existed before the Madrid NFL game. Independent Irish pub on Espoz y Mina 7."
+        title="Usual Sunday is 16:00. That one was not."
+        lead="Usual Sundays now open at 16:00. Sunday 8 November 2026 the lock turned at 12:00 so the room existed before the Madrid NFL game — a one-day exception, not the usual hour. Independent Irish pub on Espoz y Mina 7."
       />
       <PastEventNotice locale="en" />
 
@@ -40,8 +40,7 @@ export default function UsualSundayPage() {
         <p>
           Do not mix the two Sunday clocks. Four Corner at Calle de la Victoria
           6 still opens from 14:00 until late, with sports screens — ask which
-          game is on. That is their hour, not ours. We are already open two
-          hours by then.
+          game is on. That is their hour, not ours. We open at 16:00.
         </p>
         <p>
           O&apos;Reilly&apos;s at Pasaje de Matheu 4 keeps 11:30–01:30.

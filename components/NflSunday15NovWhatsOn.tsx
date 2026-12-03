@@ -27,7 +27,7 @@ const COPY = {
       },
       { time: "22:25", games: ["49ers at Cowboys"] },
     ],
-    doors: "Sundays from 14:00. The same rows appear in Today and the next 7 days below when they pass the Confirmed rules.",
+    doors: "Sundays from 16:00. The same rows appear in Today and the next 7 days below when they pass the Confirmed rules.",
   },
   es: {
     title: "NFL semana 10 — domingo 15 de noviembre de 2026 (hora de Madrid)",
@@ -54,7 +54,7 @@ const COPY = {
       { time: "22:25", games: ["49ers en Cowboys"] },
     ],
     doors:
-      "Domingos desde las 14:00. Las mismas filas salen abajo en Hoy y los próximos 7 días cuando cumplen las reglas de Confirmado.",
+      "Domingos desde las 16:00. Las mismas filas salen abajo en Hoy y los próximos 7 días cuando cumplen las reglas de Confirmado.",
   },
 } as const;
 

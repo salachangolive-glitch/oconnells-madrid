@@ -35,7 +35,7 @@ const faq = [
   },
   {
     q: "¿A qué hora abrís el domingo?",
-    a: "Los domingos habituales abrimos a las 14:00 y cerramos a las 03:00.",
+    a: "Los domingos habituales abrimos a las 16:00 y cerramos a las 03:00.",
   },
 ];
 
@@ -76,7 +76,7 @@ export default function NflMadridPageEs() {
       <PageHero
         eyebrow="NFL junto a la Puerta del Sol · Espoz y Mina 7"
         title="Ver la NFL en Madrid en este pub irlandés junto a Sol"
-        lead="O'Connell St, en Espoz y Mina 7, junto a la Puerta del Sol, pone la NFL en las pantallas cuando la emitimos, junto al fútbol europeo. Pub irlandés y bar deportivo independiente; los domingos habituales abrimos a las 14:00. Los partidos confirmados, en hora de Madrid, están en la Agenda. Pregunta qué partido echan."
+        lead="O'Connell St, en Espoz y Mina 7, junto a la Puerta del Sol, pone la NFL en las pantallas cuando la emitimos, junto al fútbol europeo. Pub irlandés y bar deportivo independiente; los domingos habituales abrimos a las 16:00. Los partidos confirmados, en hora de Madrid, están en la Agenda. Pregunta qué partido echan."
       />
       <InteriorPhoto
         src="/images/interior/sports-aisle.webp"

@@ -10,7 +10,7 @@ import { ADDRESS, HOURS } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Saques ingleses sábado: reloj Madrid | O'Connell St",
   description:
-    "Saques ingleses de sábado en Espoz y Mina 7: Madrid va una hora por delante. La Agenda ya está en hora de Madrid. Sábado 14:00. CÓMO LLEGAR.",
+    "Saques ingleses de sábado en Espoz y Mina 7: Madrid va una hora por delante. La Agenda ya está en hora de Madrid. Sábado 16:00. CÓMO LLEGAR.",
   path: SATURDAY_CLOCK_PATHS.es,
   locale: "es",
 });
@@ -45,7 +45,7 @@ export default function RelojesMadridSaquesInglesesPage() {
           columna. No le sumes una segunda hora encima.
         </p>
       </Section>
-      <Section title="Esta puerta del sábado abre a las 14:00">
+      <Section title={`Esta puerta del sábado abre a las ${HOURS.sat.open}`}>
         <p>
           El sábado aquí es {HOURS.sat.open}–{HOURS.sat.close} — la línea de
           sábado ya publicada, no un horario nuevo. Un saque 12:30 Reino Unido

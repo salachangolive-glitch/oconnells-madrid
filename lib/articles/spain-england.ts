@@ -13,7 +13,7 @@ import type { MatchArticleData } from "@/components/MatchNewsArticle";
  *    (metro until about 01:30); EMT SE721 Canillejas–Estadio Metropolitano on
  *    match days, from 2 h before (emtmadrid.es, Oct 2026 notices).
  *  - TV: La 1 (owner/Radar verification 9 Nov 2026).
- *  - Meeting point for English fans. Sunday hours 14:00–03:00.
+ *  - Meeting point for English fans. Sunday hours now 16:00–03:00.
  */
 export const SPAIN_ENGLAND: MatchArticleData = {
   paths: {
@@ -50,7 +50,7 @@ export const SPAIN_ENGLAND: MatchArticleData = {
         {
           title: "Live on the big screen at O'Connell St",
           paras: [
-            "O'Connell St is open on Sundays from 14:00, open until 03:00. Plenty of time for a late lunch and a pint in the centre before kick-off, and no rush once the final whistle goes.",
+            "O'Connell St is open on Sundays from 16:00, open until 03:00. Plenty of time for a pint in the centre before a late kick-off, and no rush once the final whistle goes.",
             "Irish pub atmosphere a couple of minutes from Puerta del Sol: beer on tap, food from the kitchen and the match on the big screen on La 1. Spain supporters and England supporters, all welcome. English fans: a meeting point near Sol. No reservations: it's first come, first served, so on a big night it pays to arrive early.",
           ],
         },
@@ -110,7 +110,7 @@ export const SPAIN_ENGLAND: MatchArticleData = {
         {
           title: "En directo en pantalla grande en O'Connell St",
           paras: [
-            "O'Connell St abre los domingos desde las 14:00, abierto hasta las 03:00. Hay tiempo de sobra para comer tarde y tomar una cerveza en el centro antes del partido, y ninguna prisa al final.",
+            "O'Connell St abre los domingos desde las 16:00, abierto hasta las 03:00. Hay tiempo de sobra para tomar una cerveza en el centro antes de un saque tardío, y ninguna prisa al final.",
             "Ambiente de pub irlandés a un par de minutos de la Puerta del Sol: cerveza de grifo, comida de cocina y el partido en pantalla grande en La 1. Aficionados de España y de Inglaterra, todos bienvenidos. Aficionados ingleses: punto de encuentro junto a Sol. Por orden de llegada: en las noches grandes conviene venir pronto.",
           ],
         },

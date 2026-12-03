@@ -32,11 +32,11 @@ export const NFL_MEETING_POINT_SOL: MatchArticleData = {
         {
           title: "Sunday 8 November at Espoz y Mina 7",
           list: [
-            "Opened from 12:00 that Sunday (usual Sundays from 14:00)",
+            "Opened from 12:00 that Sunday (a one-day exception; usual Sundays now open at 16:00)",
             "Bengals at Falcons, 15:30 Madrid time — NFL Madrid Game at the Bernabéu, on our screens (DAZN · Cuatro)",
             "From 19:00, regroup at O'Connell St after the stadium",
           ],
-          note: "Usual Sundays open at 14:00. Confirmed times for what is next are on What's On.",
+          note: "Usual Sundays now open at 16:00. Confirmed times for what is next are on What's On.",
         },
         {
           title: "An Irish pub meeting point near Sol",
@@ -69,11 +69,11 @@ export const NFL_MEETING_POINT_SOL: MatchArticleData = {
         {
           title: "Domingo 8 de noviembre: Espoz y Mina 7",
           list: [
-            "Aquel domingo abrimos desde las 12:00 (los domingos habituales, desde las 14:00)",
+            "Aquel domingo abrimos desde las 12:00 (excepción de un día; los domingos habituales abren ahora a las 16:00)",
             "Bengals–Falcons, 15:30 hora de Madrid — partido NFL en el Bernabéu, en nuestras pantallas (DAZN · Cuatro)",
             "A partir de las 19:00, reencuentro en O'Connell St al volver del estadio",
           ],
-          note: "Los domingos habituales abrimos a las 14:00. Lo que viene, con hora confirmada, está en la Agenda.",
+          note: "Los domingos habituales abrimos ahora a las 16:00. Lo que viene, con hora confirmada, está en la Agenda.",
         },
         {
           title: "Un pub irlandés, punto de encuentro junto a Sol",

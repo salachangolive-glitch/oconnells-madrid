@@ -10,7 +10,7 @@ import { ADDRESS } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Liverpool 15:00 at the usual Sunday lock — O'Connell's",
   description:
-    "Crystal Palace vs Liverpool was 15:00 Madrid on Sunday 8 Nov — the hour O'Connell's usually opens. That Sunday we opened at 12:00. Usual Sundays from 14:00.",
+    "Crystal Palace vs Liverpool was 15:00 Madrid on Sunday 8 Nov. That Sunday we opened at 12:00, a one-day exception. Usual Sundays now open at 16:00.",
   path: PL_PATHS.liverpoolEn,
 });
 
@@ -19,13 +19,13 @@ export default function Liverpool1500Page() {
     <PageShell locale="en" altLangHref={PL_PATHS.liverpoolEs}>
       <PageHero
         eyebrow="Sunday 8 November · gold lettering, Espoz y Mina 7"
-        title="Liverpool is 15:00. That is this door's usual lock."
-        lead="Crystal Palace vs Liverpool kicked off at 15:00 Madrid time on Sunday 8 November 2026. On every other Sunday that is when O'Connell's turns the key. That Sunday the red facade was already open from 12:00. Independent Irish pub."
+        title="Liverpool was 15:00. That Sunday the door opened earlier."
+        lead="Crystal Palace vs Liverpool kicked off at 15:00 Madrid time on Sunday 8 November 2026. That Sunday the red facade was already open from 12:00, a one-day exception. Usual Sundays now open at 16:00. Independent Irish pub."
       />
 
-      <Section title="The chalkboard still says 14:00" featured>
+      <Section title="That week the chalkboard said 14:00" featured>
         <p>
-          {ADDRESS.full}. Usual Sunday is 14:00. The English clock this week
+          {ADDRESS.full}. That week the usual Sunday opening was 14:00; usual Sundays now open at 16:00. The English clock that week
           puts Palace vs Liverpool at {PL_KICKOFFS.palaceLiverpool.madrid} — one
           hour after that chalkboard, and the same hour a traveller still
           treats as “when the Irish door wakes.” This Sunday 8 November the
@@ -73,7 +73,7 @@ export default function Liverpool1500Page() {
         </p>
         <p>
           <Link href={PATHS.usualSundayEn} className="text-gold underline">
-            Usual Sunday is 14:00
+            Usual Sunday hours
           </Link>
           {" · "}
           <Link href={PATHS.hubEn} className="text-gold underline">

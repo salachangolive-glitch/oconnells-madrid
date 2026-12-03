@@ -85,7 +85,7 @@ export default function WhatsOnPage() {
       {/* Liverpool v Manchester United, PL MW11 (premierleague.com API: Sun 22 Nov 2026 16:30 GMT = 17:30 Madrid, Anfield; DAZN): build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-22" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          Premier League: Liverpool v Manchester United, Sunday 22 November, 17:30 (Anfield), live near Sol. Open on Sundays from 14:00.{" "}
+          Premier League: Liverpool v Manchester United, Sunday 22 November, 17:30 (Anfield), live near Sol. Open on Sundays from 16:00.{" "}
           <Link href="/news/liverpool-manchester-united-sunday-sol" className="text-gold underline">
             Liverpool v Man United: Sunday afternoon near Sol
           </Link>
@@ -112,7 +112,7 @@ export default function WhatsOnPage() {
       {/* Atlético v Real Betis, LaLiga J15 (laliga.com 2026-12-06T20:00Z = 21:00 Madrid, Metropolitano): build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-06" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga: Atlético de Madrid v Real Betis, Sunday 6 December, 21:00</strong> (Riyadh Air Metropolitano). Betis fans travelling up from Sevilla: meet near Sol before the match and come back after the final whistle — live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. Open on Sundays from 14:00. First come, first served.{" "}
+          <strong className="text-cream">LaLiga: Atlético de Madrid v Real Betis, Sunday 6 December, 21:00</strong> (Riyadh Air Metropolitano). Betis fans travelling up from Sevilla: meet near Sol before the match and come back after the final whistle — live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. Open on Sundays from 16:00. First come, first served.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
@@ -165,10 +165,10 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Atlético v Valencia 14:00 + Real Madrid v Osasuna 21:00, LaLiga J16 (laliga.com 13:00Z / 20:00Z): build-time date gate. Sunday doors 14:00 (owner via DG 30 Nov 2026 12:37) = Atlético kick-off. */}
+      {/* Real Madrid v Osasuna 21:00, LaLiga J16. Atlético v Valencia 14:00 is before Sunday doors (16:00, owner via DG 3 Dec 2026 01:21) and is not announced. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga double, Sunday 13 December:</strong> Atlético de Madrid v Valencia at 14:00 (Riyadh Air Metropolitano) and Real Madrid v Osasuna at 21:00 (Bernabéu), both live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. On Sundays we open at 14:00, the same time as the Atlético kick-off, so come at opening.{" "}
+          <strong className="text-cream">LaLiga, Sunday 13 December:</strong> Real Madrid v Osasuna at 21:00 (Bernabéu), live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. On Sundays we open at 16:00. First come, first served.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
@@ -269,7 +269,7 @@ export default function WhatsOnPage() {
           LaLiga: Real Madrid v Alavés, Saturday 28 November, 21:00 (Bernabéu), live near Sol. A fans meeting point near Sol before or after.{" "}
           {sat28Nov14NoticeActive()
             ? "Saturday 28 November we open exceptionally at 14:00."
-            : "Open on Saturdays from 15:00."}{" "}
+            : "Open on Saturdays from 16:00."}{" "}
           <Link href="/news/real-madrid-alaves-saturday-night-sol" className="text-gold underline">
             Real Madrid v Alavés: Saturday night near Sol
           </Link>
@@ -278,7 +278,7 @@ export default function WhatsOnPage() {
       {/* Arsenal v Manchester City, PL MW12 (premierleague.com API fixture 129033: Sun 29 Nov 2026 16:30 GMT = 17:30 Madrid, Emirates; DAZN): build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-29" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          Premier League: Arsenal v Manchester City, Sunday 29 November, 17:30 (Emirates Stadium), live near Sol. Open on Sundays from 14:00.{" "}
+          Premier League: Arsenal v Manchester City, Sunday 29 November, 17:30 (Emirates Stadium), live near Sol. Open on Sundays from 16:00.{" "}
           <Link href="/news/arsenal-manchester-city-sunday-sol" className="text-gold underline">
             Arsenal v Man City: Sunday afternoon near Sol
           </Link>
@@ -309,10 +309,10 @@ export default function WhatsOnPage() {
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
         <NflSunday15NovWhatsOn locale="en" />
       ) : null}
-      {/* Spain v England, UEFA Nations League; Radar file verified UEFA; on La 1. Sunday 14:00–03:00. */}
+      {/* Spain v England, UEFA Nations League; Radar file verified UEFA; on La 1. Sunday doors 16:00–03:00. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          UEFA Nations League: Spain v England, Sunday 15 November, 20:45 (Riyadh Air Metropolitano), on La 1, live on the big screen near Sol. Open on Sundays from 14:00 until 03:00. English fans: a meeting point near Sol. No reservations: first come, first served.{" "}
+          UEFA Nations League: Spain v England, Sunday 15 November, 20:45 (Riyadh Air Metropolitano), on La 1, live on the big screen near Sol. Open on Sundays from 16:00 until 03:00. English fans: a meeting point near Sol. No reservations: first come, first served.{" "}
           <Link href="/news/spain-england-sunday-night-sol" className="text-gold underline">
             Spain v England: Sunday night in Sol
           </Link>

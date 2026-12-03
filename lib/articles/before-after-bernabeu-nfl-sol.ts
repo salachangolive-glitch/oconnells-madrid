@@ -32,11 +32,11 @@ export const BEFORE_AFTER_BERNABEU_NFL: MatchArticleData = {
         {
           title: "Before the kickoff",
           list: [
-            "Opened from 12:00 on Sunday 8 November (usual Sundays from 14:00)",
+            "Opened from 12:00 on Sunday 8 November (a one-day exception; usual Sundays now open at 16:00)",
             "Bengals at Falcons, 15:30 Madrid time, at the Bernabéu",
             "No stadium ticket? The game was on our screens from 15:30 (DAZN · Cuatro)",
           ],
-          note: "Usual Sundays open at 14:00.",
+          note: "Usual Sundays now open at 16:00.",
         },
         {
           title: "After the game: from 19:00",
@@ -76,11 +76,11 @@ export const BEFORE_AFTER_BERNABEU_NFL: MatchArticleData = {
         {
           title: "Antes del partido",
           list: [
-            "Aquel domingo 8 de noviembre abrimos desde las 12:00 (los domingos habituales, desde las 14:00)",
+            "Aquel domingo 8 de noviembre abrimos desde las 12:00 (excepción de un día; los domingos habituales abren ahora a las 16:00)",
             "Bengals–Falcons, 15:30 hora de Madrid, en el Bernabéu",
             "¿Sin entrada? El partido estuvo en nuestras pantallas desde las 15:30 (DAZN · Cuatro)",
           ],
-          note: "Los domingos habituales abrimos a las 14:00.",
+          note: "Los domingos habituales abrimos ahora a las 16:00.",
         },
         {
           title: "Después del partido: desde las 19:00",

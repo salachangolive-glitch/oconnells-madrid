@@ -27,7 +27,7 @@ export const NEWCASTLE_ARSENAL: MatchArticleData = {
       eyebrow: "Premier League · Saturday 21 November 2026 · 18:30",
       h1: "Newcastle v Arsenal: Saturday Premier League from St James' Park",
       lead:
-        "Newcastle host Arsenal at St James' Park on Saturday 21 November, the Saturday after the Nations League break in Madrid. English football on the screens at O'Connell St, an Irish pub at Espoz y Mina 7 next to Puerta del Sol, opens at 15:00 and runs until 03:30 — a meeting point near Sol for Premier League fans.",
+        "Newcastle host Arsenal at St James' Park on Saturday 21 November, the Saturday after the Nations League break in Madrid. English football on the screens at O'Connell St, an Irish pub at Espoz y Mina 7 next to Puerta del Sol, opens at 16:00 and runs until 03:30 — a meeting point near Sol for Premier League fans.",
       screeningName: "Newcastle v Arsenal live on screen at O'Connell St",
       sections: [
         {
@@ -43,7 +43,7 @@ export const NEWCASTLE_ARSENAL: MatchArticleData = {
         {
           title: "Watch it near Puerta del Sol",
           paras: [
-            "On Saturdays O'Connell St opens at 15:00. Come in early if several Premier League or LaLiga games overlap — ask at the bar which feed is on DAZN. No reservations: first come, first served.",
+            "On Saturdays O'Connell St opens at 16:00. Come in early if several Premier League or LaLiga games overlap — ask at the bar which feed is on DAZN. No reservations: first come, first served.",
             "The same weekend, Real Madrid play Celta at the Bernabéu on Saturday night. See the guide in the links below if you are planning a double-header.",
           ],
         },
@@ -80,7 +80,7 @@ export const NEWCASTLE_ARSENAL: MatchArticleData = {
       eyebrow: "Premier League · sábado 21 de noviembre de 2026 · 18:30",
       h1: "Newcastle–Arsenal: sábado de Premier desde St James' Park",
       lead:
-        "El Newcastle recibe al Arsenal en St James' Park el sábado 21 de noviembre, el sábado después del parón de Liga de Naciones en Madrid. Fútbol inglés en pantalla en O'Connell St, pub irlandés en Espoz y Mina 7 junto a Puerta del Sol: abre a las 15:00 y cierra a las 03:30 — punto de encuentro junto a Sol para aficionados de la Premier.",
+        "El Newcastle recibe al Arsenal en St James' Park el sábado 21 de noviembre, el sábado después del parón de Liga de Naciones en Madrid. Fútbol inglés en pantalla en O'Connell St, pub irlandés en Espoz y Mina 7 junto a Puerta del Sol: abre a las 16:00 y cierra a las 03:30 — punto de encuentro junto a Sol para aficionados de la Premier.",
       screeningName:
         "Newcastle–Arsenal en directo en pantalla en O'Connell St",
       sections: [
@@ -97,7 +97,7 @@ export const NEWCASTLE_ARSENAL: MatchArticleData = {
         {
           title: "Verlo junto a Puerta del Sol",
           paras: [
-            "Los sábados O'Connell St abre a las 15:00. Ven con tiempo si coinciden varios partidos de Premier o LaLiga — pregunta en barra qué señal está en DAZN. Por orden de llegada.",
+            "Los sábados O'Connell St abre a las 16:00. Ven con tiempo si coinciden varios partidos de Premier o LaLiga — pregunta en barra qué señal está en DAZN. Por orden de llegada.",
             "Ese mismo fin de semana, el Real Madrid juega contra el Celta en el Bernabéu el sábado por la noche. Consulta la guía en los enlaces si quieres encadenar partidos.",
           ],
         },

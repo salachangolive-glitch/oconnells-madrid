@@ -76,7 +76,7 @@ export const NATIONS_FINALS_TWICKENHAM: MatchArticleData = {
         {
           title: "Before and after",
           paras: [
-            `Meet here before the Friday night double-header or the Saturday afternoon pair, then come back after Scotland v Argentina and the France v South Africa final on Sunday. This weekend: Friday 16:00–03:30; Saturday 28 November we open exceptionally at ${SAT_28_NOV_EXCEPTIONAL_OPEN} (not the usual 15:00) until 03:30; Sunday 14:00–03:00.`,
+            `Meet here before the Friday night double-header or the Saturday afternoon pair, then come back after Scotland v Argentina and the France v South Africa final on Sunday. That weekend: Friday 16:00–03:30; Saturday 28 November we opened exceptionally at ${SAT_28_NOV_EXCEPTIONAL_OPEN} until 03:30; Sunday we opened 14:00–03:00. Usual weekend doors now open at 16:00.`,
           ],
         },
         {
@@ -139,7 +139,7 @@ export const NATIONS_FINALS_TWICKENHAM: MatchArticleData = {
         {
           title: "Antes y después",
           paras: [
-            `Queda aquí antes del doble del viernes o del sábado por la tarde, y vuelve después de Escocia–Argentina y la final Francia–Sudáfrica del domingo. Este fin de semana: viernes 16:00–03:30; sábado 28 de noviembre abrimos excepcionalmente a las ${SAT_28_NOV_EXCEPTIONAL_OPEN} (no a las 15:00 habituales) hasta las 03:30; domingo 14:00–03:00.`,
+            `Queda aquí antes del doble del viernes o del sábado por la tarde, y vuelve después de Escocia–Argentina y la final Francia–Sudáfrica del domingo. Aquel fin de semana: viernes 16:00–03:30; sábado 28 de noviembre abrimos excepcionalmente a las ${SAT_28_NOV_EXCEPTIONAL_OPEN} hasta las 03:30; el domingo abrimos 14:00–03:00. El fin de semana habitual abre ahora a las 16:00.`,
           ],
         },
         {

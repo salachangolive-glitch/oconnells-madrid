@@ -8,9 +8,9 @@ import { buildMetadata } from "@/lib/seo";
 import { ADDRESS } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "El domingo habitual es a las 14:00 — el 8 nov a las 12:00 fue excepción",
+  title: "El domingo habitual es a las 16:00 — el 8 nov a las 12:00 fue excepción",
   description:
-    "El domingo habitual de O'Connell's es a las 14:00. El 8 de noviembre de 2026 abrimos a las 12:00, excepción de un día. Aquel día ya ha tenido lugar. Horario habitual en la página de ubicación.",
+    "El domingo habitual de O'Connell's es a las 16:00. El 8 de noviembre de 2026 abrimos a las 12:00, excepción de un día. Aquel día ya ha tenido lugar. Horario habitual en la página de ubicación.",
   path: PATHS.usualSundayEs,
   locale: "es",
 });
@@ -20,8 +20,8 @@ export default function EsUsualSundayPage() {
     <PageShell locale="es" altLangHref={PATHS.usualSundayEn}>
       <PageHero
         eyebrow="Evento pasado · domingo 8 de noviembre de 2026 · excepción de un día"
-        title="El domingo habitual es a las 14:00. Aquel no."
-        lead="El horario de este pub sigue diciendo domingo desde las 14:00. Dejadlo para el resto de semanas. El domingo 8 de noviembre de 2026 el cerrojo giró a las 12:00 para que la sala existiera antes del partido NFL de Madrid. Pub irlandés independiente en Espoz y Mina 7."
+        title="El domingo habitual es a las 16:00. Aquel no."
+        lead="Los domingos habituales abrimos ahora a las 16:00. El domingo 8 de noviembre de 2026 el cerrojo giró a las 12:00 para que la sala existiera antes del partido NFL de Madrid — excepción de un día, no la hora habitual. Pub irlandés independiente en Espoz y Mina 7."
       />
       <PastEventNotice locale="es" />
 
@@ -45,7 +45,7 @@ export default function EsUsualSundayPage() {
           No mezcléis los dos relojes del domingo. Four Corner en Calle de la
           Victoria 6 sigue abriendo desde las 14:00 hasta la madrugada, con
           pantallas de deporte — pregunta qué partido echan. Esa es su hora,
-          no la nuestra. Para entonces nosotros ya llevamos dos horas abiertos.
+          no la nuestra. Nosotros abrimos a las 16:00.
         </p>
         <p>
           O&apos;Reilly&apos;s en Pasaje de Matheu 4 mantiene el 11:30–01:30.

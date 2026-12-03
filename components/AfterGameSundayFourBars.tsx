@@ -10,8 +10,8 @@ const BARS = [
     name: "O'Connell's",
     address: "Calle de Espoz y Mina 7, 28012 Madrid (Maps: O'Connell St)",
     maps: BAR_MAPS.oconnells,
-    noteEn: "This door — red facade, gold lettering. Sunday 8 Nov from 12:00 (usual Sunday is 14:00).",
-    noteEs: "Esta puerta — fachada roja, rótulo dorado. Domingo 8 nov desde las 12:00 (el domingo habitual es 14:00).",
+    noteEn: "This door — red facade, gold lettering. Sunday 8 Nov from 12:00 (a one-day exception; usual Sundays now open at 16:00).",
+    noteEs: "Esta puerta — fachada roja, rótulo dorado. Domingo 8 nov desde las 12:00 (excepción de un día; los domingos habituales abren ahora a las 16:00).",
   },
   {
     name: "Dubliners",

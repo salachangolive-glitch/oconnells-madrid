@@ -10,7 +10,7 @@ import { ADDRESS } from "@/lib/venue";
  * Fixture/kick-off: allianzstadiumtwickenham.com (Sun 29 13:10 GMT = 14:10 Madrid),
  * re-verified by Radar; final 16:40 GMT = 17:40 Madrid.
  * Owner 22 Nov 19:42: all six finals matches live on our screens. No channel named.
- * Sunday hours 14:00–03:00 (hub + RugbyFinalsWeekendBanner, commit 628ff9c).
+ * That Sunday (29 Nov 2026) doors opened at 14:00. Usual Sundays now open at 16:00.
  * Published 28 Nov 2026 by the "OC eventos importantes con antelación" routine.
  */
 export const SCOTLAND_ARGENTINA_RUGBY_SUNDAY: MatchArticleData = {
@@ -33,13 +33,13 @@ export const SCOTLAND_ARGENTINA_RUGBY_SUNDAY: MatchArticleData = {
       address: ADDRESS.full,
       mapsLabel: "Open directions (Google Maps)",
       fcfs: "No reservations — first come, first served.",
-      solProximity: "Less than a minute from Puerta del Sol. Sunday doors open at 14:00.",
+      solProximity: "Less than a minute from Puerta del Sol. That Sunday doors opened at 14:00. Usual Sundays now open at 16:00.",
     },
     es: {
       address: ADDRESS.full,
       mapsLabel: "Cómo llegar (Google Maps)",
       fcfs: "Sin reservas: por orden de llegada.",
-      solProximity: "A menos de un minuto de la Puerta del Sol. El domingo abrimos a las 14:00.",
+      solProximity: "A menos de un minuto de la Puerta del Sol. Aquel domingo abrimos a las 14:00. Los domingos habituales abren ahora a las 16:00.",
     },
   },
   copy: {
@@ -56,7 +56,7 @@ export const SCOTLAND_ARGENTINA_RUGBY_SUNDAY: MatchArticleData = {
         {
           title: "Sunday at a glance (Madrid time)",
           list: [
-            "14:00 — doors open at O'Connell St",
+            "14:00 — doors opened that Sunday at O'Connell St",
             "14:10 — Scotland v Argentina",
             "17:40 — France v South Africa, the final",
           ],
@@ -79,13 +79,13 @@ export const SCOTLAND_ARGENTINA_RUGBY_SUNDAY: MatchArticleData = {
           ],
           extra: {
             lang: "es-AR",
-            text: "Hinchas de Los Pumas: Escocia–Argentina, domingo 29 de noviembre a las 14:10 (hora de Madrid), en directo en nuestras pantallas en O'Connell St, Calle de Espoz y Mina 7, a menos de un minuto de la Puerta del Sol. Abrimos a las 14:00; sin reservas.",
+            text: "Hinchas de Los Pumas: Escocia–Argentina, domingo 29 de noviembre a las 14:10 (hora de Madrid), en directo en nuestras pantallas en O'Connell St, Calle de Espoz y Mina 7, a menos de un minuto de la Puerta del Sol. Aquel domingo abrimos a las 14:00; sin reservas.",
           },
         },
         {
           title: "After the final",
           paras: [
-            "On Sunday we are open from 14:00 until 03:00, so there is no rush once the final whistle goes at Twickenham. Same door before, between and after.",
+            "That Sunday we were open from 14:00 until 03:00, so there was no rush once the final whistle went at Twickenham. Same door before, between and after. Usual Sundays now open at 16:00.",
           ],
           note:
             "Fixtures and kick-offs from allianzstadiumtwickenham.com (Twickenham time + 1 hour = Madrid time). Kick-offs can move — check on the day. We do not name a broadcaster on this page.",
@@ -121,7 +121,7 @@ export const SCOTLAND_ARGENTINA_RUGBY_SUNDAY: MatchArticleData = {
         {
           title: "El domingo de un vistazo (hora de Madrid)",
           list: [
-            "14:00 — abrimos en O'Connell St",
+            "14:00 — aquel domingo abrimos en O'Connell St",
             "14:10 — Escocia–Argentina",
             "17:40 — Francia–Sudáfrica, la final",
           ],
@@ -144,13 +144,13 @@ export const SCOTLAND_ARGENTINA_RUGBY_SUNDAY: MatchArticleData = {
           ],
           extra: {
             lang: "en",
-            text: "Scotland fans: Scotland v Argentina, Sunday 29 November at 14:10 Madrid time, live on our screens at O'Connell St, Calle de Espoz y Mina 7, less than a minute from Puerta del Sol. Doors at 14:00; no reservations.",
+            text: "Scotland fans: Scotland v Argentina, Sunday 29 November at 14:10 Madrid time, live on our screens at O'Connell St, Calle de Espoz y Mina 7, less than a minute from Puerta del Sol. That Sunday doors opened at 14:00; no reservations.",
           },
         },
         {
           title: "Después de la final",
           paras: [
-            "El domingo abrimos de 14:00 a 03:00, así que no hay prisa cuando suene el pitido final en Twickenham. La misma puerta antes, entre partidos y después.",
+            "Aquel domingo abrimos de 14:00 a 03:00, así que no hubo prisa cuando sonó el pitido final en Twickenham. La misma puerta antes, entre partidos y después. Los domingos habituales abren ahora a las 16:00.",
           ],
           note:
             "Cruces y horarios según allianzstadiumtwickenham.com (hora de Twickenham + 1 hora = hora de Madrid). Pueden cambiar: compruébalo el mismo día. No citamos cadena en esta página.",

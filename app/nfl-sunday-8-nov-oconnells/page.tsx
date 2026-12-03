@@ -12,7 +12,7 @@ export const metadata = buildMetadata({
   noindex: true,
   title: "Sunday 8 Nov at O'Connell's — past NFL Sunday",
   description:
-    "Sunday 8 November 2026 at O'Connell's, Espoz y Mina 7: doors from 12:00, Bengals vs Falcons 15:30. That day has taken place. Usual Sundays from 14:00. See What's On.",
+    "Sunday 8 November 2026 at O'Connell's, Espoz y Mina 7: doors from 12:00, Bengals vs Falcons 15:30. That day has taken place. Usual Sundays now open at 16:00. See What's On.",
   path: PATHS.sundayEn,
 });
 
@@ -22,13 +22,13 @@ export default function SundayNflPage() {
       <PageHero
         eyebrow="Past event · Sunday 8 November 2026"
         title="NFL Sunday at O'Connell's, near Sol"
-        lead="That Sunday we opened from 12:00 (usual Sunday is 14:00). Irish pub at Espoz y Mina 7, by Puerta del Sol. Independent Irish pub. Bengals vs Falcons was at 15:30."
+        lead="That Sunday we opened from 12:00, a one-day exception. Usual Sundays now open at 16:00. Irish pub at Espoz y Mina 7, by Puerta del Sol. Bengals vs Falcons was at 15:30."
       />
       <PastEventNotice locale="en" />
 
       <Section title="Why we open at midday" featured>
         <p>
-          {ADDRESS.full}. Usual Sundays start at 14:00. Sunday 8 November we
+          {ADDRESS.full}. Usual Sundays now open at 16:00. Sunday 8 November we
           unlocked the door at 12:00 so the room was already moving before the
           Madrid game. {WEEKEND_HOURS.sun8NovNoteEn}
         </p>

@@ -44,7 +44,7 @@ export const SPAIN_CHILE_RUGBY: MatchArticleData = {
         {
           title: "Meeting point near Puerta del Sol",
           paras: [
-            "On Saturdays O'Connell St opens at 15:00, open until 03:30. Puerta del Sol is an easy place for Chilean visitors, Erasmus groups and friends to agree a pin in the centre before metro or Cercanías towards Leganés.",
+            "On Saturdays O'Connell St opens at 16:00, open until 03:30. Puerta del Sol is an easy place for Chilean visitors, Erasmus groups and friends to agree a pin in the centre before metro or Cercanías towards Leganés.",
             "If you are watching at the pub instead of at the ground, the match is on our screens on Movistar Plus+. Ask at the bar which feed is on. No reservations: first come, first served.",
           ],
         },
@@ -95,7 +95,7 @@ export const SPAIN_CHILE_RUGBY: MatchArticleData = {
         {
           title: "Punto de encuentro junto a Sol",
           paras: [
-            "Los sábados O'Connell St abre a las 15:00, abierto hasta las 03:30. Puerta del Sol es un sitio fácil para quedar con visitantes chilenos, grupos Erasmus y amigos en el centro antes del metro o Cercanías hacia Leganés.",
+            "Los sábados O'Connell St abre a las 16:00, abierto hasta las 03:30. Puerta del Sol es un sitio fácil para quedar con visitantes chilenos, grupos Erasmus y amigos en el centro antes del metro o Cercanías hacia Leganés.",
             "Si prefieres verlo en el pub y no en el campo, el partido está en nuestras pantallas en Movistar Plus+. Pregunta en barra qué señal hay. Por orden de llegada.",
           ],
         },

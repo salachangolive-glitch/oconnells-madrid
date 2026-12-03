@@ -5,7 +5,7 @@ import type { MatchArticleData } from "@/components/MatchNewsArticle";
  * routine "eventos importantes", Radar 16 Nov §7: los 3 pubs, OC angle Premier).
  * footballapi.pulselive.com (premierleague.com) compSeason 841, fixture 129033,
  * read 17 Nov 2026: Sun 29 Nov 2026 16:30 GMT = 17:30 Madrid, Emirates Stadium.
- * Premier League on DAZN (owner rule). Sunday doors 14:00.
+ * Premier League on DAZN (owner rule). Sunday doors now 16:00 (owner via DG 3 Dec 2026).
  */
 export const ARSENAL_MANCITY: MatchArticleData = {
   paths: {
@@ -46,7 +46,7 @@ export const ARSENAL_MANCITY: MatchArticleData = {
           title: "Getting to O'Connell St",
           paras: [
             "We are at Calle de Espoz y Mina 7, a short walk from Puerta del Sol. Sol station (Metro and Cercanías) comes out right on the square; from there head for Calle de Espoz y Mina and look for number 7, a red facade with gold O'CONNELL ST. lettering above the door. The directions link below opens the Maps pin for this pub — two Irish pub listings can share number 7, so follow the O'Connell St one.",
-            "On Sundays O'Connell St opens at 14:00 and stays open until 03:00, so there is time for lunch in the centre before kick-off and the evening LaLiga games afterwards.",
+            "On Sundays O'Connell St opens at 16:00 and stays open until 03:00.",
           ],
         },
         {
@@ -97,7 +97,7 @@ export const ARSENAL_MANCITY: MatchArticleData = {
           title: "Cómo llegar a O'Connell St",
           paras: [
             "Estamos en la calle de Espoz y Mina 7, a pocos pasos de Puerta del Sol. La estación de Sol (Metro y Cercanías) sale a la misma plaza; desde ahí ve a la calle de Espoz y Mina y busca el número 7: fachada roja con letras doradas O'CONNELL ST. sobre la puerta.",
-            "Los domingos O'Connell St abre a las 14:00 y cierra a las 03:00. Si coinciden varios partidos, pregunta en barra qué pantalla tiene el del Emirates.",
+            "Los domingos O'Connell St abre a las 16:00 y cierra a las 03:00. Si coinciden varios partidos, pregunta en barra qué pantalla tiene el del Emirates.",
           ],
         },
       ],

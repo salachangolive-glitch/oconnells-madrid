@@ -51,7 +51,7 @@ export default function FourBarsHubPage() {
           </Link>
           {" · "}
           <Link href={PATHS.usualSundayEn} className="text-gold underline">
-            Usual Sunday is 14:00
+            Usual Sunday hours
           </Link>
         </p>
       </Section>
