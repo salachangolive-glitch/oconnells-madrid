@@ -68,6 +68,7 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
       address: "O'Connell St · Calle de Espoz y Mina 7 · junto a la Puerta del Sol, Madrid.",
       links: [
         { href: "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol", label: "El Clásico de baloncesto: plan de la tarde" },
+        { href: "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol", label: "Hoy: horarios de la noche" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Horario y ubicación" },
       ],
@@ -123,6 +124,7 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
       address: "O'Connell St · Calle de Espoz y Mina 7 · near Puerta del Sol, Madrid.",
       links: [
         { href: "/news/real-madrid-barcelona-basketball-thursday-sol", label: "Basketball's El Clásico: your evening plan" },
+        { href: "/news/real-madrid-barcelona-basketball-tonight-timeline-sol", label: "Tonight: evening timeline" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Opening hours and location" },
       ],

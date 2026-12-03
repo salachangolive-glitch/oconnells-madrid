@@ -154,6 +154,10 @@ export default function WhatsOnPage() {
           <Link href="/news/barca-fans-madrid-basketball-clasico-sol" className="text-gold underline">
             Barça fans in Madrid: meeting point near Sol
           </Link>
+          {" · "}
+          <Link href="/news/real-madrid-barcelona-basketball-tonight-timeline-sol" className="text-gold underline">
+            Tonight: when to arrive and after the game
+          </Link>
         </p>
       ) : null}
       {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}

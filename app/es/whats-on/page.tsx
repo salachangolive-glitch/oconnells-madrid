@@ -162,6 +162,10 @@ export default function EsWhatsOnPage() {
           <Link href="/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol" className="text-gold underline">
             Afición del Barça en Madrid: punto de encuentro junto a Sol
           </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol" className="text-gold underline">
+            Hoy: a qué hora llegar y después del partido
+          </Link>
         </p>
       ) : null}
       {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}
