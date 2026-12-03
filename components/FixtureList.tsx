@@ -8,6 +8,8 @@ import {
   getAgendaCandidatesWindow,
   isOnNow,
   isTodaySlot,
+  isAgendaListSlot,
+  AGENDA_LIST_BUFFER_DAYS,
   isWeekSlot,
   madridTodayYmd,
   isScreeningTbc,
@@ -152,10 +154,10 @@ export function FixtureList({ locale = "en" }: { locale?: Locale }) {
   // Lighter HTML (24 Oct 2026): ship only rows the client clock can still
   // show before the next daily rebuild. Next 7 days = 7-day window + 2 days
   // buffer (same rule as the home strip); Today = rows dated up to today + 2.
-  const rows = getAgendaCandidatesWindow(now);
+  const rows = getAgendaCandidatesWindow(now, AGENDA_LIST_BUFFER_DAYS);
   const todayRows = rows.filter((f) => f.date <= addMadridDays(today, 2));
   const todayCount = rows.filter((f) => isTodaySlot(f, today, now)).length;
-  const weekCount = rows.filter((f) => isWeekSlot(f, today, now)).length;
+  const weekCount = rows.filter((f) => isAgendaListSlot(f, today, now)).length;
 
   const weekTitle = isEs ? "Próximos 7 días" : "Next 7 days";
 
@@ -190,7 +192,7 @@ export function FixtureList({ locale = "en" }: { locale?: Locale }) {
               key={f.id}
               f={f}
               locale={locale}
-              visible={isWeekSlot(f, today, now)}
+              visible={isAgendaListSlot(f, today, now)}
               onNow={false}
             />
           ))}

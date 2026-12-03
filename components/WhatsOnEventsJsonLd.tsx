@@ -7,7 +7,8 @@ import {
   getAgendaCandidatesWindow,
   isScreeningTbc,
   isTodaySlot,
-  isWeekSlot,
+  AGENDA_LIST_BUFFER_DAYS,
+  isAgendaListSlot,
   madridIso,
   madridTodayYmd,
   type Fixture,
@@ -24,9 +25,9 @@ type Locale = "en" | "es";
  */
 export function whatsOnEventFixtures(now = agendaBuildNow()): Fixture[] {
   const today = madridTodayYmd(now);
-  return getAgendaCandidatesWindow(now).filter(
+  return getAgendaCandidatesWindow(now, AGENDA_LIST_BUFFER_DAYS).filter(
     (f) =>
-      (isTodaySlot(f, today, now) || isWeekSlot(f, today, now)) &&
+      (isTodaySlot(f, today, now) || isAgendaListSlot(f, today, now)) &&
       !isScreeningTbc(f) &&
       !f.pubEvent &&
       fixtureStartMs(f) != null,
