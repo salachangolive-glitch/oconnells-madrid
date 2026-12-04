@@ -15,7 +15,7 @@ export const DOMINGO_13_LALIGA_SOL = {
     eyebrow: "LaLiga · domingo 13 de diciembre de 2026 · J16 · punto de encuentro",
     h1: "Dos derbis valencianos en un domingo: cómo queda O'Connell St junto a Sol",
     lead:
-      "El domingo 13 de diciembre Madrid juega dos partidos de LaLiga que interesan a la afición che: Atlético–Valencia a las 14:00 en el Riyadh Air Metropolitano y Real Madrid–Osasuna a las 21:00 en el Bernabéu. En O'Connell St, pub irlandés en Calle de Espoz y Mina 7, a menos de un minuto de Puerta del Sol, reunís al grupo con una sola dirección: sin reservas, acceso por orden de llegada.",
+      "El domingo 13 de diciembre Madrid juega dos partidos de LaLiga que interesan a la afición visitante española (Valencia y Osasuna): Atlético–Valencia a las 14:00 en el Riyadh Air Metropolitano y Real Madrid–Osasuna a las 21:00 en el Bernabéu. En O'Connell St, pub irlandés en Calle de Espoz y Mina 7, a menos de un minuto de Puerta del Sol, reunís al grupo con una sola dirección: sin reservas, acceso por orden de llegada.",
     alt: "Sala de O'Connell St junto a Puerta del Sol, punto de encuentro de domingo",
     meetingFold: {
       address: "O'Connell St · Calle de Espoz y Mina 7 · junto a Puerta del Sol, Madrid.",

@@ -172,7 +172,11 @@ export default function WhatsOnPage() {
       {/* Real Madrid v Osasuna 21:00, LaLiga J16. Atlético v Valencia 14:00 is before Sunday doors (16:00, owner via DG 3 Dec 2026 01:21) and is not announced. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga, Sunday 13 December:</strong> Real Madrid v Osasuna at 21:00 (Bernabéu), live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. On Sundays we open at 16:00. First come, first served.{" "}
+          <strong className="text-cream">LaLiga, Sunday 13 December:</strong> Real Madrid v Osasuna at 21:00 (Bernabéu), live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. Atlético v Valencia at 14:00 is not screened before Sunday opening (16:00); after the Metropolitano, meeting point at Espoz y Mina 7. First come, first served.{" "}
+          <Link href="/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
+            Sunday 13: Atlético–Valencia and Real Madrid–Osasuna near Sol (Español)
+          </Link>
+          {" · "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
@@ -182,6 +186,14 @@ export default function WhatsOnPage() {
           >
             Open directions
           </a>
+        </p>
+      ) : null}
+      {madridTodayYmd(agendaBuildNow()) >= "2026-12-03" && madridTodayYmd(agendaBuildNow()) <= "2026-12-17" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">EuroLeague, Thursday 17 December:</strong> Real Madrid v Valencia Basket at 20:45 (Movistar Arena). Valencia supporters: meeting point at O&apos;Connell St, Espoz y Mina 7, near Sol — and live on our screens. No booking.{" "}
+          <Link href="/es/noticias/aficion-valencia-basket-jueves-movistar-sol" hrefLang="es" className="text-gold underline">
+            Valencia Basket fans: Thu 17 Dec near Sol (Español)
+          </Link>
         </p>
       ) : null}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-15" ? (
