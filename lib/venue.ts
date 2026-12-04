@@ -212,6 +212,7 @@ export const EN_PATHS = [
   "/news/real-madrid-crvena-zvezda-thursday-sol",
   "/news/real-madrid-barcelona-basketball-thursday-sol",
   "/news/tottenham-fulham-thursday-night-sol",
+  "/news/espanyol-alaves-friday-night-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol",
   "/news/new-years-eve-sol-practical-guide",
@@ -293,6 +294,7 @@ export const ES_PATHS = [
   "/es/noticias/real-madrid-crvena-zvezda-jueves-sol",
   "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol",
   "/es/noticias/tottenham-fulham-jueves-sol",
+  "/es/noticias/espanyol-alaves-viernes-sol",
   "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
   "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol",
   "/es/noticias/nochevieja-sol-guia-practica",
@@ -390,6 +392,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/real-madrid-barcelona-basketball-thursday-sol":
     "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol",
   "/news/tottenham-fulham-thursday-night-sol": "/es/noticias/tottenham-fulham-jueves-sol",
+  "/news/espanyol-alaves-friday-night-sol": "/es/noticias/espanyol-alaves-viernes-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol":
     "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol":
