@@ -17,9 +17,9 @@ import {
 } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Irish pub near Sol — how to get here",
+  title: "Irish pub Madrid — irish bar Puerta del Sol",
   description:
-    "Irish pub and sports bar at Calle de Espoz y Mina 7, 28012 Madrid, near Puerta del Sol. GET DIRECTIONS on the O'Connell St Maps pin.",
+    "Irish pub Madrid at Espoz y Mina 7 — irish bar Puerta del Sol by Sol. Sports bar. GET DIRECTIONS on the O'Connell St Maps pin.",
   path: "/location",
 });
 
@@ -36,6 +36,25 @@ export default function LocationPage() {
         alt="O'Connell St on Calle de Espoz y Mina near Puerta del Sol"
         className="mb-10"
       />
+      <Section title="Irish pub Madrid · irish bar Puerta del Sol">
+        <p>
+          Searches for an irish pub Madrid or an irish bar Puerta del Sol should
+          use this listing at {ADDRESS.full}: Irish pub and sports bar a short
+          walk from the square, with confirmed football on{" "}
+          <Link href="/whats-on" className="text-cream underline">
+            What&apos;s On
+          </Link>
+          . For Premier weekends:{" "}
+          <Link href="/premier-league" className="text-cream underline">
+            Premier League pub Madrid
+          </Link>
+          {" · "}
+          <Link href="/watch-football-madrid" className="text-cream underline">
+            watch football in Sol
+          </Link>
+          .
+        </p>
+      </Section>
       <Section title="Address & hours">
         <p>{ADDRESS.full}</p>
         <p>
