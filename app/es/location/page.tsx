@@ -17,9 +17,9 @@ import {
 } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Pub irlandés cerca de Sol — cómo llegar",
+  title: "Pub irlandés Madrid — bar irlandés Puerta del Sol",
   description:
-    "Pub irlandés y bar deportivo en Calle de Espoz y Mina 7, 28012 Madrid, junto a Puerta del Sol. CÓMO LLEGAR en el pin de O'Connell St.",
+    "Pub irlandés Madrid en Espoz y Mina 7 — bar irlandés Puerta del Sol junto a Sol. CÓMO LLEGAR en el pin de O'Connell St.",
   path: "/es/location",
   locale: "es",
 });
@@ -37,6 +37,25 @@ export default function EsLocationPage() {
         alt="O'Connell St en Calle de Espoz y Mina, cerca de Sol"
         className="mb-10"
       />
+      <Section title="Pub irlandés Madrid · bar irlandés Puerta del Sol">
+        <p>
+          Si buscas un pub irlandés Madrid o un bar irlandés Puerta del Sol, esta
+          ficha en {ADDRESS.full} es la puerta correcta: pub irlandés y bar
+          deportivo junto a la plaza, con fútbol confirmado en la{" "}
+          <Link href="/es/whats-on" className="text-cream underline">
+            Agenda
+          </Link>
+          . Para Premier:{" "}
+          <Link href="/es/premier-league" className="text-cream underline">
+            pub de Premier League en Madrid
+          </Link>
+          {" · "}
+          <Link href="/es/watch-football-madrid" className="text-cream underline">
+            ver fútbol en Sol
+          </Link>
+          .
+        </p>
+      </Section>
       <Section title="Dirección y horarios">
         <p>{ADDRESS.full}</p>
         <p>

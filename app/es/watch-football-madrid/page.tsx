@@ -74,6 +74,15 @@ export default function EsWatchFootballPage() {
       </Section>
       <Section title="Preguntas frecuentes">
         <div>
+          <h3 className="font-semibold">¿Dónde ver fútbol en Sol?</h3>
+          <p>
+            Las búsquedas de ver fútbol en Sol deben caer en {ADDRESS.full}: este
+            pub irlandés lista saques confirmados en la Agenda, en hora de
+            Madrid. CÓMO LLEGAR abajo usa el pin de O&apos;Connell St — no otra
+            puerta del mismo número en la calle.
+          </p>
+        </div>
+        <div>
           <h3 className="font-semibold">¿Qué partidos ponéis?</h3>
           <p>
             Solo fútbol (y otros deportes) que la Agenda marca Confirmado, con

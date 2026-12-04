@@ -73,6 +73,15 @@ export default function WatchFootballPage() {
       </Section>
       <Section title="FAQ">
         <div>
+          <h3 className="font-semibold">Where to watch football near Sol?</h3>
+          <p>
+            Watch football Sol searches should land on {ADDRESS.full}: this Irish
+            pub lists confirmed kickoffs on What&apos;s On in Madrid time. GET
+            DIRECTIONS below uses the O&apos;Connell St Maps pin — not a
+            neighbouring door on the same street number.
+          </p>
+        </div>
+        <div>
           <h3 className="font-semibold">What matches do you show?</h3>
           <p>
             Only football (and other sport) that What&apos;s On marks Confirmed,
