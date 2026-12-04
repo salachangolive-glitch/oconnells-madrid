@@ -180,7 +180,11 @@ export default function EsWhatsOnPage() {
       {/* Real Madrid–Osasuna 21:00, LaLiga J16. Atlético–Valencia 14:00 queda antes de la apertura dominical (16:00, dueño vía DG 3 dic 2026 01:21) y no se anuncia. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga, domingo 13 de diciembre:</strong> Real Madrid–Osasuna a las 21:00 (Bernabéu), en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos a las 16:00. Por orden de llegada.{" "}
+          <strong className="text-cream">LaLiga, domingo 13 de diciembre:</strong> Real Madrid–Osasuna a las 21:00 (Bernabéu), en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Atlético–Valencia a las 14:00 no se emite antes de la apertura dominical (16:00); después del Metropolitano, punto de encuentro en Espoz y Mina 7. Por orden de llegada.{" "}
+          <Link href="/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol" className="text-gold underline">
+            Domingo 13: Atlético–Valencia y Real Madrid–Osasuna en Sol
+          </Link>
+          {" · "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
@@ -190,6 +194,14 @@ export default function EsWhatsOnPage() {
           >
             Cómo llegar
           </a>
+        </p>
+      ) : null}
+      {madridTodayYmd(agendaBuildNow()) >= "2026-12-03" && madridTodayYmd(agendaBuildNow()) <= "2026-12-17" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, jueves 17 de diciembre:</strong> Real Madrid–Valencia Basket a las 20:45 (Movistar Arena). Afición del Valencia: punto de encuentro en O&apos;Connell St, Espoz y Mina 7, junto a Sol — y en directo en nuestras pantallas. Sin reservas.{" "}
+          <Link href="/es/noticias/aficion-valencia-basket-jueves-movistar-sol" className="text-gold underline">
+            Afición Valencia Basket: jueves 17 dic en Sol
+          </Link>
         </p>
       ) : null}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-15" ? (
