@@ -113,7 +113,7 @@ export default function HomePage() {
 
       {/* Live Sports / What's On */}
       <HowToGetHere locale="en" />
-      <FixtureStrip locale="en" windowOnly />
+      <FixtureStrip locale="en" windowOnly homeHighlight />
       <HomeComingUp locale="en" />
       <p className="mb-12 max-w-2xl text-sm text-cream-muted sm:text-base">
         This Irish pub at Puerta del Sol is also a Premier League pub in Madrid:

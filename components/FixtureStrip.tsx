@@ -16,10 +16,16 @@ import {
   type Fixture,
 } from "@/lib/fixtures";
 import { OnNowBadge } from "@/components/FixtureList";
-import { PremierLeagueLines } from "@/components/PremierLeagueLines";
+import { CompetitionLines } from "@/components/PremierLeagueLines";
+import {
+  getHomeWeekendSportsFixtures,
+  homeSportsSectionTitle,
+  isWeekendSportsDay,
+} from "@/lib/home-sports-highlight";
 import { MAPS_URL } from "@/lib/venue";
 
 const STRIP_LIMIT = 3;
+const HOME_WEEKEND_STRIP_LIMIT = 12;
 
 type Locale = "en" | "es";
 
@@ -27,17 +33,19 @@ function FixtureRow({
   f,
   locale,
   onNow,
+  hideStatusLabel,
 }: {
   f: Fixture;
   locale: Locale;
   onNow: boolean;
+  hideStatusLabel?: boolean;
 }) {
   const isEs = locale === "es";
   return (
     <article className="pl-0">
       <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold">
         {displayCompetition(f.competition)}
-        {f.kickoffMadrid ? (
+        {f.kickoffMadrid && !hideStatusLabel ? (
           <span className="ml-2 tracking-[0.12em] text-cream-muted">
             · {isScreeningTbc(f) ? (isEs ? "Por confirmar" : "To be confirmed") : isEs ? "Confirmado" : "Confirmed"}
           </span>
@@ -70,6 +78,7 @@ export function FixtureStrip({
   showDirections = true,
   maxRows,
   windowOnly = false,
+  homeHighlight = false,
 }: {
   locale?: Locale;
   /** false: no own H2 (the page already has a heading above the strip). */
@@ -87,26 +96,42 @@ export function FixtureStrip({
    * visible slots (pruneNeverVisible). Full list = What's On.
    */
   windowOnly?: boolean;
+  /** Home: weekend block title + Sat/Sun rows from the agenda (see lib/home-sports-highlight.ts). */
+  homeHighlight?: boolean;
 }) {
   const isEs = locale === "es";
   const now = agendaBuildNow();
   const today = madridTodayYmd(now);
+  const weekendHome = Boolean(homeHighlight && windowOnly && isWeekendSportsDay(now));
+  const stripLimit = weekendHome ? HOME_WEEKEND_STRIP_LIMIT : STRIP_LIMIT;
+  const weekendRows = weekendHome ? getHomeWeekendSportsFixtures(now) : [];
   const rows =
-    maxRows && maxRows > 0
-      ? getUpcomingFixtures(today, now).slice(0, maxRows)
-      : windowOnly
-        ? pruneNeverVisible(getAgendaCandidatesWindow(now), STRIP_LIMIT, now)
-        : getAgendaCandidates(now);
+    weekendHome
+      ? weekendRows
+      : maxRows && maxRows > 0
+        ? getUpcomingFixtures(today, now).slice(0, maxRows)
+        : windowOnly
+          ? pruneNeverVisible(getAgendaCandidatesWindow(now), stripLimit, now)
+          : getAgendaCandidates(now);
+  const visibleSource = weekendHome
+    ? weekendRows
+    : getUpcomingFixtures(today, now);
   const visibleIds = new Set(
-    getUpcomingFixtures(today, now)
-      .slice(0, STRIP_LIMIT)
-      .map((f) => f.id),
+    visibleSource.slice(0, stripLimit).map((f) => f.id),
   );
 
-  const title = isEs ? "Deportes en directo" : "Live sports";
+  const title = homeHighlight && windowOnly
+    ? homeSportsSectionTitle(locale, now)
+    : isEs
+      ? "Deportes en directo"
+      : "Live sports";
   const empty = isEs
-    ? "Retransmitimos grandes eventos deportivos durante la semana — fútbol, NBA, rugby, Fórmula 1 y tenis cuando su emisión está confirmada. Consulta la Agenda para los próximos 7 días."
-    : "We show major live sport throughout the week — football, NBA, rugby, Formula 1 and tennis when confirmed. Check What’s On for the next 7 days.";
+    ? weekendHome
+      ? "Premier League, LaLiga, Ligue 1, Serie A, baloncesto y más cuando figuran en la Agenda. Los sábados y domingos abrimos a las 16:00 — en pantalla solo lo que cae después de esa hora."
+      : "Retransmitimos grandes eventos deportivos durante la semana — fútbol, Premier League, LaLiga, Ligue 1, Serie A, NBA, rugby, Fórmula 1 y tenis cuando figuran en la Agenda."
+    : weekendHome
+      ? "Premier League, LaLiga, Ligue 1, Serie A, basketball and more when they are on the agenda. We open at 16:00 on Saturdays and Sundays — on-screen listings are for kickoffs from 16:00 onwards."
+      : "We show major live sport throughout the week — football, Premier League, LaLiga, Ligue 1, Serie A, NBA, rugby, Formula 1 and tennis when they are on What’s On.";
   const moreHref = isEs ? "/es/whats-on" : "/whats-on";
   const more = isEs ? "Agenda" : "What's On";
   const cta = isEs ? "Cómo llegar" : "Get directions";
@@ -133,7 +158,7 @@ export function FixtureStrip({
         </Link>
       </div>
       <div className="pub-rule mb-6" />
-      <div data-fx-root="strip" data-fx-limit={STRIP_LIMIT}>
+      <div data-fx-root="strip" data-fx-limit={stripLimit}>
         <ul className="flex flex-col gap-7">
           {rows.map((f) => (
             <li
@@ -143,7 +168,12 @@ export function FixtureStrip({
               {...fixtureDataAttrs(f)}
               data-fx-off={!visibleIds.has(f.id) ? "" : undefined}
             >
-              <FixtureRow f={f} locale={locale} onNow={isOnNow(f, now)} />
+              <FixtureRow
+                f={f}
+                locale={locale}
+                onNow={isOnNow(f, now)}
+                hideStatusLabel={weekendHome}
+              />
             </li>
           ))}
         </ul>
@@ -156,7 +186,13 @@ export function FixtureStrip({
           {empty}
         </p>
       </div>
-      <PremierLeagueLines locale={locale} windowOnly={windowOnly} />
+      {!weekendHome ? (
+        <>
+          <CompetitionLines locale={locale} competition="pl" windowOnly={windowOnly} />
+          <CompetitionLines locale={locale} competition="ligue1" windowOnly={windowOnly} />
+          <CompetitionLines locale={locale} competition="seriea" windowOnly={windowOnly} />
+        </>
+      ) : null}
       {showDirections ? (
         <p className="mt-7">
           <a

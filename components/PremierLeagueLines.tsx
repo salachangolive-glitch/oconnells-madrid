@@ -28,9 +28,19 @@ const COMPETITIONS = {
     en: "Confirmed Champions League in the next 7 days, Madrid time:",
     es: "Champions League confirmada en los próximos 7 días, hora de Madrid:",
   },
+  ligue1: {
+    name: "Ligue 1",
+    en: "Confirmed Ligue 1 in the next 7 days, Madrid time:",
+    es: "Ligue 1 confirmada en los próximos 7 días, hora de Madrid:",
+  },
+  seriea: {
+    name: "Serie A",
+    en: "Confirmed Serie A in the next 7 days, Madrid time:",
+    es: "Serie A confirmada en los próximos 7 días, hora de Madrid:",
+  },
 } as const;
 
-export function PremierLeagueLines({
+export function CompetitionLines({
   locale,
   competition = "pl",
   windowOnly = false,
@@ -89,3 +99,6 @@ export function PremierLeagueLines({
     </div>
   );
 }
+
+/** @deprecated Use CompetitionLines */
+export const PremierLeagueLines = CompetitionLines;

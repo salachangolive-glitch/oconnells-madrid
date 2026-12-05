@@ -114,7 +114,7 @@ export default function EsHomePage() {
       </section>
 
       <HowToGetHere locale="es" />
-      <FixtureStrip locale="es" windowOnly />
+      <FixtureStrip locale="es" windowOnly homeHighlight />
       <HomeComingUp locale="es" />
       <p className="mb-12 max-w-2xl text-sm text-cream-muted sm:text-base">
         Este pub irlandés en Sol es también un pub de Premier League en Madrid:
