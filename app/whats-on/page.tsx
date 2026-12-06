@@ -188,6 +188,24 @@ export default function WhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">LaLiga, Sunday 20 December:</strong> Getafe v Levante at 18:30 (Coliseum), live on our screens at O&apos;Connell St, Espoz y Mina 7. Rayo v Málaga at 14:00 in Vallecas is not screened before Sunday opening (16:00); after the match, meeting point at the same address. First come, first served.{" "}
+          <Link href="/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
+            Sunday 20: Rayo–Málaga and Getafe–Levante near Sol (Español)
+          </Link>
+          {" · "}
+          <a
+            href={GBP_MAPS_CID_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-event="directions"
+            className="text-gold underline"
+          >
+            Open directions
+          </a>
+        </p>
+      ) : null}
       {madridTodayYmd(agendaBuildNow()) >= "2026-12-03" && madridTodayYmd(agendaBuildNow()) <= "2026-12-17" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 17 December:</strong> Real Madrid v Valencia Basket at 20:45 (Movistar Arena). Valencia supporters: meeting point at O&apos;Connell St, Espoz y Mina 7, near Sol — and live on our screens. No booking.{" "}
