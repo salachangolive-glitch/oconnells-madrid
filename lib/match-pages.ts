@@ -34,6 +34,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/tottenham-fulham-thursday-night-sol", "/es/noticias/tottenham-fulham-jueves-sol", "2026-12-03T21:00:00+01:00"),
   ...pair("/news/espanyol-alaves-friday-night-sol", "/es/noticias/espanyol-alaves-viernes-sol", "2026-12-04T21:00:00+01:00"),
   ...pair("/news/manchester-city-brentford-saturday-night-sol", "/es/noticias/manchester-city-brentford-sabado-sol", "2026-12-05T21:00:00+01:00"),
+  ...pair("/news/tottenham-arsenal-sunday-afternoon-sol", "/es/noticias/tottenham-arsenal-domingo-sol", "2026-12-06T17:30:00+01:00"),
   ...pair("/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol", null, "2026-12-13T21:00:00+01:00"),
   ...pair("/es/noticias/aficion-valencia-basket-jueves-movistar-sol", null, "2026-12-17T20:45:00+01:00"),
   ...pair("/news/barca-fans-madrid-basketball-clasico-sol", "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol", "2026-12-03T20:45:00+01:00"),

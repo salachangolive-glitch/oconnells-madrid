@@ -55,6 +55,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/espanyol-alaves-viernes-sol": "2026-12-04",
   "/news/manchester-city-brentford-saturday-night-sol": "2026-12-05",
   "/es/noticias/manchester-city-brentford-sabado-sol": "2026-12-05",
+  "/news/tottenham-arsenal-sunday-afternoon-sol": "2026-12-06",
+  "/es/noticias/tottenham-arsenal-domingo-sol": "2026-12-06",
   "/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol": "2026-12-13",
   "/es/noticias/aficion-valencia-basket-jueves-movistar-sol": "2026-12-17",
   "/news/duran-duran-madrid-gig-night-sol": "2026-11-07",
