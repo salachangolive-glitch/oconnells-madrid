@@ -309,6 +309,7 @@ export const ES_PATHS = [
   "/es/noticias/futbol-domingo-sol-8-nov",
   "/es/noticias/cuatro-bares-finde-sol",
   "/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol",
+  "/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol",
   "/es/cuatro-bares-fin-de-semana",
   "/es/fin-de-semana-nfl-oconnells",
   "/es/nfl-domingo-8-nov-oconnells",
