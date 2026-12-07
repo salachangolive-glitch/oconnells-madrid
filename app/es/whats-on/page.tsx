@@ -132,6 +132,14 @@ export default function EsWhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-07" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">LaLiga, lunes 7 de diciembre:</strong> Sevilla–Málaga a las 21:00 (Ramón Sánchez-Pizjuán), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7, junto a Sol. Por orden de llegada.{" "}
+          <Link href="/es/noticias/sevilla-malaga-lunes-sol" className="text-gold underline">
+            Sevilla–Málaga: guía del lunes en Sol
+          </Link>
+        </p>
+      ) : null}
       {/* Barcelona–Man City (mar 8 dic) + Arsenal–Real Madrid (mié 9 dic), Champions fase liga: match.uefa.com/v5 ids 2049644 / 2049653, ambos 20:00Z = 21:00 Madrid. Build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

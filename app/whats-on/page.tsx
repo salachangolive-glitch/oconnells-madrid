@@ -124,6 +124,18 @@ export default function WhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-07" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">LaLiga, Monday 7 December:</strong> Sevilla v Málaga at 21:00 (Ramón Sánchez-Pizjuán), live on our screens at O&apos;Connell St, Espoz y Mina 7, near Sol. First come, first served.{" "}
+          <Link href="/news/sevilla-malaga-monday-night-sol" className="text-gold underline">
+            Sevilla–Málaga Monday guide
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/sevilla-malaga-lunes-sol" hrefLang="es" className="text-gold underline">
+            Sevilla–Málaga (Español)
+          </Link>
+        </p>
+      ) : null}
       {/* Barcelona v Man City (Tue 8 Dec) + Arsenal v Real Madrid (Wed 9 Dec), UCL league phase: match.uefa.com/v5 ids 2049644 / 2049653, both 20:00Z = 21:00 Madrid. Build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
