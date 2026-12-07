@@ -68,6 +68,22 @@ export function DrinksSolLanding({ locale = "en" }: { locale?: "en" | "es" }) {
         )}
       </Section>
 
+      <Section title={isEs ? "Ven con tu grupo" : "Bring your group"}>
+        {isEs ? (
+          <p>
+            Ven con tu grupo de amigos o del trabajo a tomar algo en pleno
+            centro, junto a la Puerta del Sol, y seguid la noche hasta las
+            03:00 o las 03:30.
+          </p>
+        ) : (
+          <p>
+            Bring your group of friends or colleagues for drinks right in the
+            centre, next to Puerta del Sol, and keep the night going until
+            03:00 or 03:30.
+          </p>
+        )}
+      </Section>
+
       <Section
         title={
           isEs
