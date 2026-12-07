@@ -145,6 +145,10 @@ export default function EsAboutPage() {
           <Link href="/es/erasmus" className="text-cream underline">
             Ambiente internacional
           </Link>
+          {" · "}
+          <Link href="/es/copas-sol" className="text-cream underline">
+            Copas junto a Sol
+          </Link>
         </p>
       </Section>
     </PageShell>

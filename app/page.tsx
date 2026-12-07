@@ -237,6 +237,11 @@ export default function HomePage() {
             Erasmus in Madrid: Thursday nights next to Sol →
           </Link>
         </p>
+        <p className="mt-2">
+          <Link href="/drinks-sol" className="text-sm text-gold hover:text-cream">
+            Drinks next to Sol, and after the office Christmas dinner →
+          </Link>
+        </p>
       </section>
 
       {/* About brief — real facts only */}

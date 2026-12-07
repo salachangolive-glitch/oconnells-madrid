@@ -239,6 +239,14 @@ export default function EsHomePage() {
             Erasmus en Madrid: los jueves, junto a Sol →
           </Link>
         </p>
+        <p className="mt-2">
+          <Link
+            href="/es/copas-sol"
+            className="text-sm text-gold hover:text-cream"
+          >
+            Copas junto a Sol y después de la cena de empresa →
+          </Link>
+        </p>
       </section>
 
       <section className="mb-12 max-w-2xl">

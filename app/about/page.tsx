@@ -142,6 +142,10 @@ export default function AboutPage() {
           <Link href="/erasmus" className="text-cream underline">
             International crowd
           </Link>
+          {" · "}
+          <Link href="/drinks-sol" className="text-cream underline">
+            Drinks near Sol
+          </Link>
         </p>
       </Section>
     </PageShell>
