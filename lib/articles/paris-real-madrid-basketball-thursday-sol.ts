@@ -78,6 +78,7 @@ export const PARIS_RM_BASKET_THURSDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/paris-real-madrid-thursday-evening-plan-sol", label: "Thursday evening plan: 18:00 to 20:45" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
@@ -128,6 +129,7 @@ export const PARIS_RM_BASKET_THURSDAY: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/paris-real-madrid-plan-tarde-jueves-sol", label: "Plan de tarde del jueves: de 18:00 a 20:45" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/location", label: "Ubicación" },

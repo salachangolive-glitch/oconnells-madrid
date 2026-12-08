@@ -221,6 +221,7 @@ export const EN_PATHS = [
   "/news/nfl-week-14-sunday-plan-sol",
   "/news/real-madrid-dubai-basketball-fans-meeting-point-sol",
   "/news/paris-real-madrid-basketball-thursday-night-sol",
+  "/news/paris-real-madrid-thursday-evening-plan-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol",
   "/news/new-years-eve-sol-practical-guide",
@@ -313,6 +314,7 @@ export const ES_PATHS = [
   "/es/noticias/nfl-semana-14-domingo-sol",
   "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol",
   "/es/noticias/paris-real-madrid-baloncesto-jueves-sol",
+  "/es/noticias/paris-real-madrid-plan-tarde-jueves-sol",
   "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
   "/es/noticias/aficion-valencia-basket-jueves-movistar-sol",
   "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol",
@@ -424,6 +426,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/nfl-week-14-sunday-plan-sol": "/es/noticias/nfl-semana-14-domingo-sol",
   "/news/real-madrid-dubai-basketball-fans-meeting-point-sol": "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol",
   "/news/paris-real-madrid-basketball-thursday-night-sol": "/es/noticias/paris-real-madrid-baloncesto-jueves-sol",
+  "/news/paris-real-madrid-thursday-evening-plan-sol": "/es/noticias/paris-real-madrid-plan-tarde-jueves-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol":
     "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol":

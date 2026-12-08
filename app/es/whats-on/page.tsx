@@ -170,6 +170,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/paris-real-madrid-basketball-thursday-night-sol" hrefLang="en" className="text-gold underline">
             Paris v Real Madrid (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/paris-real-madrid-plan-tarde-jueves-sol" className="text-gold underline">
+            Plan del jueves: 18:00, chupitos a 1 € y salto a las 20:45
+          </Link>
+          {" · "}
+          <Link href="/news/paris-real-madrid-thursday-evening-plan-sol" hrefLang="en" className="text-gold underline">
+            Thursday plan (English)
+          </Link>
         </p>
       ) : null}
       {/* Leinster–Sale Sharks, Champions Cup J2: epcrugby.com 293332, 17:30Z = 18:30 Madrid. Artículo 8 dic 2026. */}

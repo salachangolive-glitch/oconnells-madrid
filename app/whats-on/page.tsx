@@ -170,6 +170,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/paris-real-madrid-baloncesto-jueves-sol" hrefLang="es" className="text-gold underline">
             Paris–Real Madrid (Español)
           </Link>
+          {" · "}
+          <Link href="/news/paris-real-madrid-thursday-evening-plan-sol" className="text-gold underline">
+            Thursday plan: 18:00 doors, €1 shots, 20:45 tip-off
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/paris-real-madrid-plan-tarde-jueves-sol" hrefLang="es" className="text-gold underline">
+            Plan del jueves (Español)
+          </Link>
         </p>
       ) : null}
       {/* Leinster v Sale Sharks, Champions Cup R2: epcrugby.com match 293332, 17:30Z = 18:30 Madrid (Sat 12 Dec, Laya Arena). Article 8 Dec 2026. */}
