@@ -21,9 +21,9 @@ export const AFICION_OSASUNA_DICIEMBRE = {
     description:
       "Real Madrid–Osasuna el domingo 13 de diciembre (21:00, Bernabéu) y CF Rayo Majadahonda–Osasuna el miércoles 16 (21:00, Copa del Rey en Majadahonda): en directo en nuestras pantallas y punto de encuentro en O'Connell St, Espoz y Mina 7, junto a Sol.",
     eyebrow: "LaLiga y Copa del Rey · diciembre 2026 · afición navarra · junto a Sol",
-    h1: "Afición de Osasuna: dos noches en Madrid con base en Espoz y Mina 7",
+    h1: "Rojillos en Madrid: Bernabéu un domingo, Copa un miércoles, misma puerta en Sol",
     lead:
-      "Si el calendario os trae al Bernabéu un domingo y a Majadahonda un miércoles de Copa, conviene fijar un solo sitio en el centro: O'Connell St, pub irlandés en Calle de Espoz y Mina 7, a menos de un minuto de Puerta del Sol. Los dos partidos de las 21:00 se siguen en directo en nuestras pantallas; antes y después del campo podéis reunir al grupo aquí sin cambiar de barrio.",
+      "Dos partidos del Osasuna en la Comunidad de Madrid en la misma semana — Liga en el Bernabéu y dieciseisavos de Copa en Majadahonda —, ambos a las 21:00. O'Connell St, pub irlandés en Calle de Espoz y Mina 7, queda a pasos de Puerta del Sol: compartid esa dirección con el grupo y volved al centro después del pitido. Los dos encuentros van en directo en nuestras pantallas para quien no viaje al campo o quiera reunirse antes.",
     sportsEventName: "Real Madrid–Osasuna (LaLiga)",
     dir: "Cómo llegar (Google Maps)",
     meetingFold: {
@@ -74,21 +74,23 @@ export const AFICION_OSASUNA_DICIEMBRE = {
         ],
       },
       plan: {
-        title: "Organizar el fin de semana y el miércoles",
+        title: "Calendario de esa semana (hora de Madrid)",
         paras: [
-          "Domingo 13: los domingos abrimos a las 16:00 — ideal para quedar antes de ir al Bernabéu o para ver el Real Madrid–Osasuna aquí.",
-          "Miércoles 16: los miércoles seguimos el horario publicado en esta web, 18:00–03:00, con tiempo de sobra antes del saque de Copa.",
-          "Una sola dirección para WhatsApp: Calle de Espoz y Mina 7.",
+          "Domingo 13 de diciembre, 21:00 — Real Madrid–CA Osasuna, Santiago Bernabéu, LaLiga jornada 16.",
+          "Miércoles 16 de diciembre, 21:00 — CF Rayo Majadahonda–CA Osasuna, Estadio Cerro del Espino, Copa del Rey dieciseisavos.",
+          "Los dos saques entran en el horario de O'Connell St publicado en esta web; en el pub se emiten en directo en nuestras pantallas.",
         ],
       },
     },
-    hoursTitle: "Horario en O'Connell St (estos días)",
+    hoursTitle: "Horario de O'Connell St (según esta web)",
     hoursBullets: [
-      "Domingo 13 de diciembre de 2026: 16:00–03:00",
-      "Miércoles 16 de diciembre de 2026: 18:00–03:00",
+      "Lunes a jueves: 18:00–03:00",
+      "Viernes y sábado: 16:00–03:30",
+      "Domingo: 16:00–03:00",
+      "Domingo 13 y miércoles 16 de diciembre de 2026: los partidos de las 21:00 quedan dentro de esas franjas; en directo en nuestras pantallas.",
     ],
     hoursNote:
-      "Mismo cierre de madrugada que el horario publicado en la página de ubicación de esta web (lun–jue hasta las 03:00; domingos desde las 16:00 hasta las 03:00).",
+      "Horario publicado en la página de ubicación de O'Connell St. Esta guía no modifica el resto del sitio.",
     getting: "Dónde estamos",
     links: [
       { href: "/es/whats-on", label: "Agenda" },
