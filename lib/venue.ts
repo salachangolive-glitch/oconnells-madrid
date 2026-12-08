@@ -314,6 +314,7 @@ export const ES_PATHS = [
   "/es/noticias/antes-despues-bernabeu-nfl-sol",
   "/es/noticias/futbol-domingo-sol-8-nov",
   "/es/noticias/cuatro-bares-finde-sol",
+  "/es/noticias/aficion-osasuna-diciembre-sol",
   "/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol",
   "/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol",
   "/es/cuatro-bares-fin-de-semana",

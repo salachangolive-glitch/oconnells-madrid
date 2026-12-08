@@ -190,6 +190,14 @@ export default function EsWhatsOnPage() {
         </p>
       ) : null}
       {/* Real Madrid–Osasuna 21:00, LaLiga J16. Atlético–Valencia 14:00 queda antes de la apertura dominical (16:00, dueño vía DG 3 dic 2026 01:21) y no se anuncia. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-16" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Afición de Osasuna en diciembre:</strong> Real Madrid–Osasuna domingo 13 a las 21:00 (Bernabéu) y Rayo Majadahonda–Osasuna miércoles 16 a las 21:00 (Copa del Rey, Majadahonda), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7.{" "}
+          <Link href="/es/noticias/aficion-osasuna-diciembre-sol" className="text-gold underline">
+            Guía afición Osasuna: dic 2026 en Sol
+          </Link>
+        </p>
+      ) : null}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, domingo 13 de diciembre:</strong> Real Madrid–Osasuna a las 21:00 (Bernabéu), en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Atlético–Valencia a las 14:00 no se emite antes de la apertura dominical (16:00); después del Metropolitano, punto de encuentro en Espoz y Mina 7. Por orden de llegada.{" "}

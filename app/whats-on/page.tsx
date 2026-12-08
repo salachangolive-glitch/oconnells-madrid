@@ -189,6 +189,14 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-16" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Osasuna fans in Madrid, December:</strong> Real Madrid v Osasuna Sunday 13 at 21:00 (Bernabéu) and Rayo Majadahonda v Osasuna Wednesday 16 at 21:00 (Copa del Rey, Majadahonda), live on our screens at O&apos;Connell St, Espoz y Mina 7.{" "}
+          <Link href="/es/noticias/aficion-osasuna-diciembre-sol" hrefLang="es" className="text-gold underline">
+            Osasuna fans guide: December 2026 near Sol (Español)
+          </Link>
+        </p>
+      ) : null}
       {/* Real Madrid v Osasuna 21:00, LaLiga J16. Atlético v Valencia 14:00 is before Sunday doors (16:00, owner via DG 3 Dec 2026 01:21) and is not announced. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
