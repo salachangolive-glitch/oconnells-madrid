@@ -159,6 +159,58 @@ export default function WhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {/* EuroLeague Paris Basketball v Real Madrid: E2026 game 154, 19:45Z = 20:45 Madrid (Thu 10 Dec, Adidas Arena). Article 8 Dec 2026. Build-time date gate. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-10" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">EuroLeague, Thursday 10 December:</strong> Paris Basketball v Real Madrid at 20:45 (Adidas Arena, Paris), live on our screens at O&apos;Connell St. We open at 18:00.{" "}
+          <Link href="/news/paris-real-madrid-basketball-thursday-night-sol" className="text-gold underline">
+            Paris v Real Madrid: Thursday night near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/paris-real-madrid-baloncesto-jueves-sol" hrefLang="es" className="text-gold underline">
+            Paris–Real Madrid (Español)
+          </Link>
+        </p>
+      ) : null}
+      {/* Leinster v Sale Sharks, Champions Cup R2: epcrugby.com match 293332, 17:30Z = 18:30 Madrid (Sat 12 Dec, Laya Arena). Article 8 Dec 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-12" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Champions Cup rugby, Saturday 12 December:</strong> Leinster v Sale Sharks at 18:30 Madrid time (Laya Arena, Dublin). Fans&apos; meeting point at Espoz y Mina 7 from 16:00, live on our screens.{" "}
+          <Link href="/news/leinster-sale-champions-cup-saturday-sol" className="text-gold underline">
+            Leinster v Sale: Irish rugby Saturday near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-champions-cup-sabado-sol" hrefLang="es" className="text-gold underline">
+            Leinster–Sale (Español)
+          </Link>
+        </p>
+      ) : null}
+      {/* NFL Week 14 Sunday: nfl.com by-week/week-14 — 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. SNF 02:20 Mon not promised in full (Sun close 03:00). Article 8 Dec 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL Week 14, Sunday 13 December:</strong> 19:00 early games incl. Chiefs at Bengals, 22:05 Chargers at Raiders, 22:25 Giants at Seahawks and Rams at 49ers (Madrid time). Open 16:00–03:00, live on our screens.{" "}
+          <Link href="/news/nfl-week-14-sunday-plan-sol" className="text-gold underline">
+            NFL Week 14: Sunday plan near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-14-domingo-sol" hrefLang="es" className="text-gold underline">
+            NFL semana 14 (Español)
+          </Link>
+        </p>
+      ) : null}
+      {/* Real Madrid v Dubai Basketball, EuroLeague R20: E2026 game 195, 20:00Z = 21:00 Madrid, confirmedHour (DG 23 Nov: feed beats movistararena.es 20:00). Article 8 Dec 2026 (T-21). */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-29" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">EuroLeague, Tuesday 29 December:</strong> Real Madrid v Dubai Basketball at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/real-madrid-dubai-basketball-fans-meeting-point-sol" className="text-gold underline">
+            Real Madrid v Dubai: fans&apos; meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
+            Real Madrid–Dubai (Español)
+          </Link>
+        </p>
+      ) : null}
       {/* Real Madrid v FC Barcelona, EuroLeague R15 (E2026 game 145 + Movistar Arena: Thu 3 Dec 20:45 Madrid): build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-03" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

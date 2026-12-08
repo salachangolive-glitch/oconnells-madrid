@@ -19,6 +19,10 @@ const NOTES: { day: string; en?: [string, string]; es?: [string, string] }[] = [
   { day: "2026-11-29", en: ["/news/arsenal-manchester-city-sunday-sol", "Arsenal v Man City · Sun 29 Nov"], es: ["/es/noticias/arsenal-manchester-city-domingo-sol", "Arsenal–Man City · dom 29 nov"] },
   { day: "2026-12-03", en: ["/news/real-madrid-barcelona-basketball-thursday-sol", "Real Madrid v Barça basketball · Thu 3 Dec"], es: ["/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol", "Real Madrid–Barça baloncesto · jue 3 dic"] },
   { day: "2026-12-03", en: ["/news/real-madrid-barcelona-basketball-tonight-timeline-sol", "Real Madrid v Barça tonight: timeline · Thu 3 Dec"], es: ["/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol", "Real Madrid–Barça hoy: horarios · jue 3 dic"] },
+  { day: "2026-12-10", en: ["/news/paris-real-madrid-basketball-thursday-night-sol", "Paris v Real Madrid basketball · Thu 10 Dec"], es: ["/es/noticias/paris-real-madrid-baloncesto-jueves-sol", "Paris–Real Madrid baloncesto · jue 10 dic"] },
+  { day: "2026-12-12", en: ["/news/leinster-sale-champions-cup-saturday-sol", "Leinster v Sale Sharks rugby · Sat 12 Dec"], es: ["/es/noticias/leinster-sale-champions-cup-sabado-sol", "Leinster–Sale Sharks rugby · sáb 12 dic"] },
+  { day: "2026-12-13", en: ["/news/nfl-week-14-sunday-plan-sol", "NFL Week 14 Sunday plan · Sun 13 Dec"], es: ["/es/noticias/nfl-semana-14-domingo-sol", "NFL semana 14, el domingo · dom 13 dic"] },
+  { day: "2026-12-29", en: ["/news/real-madrid-dubai-basketball-fans-meeting-point-sol", "Real Madrid v Dubai Basketball · Tue 29 Dec"], es: ["/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", "Real Madrid–Dubai Basketball · mar 29 dic"] },
   { day: "2026-12-31", en: ["/news/new-years-eve-sol-practical-guide", "New Year's Eve near Sol: practical guide · Thu 31 Dec"], es: ["/es/noticias/nochevieja-sol-guia-practica", "Nochevieja junto a Sol: guía práctica · jue 31 dic"] },
 ];
 

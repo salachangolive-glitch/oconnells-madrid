@@ -159,6 +159,58 @@ export default function EsWhatsOnPage() {
           </a>
         </p>
       ) : null}
+      {/* Euroliga Paris Basketball–Real Madrid: E2026 partido 154, 19:45Z = 20:45 Madrid (jue 10 dic). Artículo 8 dic 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-10" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, jueves 10 de diciembre:</strong> Paris Basketball–Real Madrid a las 20:45 (Adidas Arena, París), en directo en nuestras pantallas en O&apos;Connell St. Abrimos a las 18:00.{" "}
+          <Link href="/es/noticias/paris-real-madrid-baloncesto-jueves-sol" className="text-gold underline">
+            Paris–Real Madrid: el jueves junto a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/paris-real-madrid-basketball-thursday-night-sol" hrefLang="en" className="text-gold underline">
+            Paris v Real Madrid (English)
+          </Link>
+        </p>
+      ) : null}
+      {/* Leinster–Sale Sharks, Champions Cup J2: epcrugby.com 293332, 17:30Z = 18:30 Madrid. Artículo 8 dic 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-12" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Rugby, Champions Cup, sábado 12 de diciembre:</strong> Leinster–Sale Sharks a las 18:30 hora de Madrid (Laya Arena, Dublín). Punto de encuentro en Espoz y Mina 7 desde las 16:00, en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/leinster-sale-champions-cup-sabado-sol" className="text-gold underline">
+            Leinster–Sale: sábado de rugby irlandés en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-champions-cup-saturday-sol" hrefLang="en" className="text-gold underline">
+            Leinster v Sale (English)
+          </Link>
+        </p>
+      ) : null}
+      {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL semana 14, domingo 13 de diciembre:</strong> 19:00 primera franja con Bengals–Chiefs, 22:05 Raiders–Chargers, 22:25 Seahawks–Giants y 49ers–Rams (hora de Madrid). Abrimos de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/nfl-semana-14-domingo-sol" className="text-gold underline">
+            NFL semana 14: el plan del domingo en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-14-sunday-plan-sol" hrefLang="en" className="text-gold underline">
+            NFL Week 14 (English)
+          </Link>
+        </p>
+      ) : null}
+      {/* Real Madrid–Dubai Basketball, Euroliga J20: E2026 partido 195, 21:00 Madrid (DG 23 nov). Artículo 8 dic 2026 (T-21). */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-29" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, martes 29 de diciembre:</strong> Real Madrid–Dubai Basketball a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes y después del partido — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol" className="text-gold underline">
+            Real Madrid–Dubai: punto de encuentro en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-basketball-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Real Madrid v Dubai (English)
+          </Link>
+        </p>
+      ) : null}
       {/* Real Madrid–FC Barcelona, Euroliga J15 (E2026 partido 145 + Movistar Arena: jue 3 dic 20:45 Madrid): build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-03" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

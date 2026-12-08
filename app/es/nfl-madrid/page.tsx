@@ -7,6 +7,7 @@ import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, HOURS } from "@/lib/venue";
+import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 
 export const metadata = buildMetadata({
   title: "Bar NFL Madrid: ver la NFL cerca de Sol | O'Connell St",
@@ -107,6 +108,17 @@ export default function NflMadridPageEs() {
           </Link>
           .
         </p>
+        {/* NFL semana 14, dom 13 dic (nfl.com week-14, Madrid 19:00/22:05/22:25). Artículo 8 dic 2026. Gate de build. */}
+        {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+          <p>
+            <strong>Semana 14, domingo 13 de diciembre (hora de Madrid):</strong>{" "}
+            19:00 primera franja con Bengals–Chiefs, 22:05 Raiders–Chargers,
+            22:25 Seahawks–Giants y 49ers–Rams — en directo en nuestras pantallas.{" "}
+            <Link href="/es/noticias/nfl-semana-14-domingo-sol" className="text-cream underline">
+              NFL semana 14: el plan del domingo en Sol
+            </Link>
+          </p>
+        ) : null}
       </Section>
       {/* Cuatro bares cerca de Sol — hub LIVE (DG 6 nov). */}
       <div id="cuatro-bares">

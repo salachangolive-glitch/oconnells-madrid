@@ -7,6 +7,7 @@ import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, HOURS } from "@/lib/venue";
+import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 
 export const metadata = buildMetadata({
   title: "NFL bar Madrid: watch NFL near Sol | O'Connell St",
@@ -106,6 +107,17 @@ export default function NflMadridPage() {
           </Link>
           .
         </p>
+        {/* NFL Week 14 Sunday 13 Dec (nfl.com week-14, Madrid 19:00/22:05/22:25). Article 8 Dec 2026. Build-time gate. */}
+        {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+          <p>
+            <strong>Week 14, Sunday 13 December (Madrid time):</strong> 19:00
+            early games incl. Chiefs at Bengals, 22:05 Chargers at Raiders,
+            22:25 Giants at Seahawks and Rams at 49ers — live on our screens.{" "}
+            <Link href="/news/nfl-week-14-sunday-plan-sol" className="text-cream underline">
+              NFL Week 14: Sunday plan near Sol
+            </Link>
+          </p>
+        ) : null}
       </Section>
       {/* Four bars near Sol — hub LIVE (DG 6 Nov). */}
       <div id="four-bars">
