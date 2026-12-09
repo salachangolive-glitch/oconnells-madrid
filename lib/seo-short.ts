@@ -52,7 +52,7 @@ export const SEO_SHORT: Record<string, { title?: string; description?: string }>
   "/es/privacy": {"description": "Aviso de privacidad de O'Connell St: qué recoge el formulario de contacto, para qué y tus derechos. Sin tienda, sin reservas y sin pagos online."},
   "/es/sports": {"title": "Bar deportivo Sol Madrid — pub irlandés", "description": "Deporte en directo junto a Puerta del Sol: pub de Premier League en Espoz y Mina 7. Solo Confirmado en la Agenda. CÓMO LLEGAR."},
   "/es/sports-bar-sol": {"title": "Sports bar Sol Madrid — pub irlandés"},
-  "/es/thursday-1-euro-shots": {"title": "Jueves de chupitos y deporte junto a Sol"},
+  "/es/thursday-1-euro-shots": {"title": "Noche universitaria de los jueves junto a la Puerta del Sol | O'Connell St Madrid"},
   "/watch-football-madrid": {"title": "Watch Football in Sol, Madrid", "description": "Watch football Sol: live football at Espoz y Mina 7 off Puerta del Sol. Named fixtures when What's On marks Confirmed. GET DIRECTIONS."},
   "/es/watch-football-madrid": {"title": "Pub de fútbol y deporte en directo en Sol", "description": "Ver fútbol en Sol: fútbol y deporte en directo en Espoz y Mina 7 junto a Puerta del Sol. Solo Confirmado en la Agenda. CÓMO LLEGAR."},
   "/es/whats-on": {"description": "Agenda de O'Connell St Madrid: deportes en directo confirmados, en hora de Madrid. Fútbol primero; baloncesto, rugby, F1, tenis y más si están confirmados."},
@@ -151,6 +151,6 @@ export const SEO_SHORT: Record<string, { title?: string; description?: string }>
   "/madrid-clocks-saturday-english-kickoffs-this-door": {"title": "Saturday English kick-offs: Madrid clocks | O'Connell St", "description": "UK Saturday kick-offs at Espoz y Mina 7: Madrid is one hour ahead. What's On is already Madrid time. Saturday open 16:00. GET DIRECTIONS."},
   "/sports": {"title": "Live sports near Puerta del Sol: Irish pub", "description": "Live sports near Puerta del Sol: Premier League pub Madrid at Espoz y Mina 7. Confirmed on What's On. GET DIRECTIONS."},
   "/sports-bar-sol": {"title": "Sports bar Sol Madrid — Irish pub near Sol", "description": "Sports bar Sol Madrid at Calle de Espoz y Mina 7, just off Puerta del Sol: Irish pub with football and NFL on the screens. Kickoff times on What's On."},
-  "/thursday-1-euro-shots": {"title": "Thursday shots + live sport near Sol"},
+  "/thursday-1-euro-shots": {"title": "Thursday student night near Puerta del Sol | O'Connell St Madrid"},
   "/whats-on": {"description": "What's On at O'Connell St Madrid: confirmed live sports in Madrid time. Football first, plus basketball, rugby, Formula 1, tennis and more when confirmed."},
 };
