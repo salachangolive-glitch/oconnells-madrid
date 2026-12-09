@@ -136,7 +136,7 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Barcelona v Man City (Tue 8 Dec) + Arsenal v Real Madrid (Wed 9 Dec), UCL league phase: match.uefa.com/v5 ids 2049644 / 2049653, both 20:00Z = 21:00 Madrid. Build-time date gate. */}
+      {/* Arsenal v Real Madrid (Wed 9 Dec), UCL MD6: match.uefa.com/v5 id 2049653, 20:00Z = 21:00 Madrid. Barça–City (Tue 8) dropped from promo after kick-off. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Champions League, live on our screens:</strong> Arsenal v Real Madrid, Wednesday 9 December, 21:00 (Arsenal Stadium).{" "}

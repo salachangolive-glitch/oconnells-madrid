@@ -140,7 +140,7 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Barcelona–Man City (mar 8 dic) + Arsenal–Real Madrid (mié 9 dic), Champions fase liga: match.uefa.com/v5 ids 2049644 / 2049653, ambos 20:00Z = 21:00 Madrid. Build-time date gate. */}
+      {/* Arsenal–Real Madrid (mié 9 dic), Champions MD6: match.uefa.com/v5 id 2049653. Barça–City (mar 8) fuera del promo tras el partido. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Champions, en directo en nuestras pantallas:</strong> Arsenal–Real Madrid, miércoles 9 de diciembre, 21:00 (Arsenal Stadium).{" "}
