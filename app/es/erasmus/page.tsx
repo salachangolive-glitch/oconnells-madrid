@@ -2,12 +2,14 @@ import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
-import { ADDRESS, HOURS, SITE_NAME } from "@/lib/venue";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
+import { ADDRESS, HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Erasmus en Madrid: jueves junto a Sol | O'Connell St",
+  title: "Estudiantes Erasmus Madrid: noche universitaria junto a Sol",
   description:
-    "Erasmus en Madrid: los jueves en O'Connell St, pub irlandés junto a la Puerta del Sol con deporte en directo, cerveza y comida de pub. Espoz y Mina 7.",
+    "Estudiantes Erasmus Madrid y de intercambio: noche universitaria el jueves 10 de diciembre junto a la Puerta del Sol, en O'Connell St, Espoz y Mina 7.",
   path: "/es/erasmus",
   locale: "es",
 });
@@ -15,11 +17,49 @@ export const metadata = buildMetadata({
 export default function EsErasmusPage() {
   return (
     <PageShell locale="es" altLangHref="/erasmus">
+      {/* Convocatoria universitaria jueves 10 dic 2026 (P0 dueño vía DG, 9 dic). WebPage schema. */}
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/es/erasmus",
+          name: "Estudiantes Erasmus Madrid: noche universitaria junto a Sol | O'Connell St",
+          description:
+            "Estudiantes Erasmus Madrid y de intercambio: noche universitaria el jueves 10 de diciembre junto a la Puerta del Sol, en O'Connell St, Espoz y Mina 7.",
+          locale: "es",
+        })}
+      />
       <PageHero
         eyebrow="Erasmus · Jueves · Sol"
         title="Erasmus en Madrid: los jueves, junto a Sol"
         lead="Estudiantes Erasmus, visitantes y gente de todas partes acaban en este pub irlandés, a un paso de la Puerta del Sol. El jueves es la noche en que el ambiente internacional llena la barra."
       />
+      {/* Convocatoria universitaria jueves 10 dic 2026 (P0 dueño vía DG, 9 dic; TAREAS.md 09/12). Solo promo fija: chupitos del jueves a 1 €. */}
+      <Section title="Jueves 10 de diciembre: noche universitaria junto a Sol">
+        <p>
+          Este jueves 10 de diciembre, {SITE_NAME} abre a las{" "}
+          {HOURS.monThu.open}. Si eres estudiante Erasmus en Madrid o estás de
+          intercambio, pásate por una noche universitaria junto a Sol y queda
+          con otros estudiantes internacionales en este pub irlandés,{" "}
+          {ADDRESS.full}.
+        </p>
+        <p>
+          Los jueves hay chupitos a 1 € en la barra. Por orden de llegada.
+        </p>
+        <p>
+          <a
+            href={MAPS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-event="directions"
+            className="text-gold underline"
+          >
+            O&apos;Connell St en Google Maps
+          </a>
+          {" · "}
+          <Link href="/es/thursday-1-euro-shots" className="text-gold underline">
+            Chupitos del jueves a 1 €
+          </Link>
+        </p>
+      </Section>
       <Section title="Los jueves">
         <p>
           Los jueves {SITE_NAME} abre a las {HOURS.monThu.open} y cierra a las{" "}
