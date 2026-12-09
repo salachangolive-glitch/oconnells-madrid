@@ -148,6 +148,14 @@ export default function WhatsOnPage() {
             Barcelona–Man City (Español)
           </Link>
           {" · "}
+          <Link href="/news/arsenal-real-madrid-wednesday-night-sol" className="text-gold underline">
+            Arsenal–Real Madrid Wednesday guide
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/arsenal-real-madrid-miercoles-sol" hrefLang="es" className="text-gold underline">
+            Arsenal–Real Madrid (Español)
+          </Link>
+          {" · "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"

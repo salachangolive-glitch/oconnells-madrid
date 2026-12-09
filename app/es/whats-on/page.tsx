@@ -148,6 +148,14 @@ export default function EsWhatsOnPage() {
             Barcelona–Man City: guía del martes en Sol
           </Link>
           {" · "}
+          <Link href="/es/noticias/arsenal-real-madrid-miercoles-sol" className="text-gold underline">
+            Arsenal–Real Madrid: guía del miércoles en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/arsenal-real-madrid-wednesday-night-sol" hrefLang="en" className="text-gold underline">
+            Arsenal–Real Madrid (English)
+          </Link>
+          {" · "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
