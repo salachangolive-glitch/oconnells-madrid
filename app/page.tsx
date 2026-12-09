@@ -246,6 +246,14 @@ export default function HomePage() {
             Drinks next to Sol, and after the office Christmas dinner →
           </Link>
         </p>
+        {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
+        <p className="mt-2 text-sm text-cream-muted sm:text-base">
+          Spending New Year&apos;s Eve near Sol? Our{" "}
+          <Link href="/news/new-years-eve-sol-practical-guide" className="text-gold underline">
+            practical guide to New Year&apos;s Eve near Sol
+          </Link>{" "}
+          covers the time before and after the chimes and getting to Espoz y Mina 7.
+        </p>
       </section>
 
       {/* About brief — real facts only */}

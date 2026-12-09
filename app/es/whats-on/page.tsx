@@ -244,8 +244,8 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}
-      {madridTodayYmd(agendaBuildNow()) >= "2026-12-24" && madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
+      {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible desde el 9 dic (DG 9 dic 2026: enlazar la guía desde What's On) hasta el 31 dic. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Nochevieja junto a Sol, jueves 31 de diciembre: guía práctica para antes y después de las campanadas, a pie hasta Espoz y Mina 7 y estaciones de metro cercanas.{" "}
           <Link href="/es/noticias/nochevieja-sol-guia-practica" className="text-gold underline">

@@ -240,8 +240,8 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible 24–31 dic. */}
-      {madridTodayYmd(agendaBuildNow()) >= "2026-12-24" && madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
+      {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible desde el 9 dic (DG 9 dic 2026: enlazar la guía desde What's On) hasta el 31 dic. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           New Year&apos;s Eve near Sol, Thursday 31 December: a practical guide to before and after the chimes, the walk to Espoz y Mina 7 and nearby Metro stations.{" "}
           <Link href="/news/new-years-eve-sol-practical-guide" className="text-gold underline">

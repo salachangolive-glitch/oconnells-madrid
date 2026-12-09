@@ -251,6 +251,14 @@ export default function EsHomePage() {
             Copas junto a Sol y después de la cena de empresa →
           </Link>
         </p>
+        {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
+        <p className="mt-2 text-sm text-cream-muted sm:text-base">
+          ¿Pasas la Nochevieja junto a Sol? Nuestra{" "}
+          <Link href="/es/noticias/nochevieja-sol-guia-practica" className="text-gold underline">
+            guía práctica de Nochevieja junto a Sol
+          </Link>{" "}
+          repasa qué tener en cuenta antes y después de las campanadas y cómo llegar a Espoz y Mina 7.
+        </p>
       </section>
 
       <section className="mb-12 max-w-2xl">

@@ -51,6 +51,14 @@ export default function EsErasmusPage() {
             Cómo llegar
           </Link>
         </p>
+        {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
+        <p>
+          Si estás en Madrid en Nochevieja, nuestra{" "}
+          <Link href="/es/noticias/nochevieja-sol-guia-practica" className="text-gold underline">
+            guía práctica de Nochevieja junto a Sol
+          </Link>{" "}
+          te ayuda a organizar la noche en torno a las campanadas.
+        </p>
       </Section>
     </PageShell>
   );

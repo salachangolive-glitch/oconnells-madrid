@@ -51,6 +51,14 @@ export default function ErasmusPage() {
             Location
           </Link>
         </p>
+        {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
+        <p>
+          If you are in Madrid for New Year&apos;s Eve, our{" "}
+          <Link href="/news/new-years-eve-sol-practical-guide" className="text-gold underline">
+            practical guide to New Year&apos;s Eve near Sol
+          </Link>{" "}
+          explains how to plan the night around the chimes.
+        </p>
       </Section>
     </PageShell>
   );
