@@ -42,7 +42,7 @@ export default function EsErasmusPage() {
           {ADDRESS.full}.
         </p>
         <p>
-          Los jueves hay chupitos a 1 € en la barra. Por orden de llegada.
+          Los jueves hay chupitos a 1 € en la barra.
         </p>
         <p>
           <a

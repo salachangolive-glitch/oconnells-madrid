@@ -41,7 +41,7 @@ export default function ErasmusPage() {
           pub, {ADDRESS.full}.
         </p>
         <p>
-          Thursday €1 shots are served at the bar. First come, first served.
+          Thursday €1 shots are served at the bar.
         </p>
         <p>
           <a

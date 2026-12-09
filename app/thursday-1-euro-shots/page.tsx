@@ -41,7 +41,7 @@ export default function ThursdayShotsPage() {
           pub, Calle de Espoz y Mina 7.
         </p>
         <p>
-          Thursday €1 shots are served at the bar. First come, first served.
+          Thursday €1 shots are served at the bar.
         </p>
         <p>
           <a
