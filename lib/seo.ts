@@ -91,9 +91,12 @@ export function buildMetadata({
       ? long
       : `${base} | ${SITE_NAME}`;
   const preview = shouldNoindex();
-  // Owner order 23 Nov 2026: played match pages go noindex, follow at build time.
+  // DG 9 dic 2026 (orden del dueño 23 nov 2026: no desindexar nunca): el mecanismo
+  // automático match-pages ya NO pone noindex a las páginas de partido jugadas.
+  // Siguen en index,follow tras el partido. El noindex explícito (`noindex: true`
+  // en la página, p. ej. NFL pasadas del 23 nov) y el preview se mantienen.
+  // El sitemap (app/sitemap.ts) no cambia.
   const played = isPlayedMatchPage(path);
-  if (played) noindex = true;
   const languages = buildLanguages(path);
 
   const ogLocale =
