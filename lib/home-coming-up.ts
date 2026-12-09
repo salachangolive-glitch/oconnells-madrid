@@ -81,19 +81,19 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
-    id: "ucl-8-9-dec",
+    id: "ucl-arsenal-rm-dec9",
     hideAfterYmd: "2026-12-09",
     en: {
-      href: "/champions-league",
-      label: "Champions League nights, 8 and 9 December",
+      href: "/news/arsenal-real-madrid-wednesday-night-sol",
+      label: "Arsenal v Real Madrid: Wednesday 9 December",
       detail:
-        "Champions League on Tuesday 8 and Wednesday 9 December, 21:00: Barcelona v Manchester City and Arsenal v Real Madrid, live on our screens near Sol.",
+        "Champions League, Wednesday 9 December, 21:00 (Arsenal Stadium): Arsenal v Real Madrid, live on our screens near Sol.",
     },
     es: {
-      href: "/es/champions-league",
-      label: "Noches de Champions, 8 y 9 de diciembre",
+      href: "/es/noticias/arsenal-real-madrid-miercoles-sol",
+      label: "Arsenal–Real Madrid: miércoles 9 de diciembre",
       detail:
-        "Champions el martes 8 y el miércoles 9 de diciembre, a las 21:00: Barcelona–Manchester City y Arsenal–Real Madrid, en directo en nuestras pantallas junto a Sol.",
+        "Champions League, miércoles 9 de diciembre, 21:00 (Arsenal Stadium): Arsenal–Real Madrid, en directo en nuestras pantallas junto a Sol.",
     },
   },
   {
