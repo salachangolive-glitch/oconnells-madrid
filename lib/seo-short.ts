@@ -52,7 +52,7 @@ export const SEO_SHORT: Record<string, { title?: string; description?: string }>
   "/es/privacy": {"description": "Aviso de privacidad de O'Connell St: qué recoge el formulario de contacto, para qué y tus derechos. Sin tienda, sin reservas y sin pagos online."},
   "/es/sports": {"title": "Bar deportivo Sol Madrid — pub irlandés", "description": "Deporte en directo junto a Puerta del Sol: pub de Premier League en Espoz y Mina 7. Solo Confirmado en la Agenda. CÓMO LLEGAR."},
   "/es/sports-bar-sol": {"title": "Sports bar Sol Madrid — pub irlandés"},
-  "/es/thursday-1-euro-shots": {"title": "Noche universitaria de los jueves junto a la Puerta del Sol | O'Connell St Madrid"},
+  "/es/thursday-1-euro-shots": {"title": "Noche universitaria de los jueves junto a Sol | O'Connell St"},
   "/watch-football-madrid": {"title": "Watch Football in Sol, Madrid", "description": "Watch football Sol: live football at Espoz y Mina 7 off Puerta del Sol. Named fixtures when What's On marks Confirmed. GET DIRECTIONS."},
   "/es/watch-football-madrid": {"title": "Pub de fútbol y deporte en directo en Sol", "description": "Ver fútbol en Sol: fútbol y deporte en directo en Espoz y Mina 7 junto a Puerta del Sol. Solo Confirmado en la Agenda. CÓMO LLEGAR."},
   "/es/whats-on": {"description": "Agenda de O'Connell St Madrid: deportes en directo confirmados, en hora de Madrid. Fútbol primero; baloncesto, rugby, F1, tenis y más si están confirmados."},

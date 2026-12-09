@@ -7,7 +7,7 @@ import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Noche universitaria de los jueves junto a la Puerta del Sol | O'Connell St Madrid",
+  title: "Noche universitaria de los jueves junto a Sol | O'Connell St",
   description:
     "Noche universitaria de los jueves junto a la Puerta del Sol, 10 de diciembre, en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 €.",
   path: "/es/thursday-1-euro-shots",
@@ -21,7 +21,7 @@ export default function EsThursdayShotsPage() {
       <JsonLd
         data={hubWebPageJsonLd({
           path: "/es/thursday-1-euro-shots",
-          name: "Noche universitaria de los jueves junto a la Puerta del Sol | O'Connell St Madrid",
+          name: "Noche universitaria de los jueves junto a Sol | O'Connell St",
           description:
             "Noche universitaria de los jueves junto a la Puerta del Sol, 10 de diciembre, en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 €.",
           locale: "es",
@@ -66,7 +66,7 @@ export default function EsThursdayShotsPage() {
           disponible esa noche.
         </p>
         <p>
-          Y el jueves también hay deporte en directo: con Movistar tenemos
+          Y el jueves también hay deporte en directo: tenemos
           prácticamente todos los deportes.
         </p>
         <p>

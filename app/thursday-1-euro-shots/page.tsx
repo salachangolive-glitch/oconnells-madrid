@@ -64,7 +64,7 @@ export default function ThursdayShotsPage() {
           €1 shots every Thursday. Ask at the bar for that night’s selection.
         </p>
         <p>
-          Thursday nights come with live sport too: with Movistar we show
+          Thursday nights come with live sport too: we show
           practically every sport.
         </p>
         <p>
