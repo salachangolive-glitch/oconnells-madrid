@@ -46,6 +46,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/chiefs-bengals-fans-meeting-point-sol", "/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol", "2026-12-13T19:00:00+01:00"),
   ...pair("/news/saturday-12-december-rugby-premier-league-sol", "/es/noticias/sabado-12-diciembre-rugby-premier-sol", "2026-12-12T21:00:00+01:00"),
   ...pair("/news/paris-real-madrid-madridistas-meeting-point-sol", "/es/noticias/paris-real-madrid-madridistas-punto-encuentro-sol", "2026-12-10T20:45:00+01:00"),
+  ...pair("/news/paris-real-madrid-after-the-game-thursday-night-sol", "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol", "2026-12-10T20:45:00+01:00"),
   ...pair("/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol", null, "2026-12-13T21:00:00+01:00"),
   ...pair("/es/noticias/aficion-osasuna-diciembre-sol", null, "2026-12-16T21:00:00+01:00"),
   ...pair("/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol", null, "2026-12-20T18:30:00+01:00"),

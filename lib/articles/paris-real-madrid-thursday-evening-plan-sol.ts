@@ -92,6 +92,7 @@ export const PARIS_RM_THURSDAY_PLAN: MatchArticleData = {
         { href: "/news/paris-real-madrid-madridistas-meeting-point-sol", label: "Real Madrid fans: meeting point for the away game" },
         { href: "/news/paris-real-madrid-basketball-thursday-night-sol", label: "Paris v Real Madrid: the game guide" },
         { href: "/thursday-1-euro-shots", label: "Thursday €1 shots" },
+        { href: "/news/paris-real-madrid-after-the-game-thursday-night-sol", label: "After the game: Thursday night near Sol until 03:00" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Location" },
       ],
@@ -150,6 +151,7 @@ export const PARIS_RM_THURSDAY_PLAN: MatchArticleData = {
       links: [
         { href: "/es/noticias/paris-real-madrid-baloncesto-jueves-sol", label: "Paris–Real Madrid: la guía del partido" },
         { href: "/es/thursday-1-euro-shots", label: "Chupitos a 1 € los jueves" },
+        { href: "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol", label: "Después del partido: el jueves en Sol hasta las 03:00" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación" },
       ],

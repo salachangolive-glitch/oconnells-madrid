@@ -79,6 +79,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/sabado-12-diciembre-rugby-premier-sol": "2026-12-12",
   "/news/paris-real-madrid-madridistas-meeting-point-sol": "2026-12-10",
   "/es/noticias/paris-real-madrid-madridistas-punto-encuentro-sol": "2026-12-10",
+  "/news/paris-real-madrid-after-the-game-thursday-night-sol": "2026-12-10",
+  "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol": "2026-12-10",
   "/es/noticias/aficion-osasuna-diciembre-sol": "2026-12-16",
   "/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol": "2026-12-13",
   "/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol": "2026-12-20",

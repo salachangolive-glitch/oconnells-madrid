@@ -226,6 +226,7 @@ export const EN_PATHS = [
   "/news/chiefs-bengals-fans-meeting-point-sol",
   "/news/saturday-12-december-rugby-premier-league-sol",
   "/news/paris-real-madrid-madridistas-meeting-point-sol",
+  "/news/paris-real-madrid-after-the-game-thursday-night-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol",
   "/news/new-years-eve-sol-practical-guide",
@@ -323,6 +324,7 @@ export const ES_PATHS = [
   "/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol",
   "/es/noticias/sabado-12-diciembre-rugby-premier-sol",
   "/es/noticias/paris-real-madrid-madridistas-punto-encuentro-sol",
+  "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol",
   "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
   "/es/noticias/aficion-valencia-basket-jueves-movistar-sol",
   "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol",
@@ -440,6 +442,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/chiefs-bengals-fans-meeting-point-sol": "/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol",
   "/news/saturday-12-december-rugby-premier-league-sol": "/es/noticias/sabado-12-diciembre-rugby-premier-sol",
   "/news/paris-real-madrid-madridistas-meeting-point-sol": "/es/noticias/paris-real-madrid-madridistas-punto-encuentro-sol",
+  "/news/paris-real-madrid-after-the-game-thursday-night-sol": "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol":
     "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol":
