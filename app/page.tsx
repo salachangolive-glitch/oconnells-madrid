@@ -179,6 +179,10 @@ export default function HomePage() {
         <Link href="/nfl-madrid" className="text-gold underline">
           watch NFL Madrid
         </Link>
+        ,{" "}
+        <Link href="/sports" className="text-gold underline">
+          live sports near Puerta del Sol
+        </Link>
         , and our{" "}
         <Link href="/sports-bar-sol" className="text-gold underline">
           sports bar in Sol

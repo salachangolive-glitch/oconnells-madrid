@@ -136,7 +136,7 @@ export default function AboutPage() {
           </Link>
           {" · "}
           <Link href="/sports" className="text-cream underline">
-            Live Sports
+            Live sports near Puerta del Sol
           </Link>
           {" · "}
           <Link href="/erasmus" className="text-cream underline">

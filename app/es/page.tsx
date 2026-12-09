@@ -179,6 +179,10 @@ export default function EsHomePage() {
         ,{" "}
         <Link href="/es/nfl-madrid" className="text-gold underline">
           ver la NFL en Madrid
+        </Link>
+        ,{" "}
+        <Link href="/es/watch-football-madrid" className="text-gold underline">
+          ver fútbol y deporte en directo en Sol
         </Link>{" "}
         y nuestro{" "}
         <Link href="/es/sports-bar-sol" className="text-gold underline">

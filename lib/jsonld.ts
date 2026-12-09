@@ -210,3 +210,28 @@ export function aboutPageJsonLd(locale: "en" | "es" = "en") {
     primaryImageOfPage: `${site}/images/oconnell-fachada.jpg`,
   };
 }
+
+/**
+ * SEO semanal 9 dic 2026: page-level WebPage node for the sports hubs, with its own
+ * @id, pointing at the site-wide O'Connell St entity (`/#pub`). Does not alter the
+ * BarOrPub node. Facts only; no prices, channels, bookings or phone in the text.
+ */
+export function hubWebPageJsonLd(opts: {
+  path: string;
+  name: string;
+  description: string;
+  locale: "en" | "es";
+}) {
+  const site = getSiteUrl();
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${site}${opts.path}#webpage`,
+    url: `${site}${opts.path}`,
+    name: opts.name,
+    description: opts.description,
+    inLanguage: opts.locale === "es" ? "es-ES" : "en",
+    isPartOf: { "@type": "WebSite", "@id": `${site}/#website`, url: site, name: `${SITE_NAME} Madrid` },
+    about: { "@id": `${site}/#pub` },
+  };
+}

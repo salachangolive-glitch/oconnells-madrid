@@ -5,6 +5,8 @@ import { SportsPageWayfinding } from "@/components/SportsPageWayfinding";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, SITE_NAME } from "@/lib/venue";
 
@@ -19,6 +21,15 @@ export const metadata = buildMetadata({
 export default function EsWatchFootballPage() {
   return (
     <PageShell locale="es" altLangHref="/watch-football-madrid">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/es/watch-football-madrid",
+          name: "Pub de fútbol y deporte en directo en Sol: O'Connell St",
+          description:
+            "Ver fútbol y deporte en directo en Sol, en O'Connell St, pub irlandés en Espoz y Mina 7 junto a Puerta del Sol. Partidos confirmados en la Agenda.",
+          locale: "es",
+        })}
+      />
       <PageHero
         eyebrow="Ver fútbol en Madrid · fútbol en directo en esta puerta"
         title={`Pub de fútbol en Sol: ${SITE_NAME}`}
@@ -88,6 +99,16 @@ export default function EsWatchFootballPage() {
             Solo fútbol (y otros deportes) que la Agenda marca Confirmado, con
             hora de Madrid en cada fila. Si no sale en la lista, pregunta en la
             barra — no prometemos cada partido en cada pantalla.
+          </p>
+        </div>
+        <div>
+          <h3 className="font-semibold">
+            ¿Hay deporte en directo junto a Puerta del Sol además del fútbol?
+          </h3>
+          <p>
+            Sí: además del fútbol, en nuestras pantallas van NFL, rugby,
+            baloncesto, Fórmula 1 o tenis cuando la Agenda los marca Confirmado.
+            Estamos en Espoz y Mina 7, junto a Puerta del Sol.
           </p>
         </div>
       </Section>

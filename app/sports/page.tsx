@@ -7,6 +7,8 @@ import { SportsPageWayfinding } from "@/components/SportsPageWayfinding";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, SITE_NAME } from "@/lib/venue";
 
@@ -20,6 +22,15 @@ export const metadata = buildMetadata({
 export default function SportsPage() {
   return (
     <PageShell locale="en" altLangHref="/es/sports">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/sports",
+          name: "Live sports near Puerta del Sol: Irish pub O'Connell St",
+          description:
+            "Live sports near Puerta del Sol at O'Connell St, an Irish pub and sports bar at Espoz y Mina 7. Premier League and other sports when What's On marks them Confirmed.",
+          locale: "en",
+        })}
+      />
       <PageHero
         eyebrow="Sports bar Sol Madrid · Premier League pub Madrid"
         title="Premier League pub Madrid at this sports bar Sol door"
@@ -84,6 +95,12 @@ export default function SportsPage() {
             What&apos;s On
           </Link>
           .
+        </p>
+        <p>
+          If you are looking for live sports near Puerta del Sol, this Irish
+          pub at Espoz y Mina 7 is a short walk from the square. Check
+          What&apos;s On for the confirmed games of the week before you head
+          over.
         </p>
       </Section>
       <Section title="GET DIRECTIONS — this Maps pin">

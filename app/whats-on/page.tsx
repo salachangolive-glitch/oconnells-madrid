@@ -470,6 +470,10 @@ export default function WhatsOnPage() {
           with us, with this week&apos;s confirmed games.
         </p>
         <p>
+          <Link href="/sports" className="text-gold underline">
+            Live sports near Puerta del Sol
+          </Link>
+          {" · "}
           <Link href="/nfl-madrid" className="text-gold underline">
             NFL in Madrid
           </Link>

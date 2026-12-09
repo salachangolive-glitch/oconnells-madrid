@@ -426,6 +426,10 @@ export default function EsWhatsOnPage() {
           la barra si buscas un evento concreto.
         </p>
         <p>
+          <Link href="/es/watch-football-madrid" className="text-gold underline">
+            Ver fútbol y deporte en directo en Sol
+          </Link>
+          {" · "}
           <Link href="/es/nfl-madrid" className="text-gold underline">
             NFL en Madrid
           </Link>

@@ -5,6 +5,8 @@ import { PremierLeagueLines } from "@/components/PremierLeagueLines";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, SITE_NAME } from "@/lib/venue";
 
@@ -18,6 +20,15 @@ export const metadata = buildMetadata({
 export default function PremierLeaguePage() {
   return (
     <PageShell locale="en" altLangHref="/es/premier-league">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/premier-league",
+          name: "Premier League pub Madrid, Irish pub by Sol: O'Connell St",
+          description:
+            "Premier League pub Madrid at O'Connell St, an Irish pub at Espoz y Mina 7 by Puerta del Sol. Named Premier fixtures only when What's On marks them Confirmed.",
+          locale: "en",
+        })}
+      />
       <PageHero
         eyebrow="Premier League pub Madrid · Irish pub"
         title={`Premier League pub Madrid: ${SITE_NAME}`}
