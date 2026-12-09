@@ -88,6 +88,8 @@ export const PARIS_RM_THURSDAY_PLAN: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/es/noticias/paris-real-madrid-madridistas-punto-encuentro-sol", label: "Madridistas: punto de encuentro para el partido a domicilio" },
+        { href: "/news/paris-real-madrid-madridistas-meeting-point-sol", label: "Real Madrid fans: meeting point for the away game" },
         { href: "/news/paris-real-madrid-basketball-thursday-night-sol", label: "Paris v Real Madrid: the game guide" },
         { href: "/thursday-1-euro-shots", label: "Thursday €1 shots" },
         { href: "/whats-on", label: "What's On" },

@@ -117,6 +117,10 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/nfl-semana-14-domingo-sol" className="text-cream underline">
               NFL semana 14: el plan del domingo en Sol
             </Link>
+            {" · "}
+            <Link href="/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol" className="text-cream underline">
+              Afición de Chiefs y Bengals: punto de encuentro
+            </Link>
           </p>
         ) : null}
       </Section>

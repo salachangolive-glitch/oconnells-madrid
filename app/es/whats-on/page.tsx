@@ -182,6 +182,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/paris-real-madrid-thursday-evening-plan-sol" hrefLang="en" className="text-gold underline">
             Thursday plan (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/paris-real-madrid-madridistas-punto-encuentro-sol" className="text-gold underline">
+            Punto de encuentro madridista
+          </Link>
+          {" · "}
+          <Link href="/news/paris-real-madrid-madridistas-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Real Madrid fans' meeting point (English)
+          </Link>
         </p>
       ) : null}
       {/* Leinster–Sale Sharks, Champions Cup J2: epcrugby.com 293332, 17:30Z = 18:30 Madrid. Artículo 8 dic 2026. */}
@@ -195,6 +203,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/leinster-sale-champions-cup-saturday-sol" hrefLang="en" className="text-gold underline">
             Leinster v Sale (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/sabado-12-diciembre-rugby-premier-sol" className="text-gold underline">
+            El sábado hora a hora: rugby y Premier
+          </Link>
+          {" · "}
+          <Link href="/news/saturday-12-december-rugby-premier-league-sol" hrefLang="en" className="text-gold underline">
+            Saturday hour by hour: rugby and Premier League (English)
+          </Link>
         </p>
       ) : null}
       {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}
@@ -207,6 +223,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-14-sunday-plan-sol" hrefLang="en" className="text-gold underline">
             NFL Week 14 (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol" className="text-gold underline">
+            Afición de Chiefs y Bengals: punto de encuentro
+          </Link>
+          {" · "}
+          <Link href="/news/chiefs-bengals-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Chiefs and Bengals fans (English)
           </Link>
         </p>
       ) : null}

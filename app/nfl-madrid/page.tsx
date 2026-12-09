@@ -116,6 +116,10 @@ export default function NflMadridPage() {
             <Link href="/news/nfl-week-14-sunday-plan-sol" className="text-cream underline">
               NFL Week 14: Sunday plan near Sol
             </Link>
+            {" · "}
+            <Link href="/news/chiefs-bengals-fans-meeting-point-sol" className="text-cream underline">
+              Chiefs and Bengals fans' meeting point
+            </Link>
           </p>
         ) : null}
       </Section>

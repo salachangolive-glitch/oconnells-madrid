@@ -86,6 +86,8 @@ export const NFL_WEEK14_SUNDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol", label: "Afición de Chiefs y Bengals: punto de encuentro" },
+        { href: "/news/chiefs-bengals-fans-meeting-point-sol", label: "Chiefs and Bengals fans: Sunday meeting point" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Location" },

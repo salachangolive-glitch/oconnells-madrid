@@ -85,6 +85,8 @@ export const LEINSTER_SALE_SATURDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/es/noticias/sabado-12-diciembre-rugby-premier-sol", label: "Sábado 12 de diciembre hora a hora: rugby y Premier" },
+        { href: "/news/saturday-12-december-rugby-premier-league-sol", label: "Saturday 12 December hour by hour: rugby and Premier League" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
