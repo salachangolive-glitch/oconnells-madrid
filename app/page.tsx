@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
+import { HomeFuryJoshuaDec11Block } from "@/components/HomeFuryJoshuaDec11Block";
 import { HomeSpotlightDec1017Block } from "@/components/HomeSpotlightDec1017Block";
 import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
 import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
@@ -38,6 +39,7 @@ export default function HomePage() {
       altLangHref="/es"
       cover={
         <>
+          <HomeFuryJoshuaDec11Block locale="en" />
           <HomeSpotlightDec1017Block locale="en" />
           <VenueHero variant="hero" />
         </>

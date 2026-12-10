@@ -8,6 +8,7 @@ import {
   HOME_SPOTLIGHT_SHOW_FROM_YMD,
   getVisibleSpotlightRows,
 } from "@/lib/home-spotlight-dec10-17";
+import { furyJoshuaHomeVideoActive } from "@/lib/fury-joshua-home-video";
 
 const COPY = {
   en: {
@@ -38,6 +39,7 @@ const COPY = {
 
 export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
   const now = agendaBuildNow();
+  if (furyJoshuaHomeVideoActive(now.getTime())) return null;
   const today = madridTodayYmd(now);
   if (now.getTime() >= HOME_SPOTLIGHT_HIDE_MS) return null;
   if (today < HOME_SPOTLIGHT_SHOW_FROM_YMD || today > HOME_SPOTLIGHT_LAST_YMD) return null;
