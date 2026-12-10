@@ -121,6 +121,10 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol" className="text-cream underline">
               Afición de Chiefs y Bengals: punto de encuentro
             </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol" className="text-cream underline">
+              Partidos de la noche 22:05 y 22:25: punto de encuentro
+            </Link>
           </p>
         ) : null}
       </Section>

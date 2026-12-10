@@ -89,6 +89,7 @@ export const NFL_WEEK14_SUNDAY: MatchArticleData = {
         { href: "/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol", label: "Afición de Chiefs y Bengals: punto de encuentro" },
         { href: "/news/chiefs-bengals-fans-meeting-point-sol", label: "Chiefs and Bengals fans: Sunday meeting point" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
+        { href: "/news/nfl-week-14-late-games-sunday-sol", label: "Late games 22:05 and 22:25: fans' meeting point" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Location" },
       ],
@@ -146,6 +147,7 @@ export const NFL_WEEK14_SUNDAY: MatchArticleData = {
       more: "Más de O'Connell St",
       links: [
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
+        { href: "/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol", label: "Partidos de la noche 22:05 y 22:25: punto de encuentro" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación" },
       ],

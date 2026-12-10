@@ -175,6 +175,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/paris-real-madrid-after-the-game-thursday-night-sol" hrefLang="en" className="text-gold underline">
             After the game (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/paris-real-madrid-esta-noche-primera-euroliga-sol" className="text-gold underline">
+            Esta noche: tu primera Euroliga en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/paris-real-madrid-tonight-first-euroleague-night-sol" hrefLang="en" className="text-gold underline">
+            First EuroLeague night (English)
+          </Link>
         </p>
       ) : null}
       {/* Leinster–Sale Sharks, Champions Cup J2: epcrugby.com 293332, 17:30Z = 18:30 Madrid. Artículo 8 dic 2026. */}
@@ -195,6 +203,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/saturday-12-december-rugby-premier-league-sol" hrefLang="en" className="text-gold underline">
             Saturday hour by hour: rugby and Premier League (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol" className="text-gold underline">
+            Afición de Sale Sharks: punto de encuentro en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/sale-sharks-fans-madrid-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Sale Sharks fans (English)
           </Link>
         </p>
       ) : null}
@@ -217,6 +233,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/chiefs-bengals-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
             Chiefs and Bengals fans (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol" className="text-gold underline">
+            Partidos de la noche 22:05 y 22:25: punto de encuentro
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-14-late-games-sunday-sol" hrefLang="en" className="text-gold underline">
+            Late games (English)
+          </Link>
         </p>
       ) : null}
       {/* Real Madrid–Dubai Basketball, Euroliga J20: E2026 partido 195, 21:00 Madrid (DG 23 nov). Artículo 8 dic 2026 (T-21). */}
@@ -229,6 +253,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-dubai-basketball-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
             Real Madrid v Dubai (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol" className="text-gold underline">
+            Semana de Navidad: el Real Madrid–Dubai en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-basketball-christmas-week-sol" hrefLang="en" className="text-gold underline">
+            Christmas week (English)
           </Link>
         </p>
       ) : null}

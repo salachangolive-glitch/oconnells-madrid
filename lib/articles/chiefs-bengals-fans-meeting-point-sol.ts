@@ -85,6 +85,7 @@ export const CHIEFS_BENGALS_FANS_SUNDAY: MatchArticleData = {
       links: [
         { href: "/news/nfl-week-14-sunday-plan-sol", label: "NFL Week 14: Sunday plan near Sol" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
+        { href: "/news/nfl-week-14-late-games-sunday-sol", label: "Late games 22:05 and 22:25: fans' meeting point" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Location" },
       ],
@@ -142,6 +143,7 @@ export const CHIEFS_BENGALS_FANS_SUNDAY: MatchArticleData = {
       links: [
         { href: "/es/noticias/nfl-semana-14-domingo-sol", label: "NFL semana 14: el plan del domingo" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
+        { href: "/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol", label: "Partidos de la noche 22:05 y 22:25: punto de encuentro" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación" },
       ],

@@ -120,6 +120,10 @@ export default function NflMadridPage() {
             <Link href="/news/chiefs-bengals-fans-meeting-point-sol" className="text-cream underline">
               Chiefs and Bengals fans' meeting point
             </Link>
+            {" · "}
+            <Link href="/news/nfl-week-14-late-games-sunday-sol" className="text-cream underline">
+              Late games 22:05 and 22:25: fans' meeting point
+            </Link>
           </p>
         ) : null}
       </Section>
