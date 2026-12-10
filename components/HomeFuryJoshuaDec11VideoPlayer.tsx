@@ -9,14 +9,13 @@ export function HomeFuryJoshuaDec11VideoPlayer({ videoAria }: { videoAria: strin
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
-    v.muted = false;
-    const attempt = () => {
+    v.muted = true;
+    void v.play().then(() => {
+      v.muted = false;
       void v.play().catch(() => {
         v.muted = true;
-        void v.play().catch(() => {});
       });
-    };
-    attempt();
+    });
   }, []);
 
   return (
@@ -26,6 +25,7 @@ export function HomeFuryJoshuaDec11VideoPlayer({ videoAria }: { videoAria: strin
       autoPlay
       loop
       playsInline
+      muted
       preload="auto"
       aria-label={videoAria}
       data-home-fury-joshua-video
