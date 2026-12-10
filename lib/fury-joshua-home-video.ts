@@ -2,7 +2,10 @@
 export const FURY_JOSHUA_HOME_HIDE_MS = Date.parse("2026-12-12T06:00:00+01:00");
 
 export const FURY_JOSHUA_VIDEO_SRC =
-  "/videos/fury-joshua-dec11-2026/oconnells-fury-joshua-2026-12-11.mp4";
+  "/videos/fury-joshua-dec11-2026/oconnells-fury-joshua-2026-12-11-h264.mp4";
+
+export const FURY_JOSHUA_POSTER_SRC =
+  "/videos/fury-joshua-dec11-2026/oconnells-fury-joshua-2026-12-11-poster.webp";
 
 export function furyJoshuaHomeVideoActive(nowMs = Date.now()): boolean {
   return nowMs < FURY_JOSHUA_HOME_HIDE_MS;
