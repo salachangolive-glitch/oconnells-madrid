@@ -141,7 +141,7 @@ export default function EsWhatsOnPage() {
         </p>
       ) : null}
       {/* Euroliga Paris Basketball–Real Madrid: E2026 partido 154, 19:45Z = 20:45 Madrid (jue 10 dic). Artículo 8 dic 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-10" ? (
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 10 de diciembre:</strong> Paris Basketball–Real Madrid a las 20:45 (Adidas Arena, París), en directo en nuestras pantallas en O&apos;Connell St. Abrimos a las 18:00.{" "}
           <Link href="/es/noticias/paris-real-madrid-baloncesto-jueves-sol" className="text-gold underline">

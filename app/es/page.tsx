@@ -1,8 +1,6 @@
 import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
-import { HomeBarcaAtleticoDec2Block } from "@/components/HomeBarcaAtleticoDec2Block";
-import { HomeChampionsDecemberVideoBlock } from "@/components/HomeChampionsDecemberVideoBlock";
-import { HomeChampionsLeagueDec712Block } from "@/components/HomeChampionsLeagueDec712Block";
+import { HomeSpotlightDec1017Block } from "@/components/HomeSpotlightDec1017Block";
 import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
 import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
 import { HomeValenciaBasketDec17Block } from "@/components/HomeValenciaBasketDec17Block";
@@ -41,9 +39,7 @@ export default function EsHomePage() {
       altLangHref="/"
       cover={
         <>
-          <HomeBarcaAtleticoDec2Block locale="es" />
-          <HomeChampionsDecemberVideoBlock locale="es" />
-          <HomeChampionsLeagueDec712Block locale="es" />
+          <HomeSpotlightDec1017Block locale="es" />
           <VenueHero
             variant="hero"
             alt="Fachada del pub irlandés O'Connell St, Calle de Espoz y Mina 7, Madrid"

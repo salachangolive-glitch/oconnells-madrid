@@ -82,7 +82,7 @@ export const HOME_COMING_UP: ComingUpItem[] = [
   },
   {
     id: "uecl-getafe-escaldes-dec10",
-    hideAfterYmd: "2026-12-10",
+    hideAfterYmd: "2026-12-09",
     en: {
       href: "/ca/getafe-inter-escaldes-punt-trobada-sol",
       label: "Getafe v Inter Club d'Escaldes · Thu 10 Dec",
@@ -97,19 +97,35 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
-    id: "euroleague-rm-valencia-dec17",
-    hideAfterYmd: "2026-12-17",
+    id: "sat-12-rugby-premier-dec12",
+    hideAfterYmd: "2026-12-12",
     en: {
-      href: "/whats-on",
-      label: "Real Madrid v Valencia Basket · Thu 17 Dec",
+      href: "/news/saturday-12-december-rugby-premier-league-sol",
+      label: "Saturday 12 Dec: rugby & Premier League",
       detail:
-        "EuroLeague, Thursday 17 December, 20:45 (Movistar Arena). Meeting point before and after — live on our screens near Sol.",
+        "Saturday 12 December from 16:00: Liverpool v Leeds, Leinster v Sale Sharks and Man City v Chelsea at 18:30, Málaga v Barça — live on our screens near Sol.",
     },
     es: {
-      href: "/es/whats-on",
-      label: "Real Madrid–Valencia Basket · jue 17 dic",
+      href: "/es/noticias/sabado-12-diciembre-rugby-premier-sol",
+      label: "Sábado 12 dic: rugby y Premier",
       detail:
-        "Euroliga, jueves 17 de diciembre, 20:45 (Movistar Arena). Punto de encuentro antes y después — en directo en nuestras pantallas junto a Sol.",
+        "Sábado 12 de diciembre desde las 16:00: Liverpool–Leeds, Leinster–Sale Sharks y Man City–Chelsea a las 18:30, Málaga–Barça — en directo en nuestras pantallas junto a Sol.",
+    },
+  },
+  {
+    id: "nfl-week14-sun-dec13",
+    hideAfterYmd: "2026-12-13",
+    en: {
+      href: "/news/nfl-week-14-sunday-plan-sol",
+      label: "NFL Week 14 · Sunday 13 Dec",
+      detail:
+        "NFL Week 14, Sunday 13 December from 19:00 Madrid time — early window live on our screens near Sol.",
+    },
+    es: {
+      href: "/es/noticias/nfl-semana-14-domingo-sol",
+      label: "NFL semana 14 · dom 13 dic",
+      detail:
+        "NFL semana 14, domingo 13 de diciembre desde las 19:00 hora de Madrid — primera franja en nuestras pantallas junto a Sol.",
     },
   },
   {

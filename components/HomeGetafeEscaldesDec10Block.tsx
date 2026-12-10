@@ -2,7 +2,8 @@ import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 import { GETAFE_INTER_ESCALDES } from "@/lib/articles/getafe-inter-escaldes-dec10";
 
 const SHOW_UNTIL_YMD = "2026-12-10";
-const HIDE_FROM_MS = Date.parse("2026-12-11T00:00:00+01:00");
+/** After Conference League kick-off (18:45 Madrid); hero off once the match is over. */
+const HIDE_FROM_MS = Date.parse("2026-12-10T21:15:00+01:00");
 const HIDE_SCRIPT = `(function(){if(Date.now()>=${HIDE_FROM_MS}){var e=document.querySelectorAll("[data-home-getafe-escaldes='2026-12-10']");for(var i=0;i<e.length;i++){e[i].style.display="none";e[i].setAttribute("hidden","")}}})();`;
 
 const COPY = {

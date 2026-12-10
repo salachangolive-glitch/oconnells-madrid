@@ -137,7 +137,7 @@ export default function WhatsOnPage() {
         </p>
       ) : null}
       {/* EuroLeague Paris Basketball v Real Madrid: E2026 game 154, 19:45Z = 20:45 Madrid (Thu 10 Dec, Adidas Arena). Article 8 Dec 2026. Build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-10" ? (
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 10 December:</strong> Paris Basketball v Real Madrid at 20:45 (Adidas Arena, Paris), live on our screens at O&apos;Connell St. We open at 18:00.{" "}
           <Link href="/news/paris-real-madrid-basketball-thursday-night-sol" className="text-gold underline">

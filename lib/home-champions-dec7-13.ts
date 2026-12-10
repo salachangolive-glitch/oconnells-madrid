@@ -8,8 +8,8 @@ import {
 /** Barça–Atlético (LaLiga) hero ends after the match; UCL hero starts same instant. */
 export const BARCA_ATLETI_HIDE_MS = Date.parse("2026-12-02T23:30:00+01:00");
 export const UCL_HOME_SHOW_FROM_MS = BARCA_ATLETI_HIDE_MS;
-/** End of the Sun 7–Sat 13 Dec window (Madrid). */
-export const UCL_HOME_HIDE_MS = Date.parse("2026-12-14T00:00:00+01:00");
+/** Champions December video + empty MD6 shell: off from Thu 10 Dec (Madrid) after Tue 8 / Wed 9 MD6. */
+export const UCL_HOME_HIDE_MS = Date.parse("2026-12-10T00:00:00+01:00");
 
 /** MD6 Wed 9 Dec 2026 — hero emptied after kick-offs (Barça–City Tue 8, then Arsenal–RM / PSV–Atlético / Liverpool–Porto Wed 9). */
 export const UCL_HOME_MATCH_IDS = [] as const;
