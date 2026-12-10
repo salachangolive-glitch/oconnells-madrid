@@ -208,6 +208,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
             Afición de Sale Sharks (Español)
           </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-first-rugby-match-guide-sol" className="text-gold underline">
+            First rugby match? Leinster v Sale explained
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-primer-partido-rugby-guia-sol" hrefLang="es" className="text-gold underline">
+            Primer partido de rugby (Español)
+          </Link>
         </p>
       ) : null}
       {/* NFL Week 14 Sunday: nfl.com by-week/week-14 — 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. SNF 02:20 Mon not promised in full (Sun close 03:00). Article 8 Dec 2026. */}

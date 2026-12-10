@@ -49,6 +49,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/paris-real-madrid-after-the-game-thursday-night-sol", "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol", "2026-12-10T20:45:00+01:00"),
   ...pair("/news/paris-real-madrid-tonight-first-euroleague-night-sol", "/es/noticias/paris-real-madrid-esta-noche-primera-euroliga-sol", "2026-12-10T20:45:00+01:00"),
   ...pair("/news/sale-sharks-fans-madrid-meeting-point-sol", "/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol", "2026-12-12T18:30:00+01:00"),
+  ...pair("/news/leinster-sale-first-rugby-match-guide-sol", "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol", "2026-12-12T18:30:00+01:00"),
   ...pair("/news/nfl-week-14-late-games-sunday-sol", "/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol", "2026-12-13T22:25:00+01:00"),
   ...pair("/news/real-madrid-dubai-basketball-christmas-week-sol", "/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol", null, "2026-12-13T21:00:00+01:00"),

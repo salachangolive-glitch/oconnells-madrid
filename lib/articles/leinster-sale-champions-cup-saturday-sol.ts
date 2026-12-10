@@ -88,6 +88,7 @@ export const LEINSTER_SALE_SATURDAY: MatchArticleData = {
         { href: "/es/noticias/sabado-12-diciembre-rugby-premier-sol", label: "Sábado 12 de diciembre hora a hora: rugby y Premier" },
         { href: "/news/saturday-12-december-rugby-premier-league-sol", label: "Saturday 12 December hour by hour: rugby and Premier League" },
         { href: "/news/sale-sharks-fans-madrid-meeting-point-sol", label: "Sale Sharks fans: meeting point near Sol" },
+        { href: "/news/leinster-sale-first-rugby-match-guide-sol", label: "First rugby match? Leinster v Sale explained" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
@@ -146,6 +147,7 @@ export const LEINSTER_SALE_SATURDAY: MatchArticleData = {
       more: "Más de O'Connell St",
       links: [
         { href: "/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol", label: "Afición de Sale Sharks: punto de encuentro en Sol" },
+        { href: "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol", label: "¿Primer partido de rugby? Leinster–Sale explicado" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/location", label: "Ubicación" },

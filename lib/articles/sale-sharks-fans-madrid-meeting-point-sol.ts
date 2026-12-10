@@ -77,6 +77,7 @@ export const SALE_SHARKS_FANS_SATURDAY: MatchArticleData = {
       links: [
         { href: "/news/leinster-sale-champions-cup-saturday-sol", label: "Leinster v Sale: Irish rugby Saturday near Sol" },
         { href: "/news/saturday-12-december-rugby-premier-league-sol", label: "Saturday 12 December hour by hour: rugby and Premier League" },
+        { href: "/news/leinster-sale-first-rugby-match-guide-sol", label: "First rugby match? Leinster v Sale explained" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
@@ -141,6 +142,7 @@ export const SALE_SHARKS_FANS_SATURDAY: MatchArticleData = {
       links: [
         { href: "/es/noticias/leinster-sale-champions-cup-sabado-sol", label: "Leinster–Sale: sábado de rugby irlandés en Sol" },
         { href: "/es/noticias/sabado-12-diciembre-rugby-premier-sol", label: "El sábado 12 de diciembre hora a hora: rugby y Premier" },
+        { href: "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol", label: "¿Primer partido de rugby? Leinster–Sale explicado" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/location", label: "Ubicación" },

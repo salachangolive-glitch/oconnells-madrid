@@ -212,6 +212,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/sale-sharks-fans-madrid-meeting-point-sol" hrefLang="en" className="text-gold underline">
             Sale Sharks fans (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-primer-partido-rugby-guia-sol" className="text-gold underline">
+            ¿Primer partido de rugby? Leinster–Sale explicado
+          </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-first-rugby-match-guide-sol" hrefLang="en" className="text-gold underline">
+            First rugby match (English)
+          </Link>
         </p>
       ) : null}
       {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}

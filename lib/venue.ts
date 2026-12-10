@@ -229,6 +229,7 @@ export const EN_PATHS = [
   "/news/paris-real-madrid-after-the-game-thursday-night-sol",
   "/news/paris-real-madrid-tonight-first-euroleague-night-sol",
   "/news/sale-sharks-fans-madrid-meeting-point-sol",
+  "/news/leinster-sale-first-rugby-match-guide-sol",
   "/news/nfl-week-14-late-games-sunday-sol",
   "/news/real-madrid-dubai-basketball-christmas-week-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol",
@@ -331,6 +332,7 @@ export const ES_PATHS = [
   "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol",
   "/es/noticias/paris-real-madrid-esta-noche-primera-euroliga-sol",
   "/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol",
+  "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol",
   "/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol",
   "/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol",
   "/es/noticias/aficion-barca-madrid-clasico-baloncesto-sol",
@@ -453,6 +455,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/paris-real-madrid-after-the-game-thursday-night-sol": "/es/noticias/paris-real-madrid-despues-del-partido-jueves-noche-sol",
   "/news/paris-real-madrid-tonight-first-euroleague-night-sol": "/es/noticias/paris-real-madrid-esta-noche-primera-euroliga-sol",
   "/news/sale-sharks-fans-madrid-meeting-point-sol": "/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol",
+  "/news/leinster-sale-first-rugby-match-guide-sol": "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol",
   "/news/nfl-week-14-late-games-sunday-sol": "/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol",
   "/news/real-madrid-dubai-basketball-christmas-week-sol": "/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol",
   "/news/barca-fans-madrid-basketball-clasico-sol":

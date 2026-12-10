@@ -85,6 +85,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/paris-real-madrid-esta-noche-primera-euroliga-sol": "2026-12-10",
   "/news/sale-sharks-fans-madrid-meeting-point-sol": "2026-12-12",
   "/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol": "2026-12-12",
+  "/news/leinster-sale-first-rugby-match-guide-sol": "2026-12-12",
+  "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol": "2026-12-12",
   "/news/nfl-week-14-late-games-sunday-sol": "2026-12-13",
   "/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol": "2026-12-13",
   "/news/real-madrid-dubai-basketball-christmas-week-sol": "2026-12-29",
