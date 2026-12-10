@@ -136,29 +136,6 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Arsenal v Real Madrid (Wed 9 Dec), UCL MD6: match.uefa.com/v5 id 2049653, 20:00Z = 21:00 Madrid. Barça–City (Tue 8) dropped from promo after kick-off. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Champions League, live on our screens:</strong> Arsenal v Real Madrid, Wednesday 9 December, 21:00 (Arsenal Stadium).{" "}
-          <Link href="/news/arsenal-real-madrid-wednesday-night-sol" className="text-gold underline">
-            Arsenal–Real Madrid Wednesday guide
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/arsenal-real-madrid-miercoles-sol" hrefLang="es" className="text-gold underline">
-            Arsenal–Real Madrid (Español)
-          </Link>
-          {" · "}
-          <a
-            href={GBP_MAPS_CID_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-event="directions"
-            className="text-gold underline"
-          >
-            Open directions
-          </a>
-        </p>
-      ) : null}
       {/* EuroLeague Paris Basketball v Real Madrid: E2026 game 154, 19:45Z = 20:45 Madrid (Thu 10 Dec, Adidas Arena). Article 8 Dec 2026. Build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-10" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

@@ -11,12 +11,8 @@ export const UCL_HOME_SHOW_FROM_MS = BARCA_ATLETI_HIDE_MS;
 /** End of the Sun 7–Sat 13 Dec window (Madrid). */
 export const UCL_HOME_HIDE_MS = Date.parse("2026-12-14T00:00:00+01:00");
 
-/** Matchday 6, Wed 9 Dec 2026 — UEFA league-phase (Barça–City removed from hero after Tue 8 kick-off). */
-export const UCL_HOME_MATCH_IDS = [
-  "2026-12-09-arsenal-realmadrid",
-  "2026-12-09-psv-atleticomadrid",
-  "2026-12-09-liverpool-porto",
-] as const;
+/** MD6 Wed 9 Dec 2026 — hero emptied after kick-offs (Barça–City Tue 8, then Arsenal–RM / PSV–Atlético / Liverpool–Porto Wed 9). */
+export const UCL_HOME_MATCH_IDS = [] as const;
 
 const COPY = {
   en: {

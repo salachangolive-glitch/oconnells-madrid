@@ -140,29 +140,6 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       ) : null}
-      {/* Arsenal–Real Madrid (mié 9 dic), Champions MD6: match.uefa.com/v5 id 2049653. Barça–City (mar 8) fuera del promo tras el partido. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Champions, en directo en nuestras pantallas:</strong> Arsenal–Real Madrid, miércoles 9 de diciembre, 21:00 (Arsenal Stadium).{" "}
-          <Link href="/es/noticias/arsenal-real-madrid-miercoles-sol" className="text-gold underline">
-            Arsenal–Real Madrid: guía del miércoles en Sol
-          </Link>
-          {" · "}
-          <Link href="/news/arsenal-real-madrid-wednesday-night-sol" hrefLang="en" className="text-gold underline">
-            Arsenal–Real Madrid (English)
-          </Link>
-          {" · "}
-          <a
-            href={GBP_MAPS_CID_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-event="directions"
-            className="text-gold underline"
-          >
-            Cómo llegar
-          </a>
-        </p>
-      ) : null}
       {/* Euroliga Paris Basketball–Real Madrid: E2026 partido 154, 19:45Z = 20:45 Madrid (jue 10 dic). Artículo 8 dic 2026. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-10" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

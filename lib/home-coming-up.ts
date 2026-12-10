@@ -81,22 +81,6 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
-    id: "ucl-arsenal-rm-dec9",
-    hideAfterYmd: "2026-12-09",
-    en: {
-      href: "/news/arsenal-real-madrid-wednesday-night-sol",
-      label: "Arsenal v Real Madrid: Wednesday 9 December",
-      detail:
-        "Champions League, Wednesday 9 December, 21:00 (Arsenal Stadium): Arsenal v Real Madrid, live on our screens near Sol.",
-    },
-    es: {
-      href: "/es/noticias/arsenal-real-madrid-miercoles-sol",
-      label: "Arsenal–Real Madrid: miércoles 9 de diciembre",
-      detail:
-        "Champions League, miércoles 9 de diciembre, 21:00 (Arsenal Stadium): Arsenal–Real Madrid, en directo en nuestras pantallas junto a Sol.",
-    },
-  },
-  {
     id: "uecl-getafe-escaldes-dec10",
     hideAfterYmd: "2026-12-10",
     en: {
