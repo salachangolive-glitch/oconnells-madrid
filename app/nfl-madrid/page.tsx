@@ -124,6 +124,22 @@ export default function NflMadridPage() {
             <Link href="/news/nfl-week-14-late-games-sunday-sol" className="text-cream underline">
               Late games 22:05 and 22:25: fans' meeting point
             </Link>
+            {" · "}
+            <Link href="/news/nfl-week-14-first-nfl-sunday-guide-sol" className="text-cream underline">
+              Your first NFL Sunday: newcomer's guide
+            </Link>
+          </p>
+        ) : null}
+        {/* NFL Week 15 Sunday 20 Dec (nfl.com week-15, Madrid 19:00/22:05/22:25; Sat 19 23:00). Article 11 Dec 2026. Build-time gate. */}
+        {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+          <p>
+            <strong>Week 15, Sunday 20 December (Madrid time):</strong> eight
+            games at 19:00 incl. Ravens at Steelers, 22:05 Jets at Cardinals,
+            22:25 Cowboys at Rams and Broncos at Raiders; Saturday 19 at 23:00,
+            Seahawks at Eagles — live on our screens.{" "}
+            <Link href="/news/nfl-week-15-sunday-plan-sol" className="text-cream underline">
+              NFL Week 15: Sunday plan near Sol
+            </Link>
           </p>
         ) : null}
       </Section>

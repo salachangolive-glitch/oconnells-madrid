@@ -58,6 +58,7 @@ export const VALENCIA_BASKET_FANS_DEC17 = {
     getting: "Dónde estamos",
     address: "O'Connell St · Calle de Espoz y Mina 7 · junto a Puerta del Sol, Madrid.",
     links: [
+      { href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol", label: "¿Sin entrada? Real Madrid–Valencia Basket y la Copa, jueves 17 en Sol" },
       { href: "/es/whats-on", label: "Agenda" },
       { href: "/es/location", label: "Horario y ubicación" },
       { href: "/es/watch-football-madrid", label: "Deportes en Sol" },

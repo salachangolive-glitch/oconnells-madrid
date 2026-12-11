@@ -228,6 +228,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/leinster-sale-first-rugby-match-guide-sol" hrefLang="en" className="text-gold underline">
             First rugby match (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-sabado-llegada-y-despues-sol" className="text-gold underline">
+            Sábado: a qué hora llegar y después del partido
+          </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-saturday-arrival-and-after-sol" hrefLang="en" className="text-gold underline">
+            When to arrive and after (English)
+          </Link>
         </p>
       ) : null}
       {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}
@@ -256,6 +264,27 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-14-late-games-sunday-sol" hrefLang="en" className="text-gold underline">
             Late games (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-14-primer-domingo-nfl-guia-sol" className="text-gold underline">
+            Tu primer domingo de NFL: guía para recién llegados
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-14-first-nfl-sunday-guide-sol" hrefLang="en" className="text-gold underline">
+            First NFL Sunday (English)
+          </Link>
+        </p>
+      ) : null}
+      {/* NFL semana 15: nfl.com by-week/week-15 (lectura 11 dic 2026) — sáb 19 23:00, dom 20 19:00 / 22:05 / 22:25 Madrid. TNF vie 02:15, madrugada del sáb 02:20, SNF lun 02:20 y MNF mar 02:15 no se anuncian (franja de cierre). Artículo 11 dic 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL semana 15, domingo 20 de diciembre:</strong> ocho partidos a las 19:00 con Steelers–Ravens, 22:05 Cardinals–Jets, 22:25 Rams–Cowboys y Raiders–Broncos (hora de Madrid). Y el sábado 19 a las 23:00: Eagles–Seahawks. El domingo abrimos de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/nfl-semana-15-domingo-sol" className="text-gold underline">
+            NFL semana 15: el plan del domingo en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-15-sunday-plan-sol" hrefLang="en" className="text-gold underline">
+            NFL Week 15 (English)
           </Link>
         </p>
       ) : null}
@@ -361,6 +390,14 @@ export default function EsWhatsOnPage() {
           <strong className="text-cream">Euroliga, jueves 17 de diciembre:</strong> Real Madrid–Valencia Basket a las 20:45 (Movistar Arena). Afición del Valencia: punto de encuentro en O&apos;Connell St, Espoz y Mina 7, junto a Sol — y en directo en nuestras pantallas. Sin reservas.{" "}
           <Link href="/es/noticias/aficion-valencia-basket-jueves-movistar-sol" className="text-gold underline">
             Afición Valencia Basket: jueves 17 dic en Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol" className="text-gold underline">
+            ¿Sin entrada? Real Madrid–Valencia Basket y la Copa en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-copa-thursday-17-sol" hrefLang="en" className="text-gold underline">
+            EuroLeague and Copa, Thu 17 (English)
           </Link>
         </p>
       ) : null}

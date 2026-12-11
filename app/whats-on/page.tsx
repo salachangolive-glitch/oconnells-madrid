@@ -228,6 +228,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/leinster-sale-primer-partido-rugby-guia-sol" hrefLang="es" className="text-gold underline">
             Primer partido de rugby (Español)
           </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-saturday-arrival-and-after-sol" className="text-gold underline">
+            Saturday: when to arrive and after the match
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-sabado-llegada-y-despues-sol" hrefLang="es" className="text-gold underline">
+            A qué hora llegar y después (Español)
+          </Link>
         </p>
       ) : null}
       {/* NFL Week 14 Sunday: nfl.com by-week/week-14 — 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. SNF 02:20 Mon not promised in full (Sun close 03:00). Article 8 Dec 2026. */}
@@ -256,6 +264,27 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol" hrefLang="es" className="text-gold underline">
             Partidos de la noche (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-14-first-nfl-sunday-guide-sol" className="text-gold underline">
+            Your first NFL Sunday: newcomer's guide
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-14-primer-domingo-nfl-guia-sol" hrefLang="es" className="text-gold underline">
+            Tu primer domingo de NFL (Español)
+          </Link>
+        </p>
+      ) : null}
+      {/* NFL Week 15: nfl.com by-week/week-15 (read 11 Dec 2026) — Sat 19 22:00Z (23:00), Sun 20 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. TNF Fri 02:15, Sat-night 02:20, SNF Mon 02:20 and MNF Tue 02:15 not announced (closing slot). Article 11 Dec 2026. */}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL Week 15, Sunday 20 December:</strong> eight games at 19:00 incl. Ravens at Steelers, 22:05 Jets at Cardinals, 22:25 Cowboys at Rams and Broncos at Raiders (Madrid time). Plus Saturday 19 at 23:00: Seahawks at Eagles. Open Sunday 16:00–03:00, live on our screens.{" "}
+          <Link href="/news/nfl-week-15-sunday-plan-sol" className="text-gold underline">
+            NFL Week 15: Sunday plan near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-15-domingo-sol" hrefLang="es" className="text-gold underline">
+            NFL semana 15 (Español)
           </Link>
         </p>
       ) : null}
@@ -360,6 +389,14 @@ export default function WhatsOnPage() {
           <strong className="text-cream">EuroLeague, Thursday 17 December:</strong> Real Madrid v Valencia Basket at 20:45 (Movistar Arena). Valencia supporters: meeting point at O&apos;Connell St, Espoz y Mina 7, near Sol — and live on our screens. No booking.{" "}
           <Link href="/es/noticias/aficion-valencia-basket-jueves-movistar-sol" hrefLang="es" className="text-gold underline">
             Valencia Basket fans: Thu 17 Dec near Sol (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-copa-thursday-17-sol" className="text-gold underline">
+            No ticket? Real Madrid v Valencia Basket and the Copa near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol" hrefLang="es" className="text-gold underline">
+            Euroliga y Copa el jueves 17 (Español)
           </Link>
         </p>
       ) : null}

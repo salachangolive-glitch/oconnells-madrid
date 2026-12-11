@@ -125,6 +125,22 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol" className="text-cream underline">
               Partidos de la noche 22:05 y 22:25: punto de encuentro
             </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-14-primer-domingo-nfl-guia-sol" className="text-cream underline">
+              Tu primer domingo de NFL: guía para recién llegados
+            </Link>
+          </p>
+        ) : null}
+        {/* NFL semana 15, dom 20 dic (nfl.com week-15, Madrid 19:00/22:05/22:25; sáb 19 23:00). Artículo 11 dic 2026. Gate de build. */}
+        {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+          <p>
+            <strong>Semana 15, domingo 20 de diciembre (hora de Madrid):</strong>{" "}
+            ocho partidos a las 19:00 con Steelers–Ravens, 22:05 Cardinals–Jets,
+            22:25 Rams–Cowboys y Raiders–Broncos; el sábado 19 a las 23:00,
+            Eagles–Seahawks — en directo en nuestras pantallas.{" "}
+            <Link href="/es/noticias/nfl-semana-15-domingo-sol" className="text-cream underline">
+              NFL semana 15: el plan del domingo en Sol
+            </Link>
           </p>
         ) : null}
       </Section>
