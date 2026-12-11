@@ -129,6 +129,10 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/nfl-semana-14-primer-domingo-nfl-guia-sol" className="text-cream underline">
               Tu primer domingo de NFL: guía para recién llegados
             </Link>
+            {" · "}
+            <Link href="/es/noticias/aficion-eagles-colts-punto-encuentro-sol" className="text-cream underline">
+              Afición de Eagles y Colts: punto de encuentro
+            </Link>
           </p>
         ) : null}
         {/* NFL semana 15, dom 20 dic (nfl.com week-15, Madrid 19:00/22:05/22:25; sáb 19 23:00). Artículo 11 dic 2026. Gate de build. */}

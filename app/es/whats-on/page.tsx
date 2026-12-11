@@ -236,6 +236,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/leinster-sale-saturday-arrival-and-after-sol" hrefLang="en" className="text-gold underline">
             When to arrive and after (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/champions-cup-sabado-leinster-munster-sol" className="text-gold underline">
+            Sábado de Champions Cup: Leinster 18:30 y Munster 21:00
+          </Link>
+          {" · "}
+          <Link href="/news/champions-cup-saturday-leinster-munster-sol" hrefLang="en" className="text-gold underline">
+            Champions Cup Saturday (English)
+          </Link>
         </p>
       ) : null}
       {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}
@@ -272,6 +280,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-14-first-nfl-sunday-guide-sol" hrefLang="en" className="text-gold underline">
             First NFL Sunday (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/aficion-eagles-colts-punto-encuentro-sol" className="text-gold underline">
+            Afición de Eagles y Colts: punto de encuentro
+          </Link>
+          {" · "}
+          <Link href="/news/eagles-colts-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Eagles and Colts fans (English)
           </Link>
         </p>
       ) : null}

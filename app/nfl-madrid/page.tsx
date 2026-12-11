@@ -128,6 +128,10 @@ export default function NflMadridPage() {
             <Link href="/news/nfl-week-14-first-nfl-sunday-guide-sol" className="text-cream underline">
               Your first NFL Sunday: newcomer's guide
             </Link>
+            {" · "}
+            <Link href="/news/eagles-colts-fans-meeting-point-sol" className="text-cream underline">
+              Colts at Eagles: fans' meeting point
+            </Link>
           </p>
         ) : null}
         {/* NFL Week 15 Sunday 20 Dec (nfl.com week-15, Madrid 19:00/22:05/22:25; Sat 19 23:00). Article 11 Dec 2026. Build-time gate. */}
