@@ -23,7 +23,7 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
     en: {
       title: "Christmas Eve at O'Connell's: open 24 December from 18:00 near Sol",
       description:
-        "Christmas Eve at O'Connell St, Calle de Espoz y Mina 7 by Puerta del Sol: we open on Wednesday 24 December from 18:00. The Dubliners team joins the O'Connell's team that night — one address.",
+        "Christmas Eve at O'Connell St, Calle de Espoz y Mina 7 by Puerta del Sol: we open on Thursday 24 December from 18:00. The Dubliners team joins the O'Connell's team that night — one address.",
       eyebrow: "Christmas Eve · Thursday 24 December 2026 · from 18:00",
       h1: "Christmas Eve at O'Connell's near Puerta del Sol",
       lead:
@@ -65,7 +65,7 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
     es: {
       title: "Nochebuena en O'Connell's: abrimos el 24 de diciembre desde las 18:00 en Sol",
       description:
-        "Nochebuena en O'Connell St, Calle de Espoz y Mina 7 junto a Puerta del Sol: abrimos el miércoles 24 de diciembre desde las 18:00. El equipo de Dubliners se une al de O'Connell's esa noche — una sola dirección.",
+        "Nochebuena en O'Connell St, Calle de Espoz y Mina 7 junto a Puerta del Sol: abrimos el jueves 24 de diciembre desde las 18:00. El equipo de Dubliners se une al de O'Connell's esa noche — una sola dirección.",
       eyebrow: "Nochebuena · jueves 24 de diciembre de 2026 · desde las 18:00",
       h1: "Nochebuena en O'Connell's junto a Puerta del Sol",
       lead:
