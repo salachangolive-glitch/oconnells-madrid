@@ -63,6 +63,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/barcelona-manchester-city-martes-sol": "2026-12-08",
   "/news/arsenal-real-madrid-wednesday-night-sol": "2026-12-09",
   "/es/noticias/arsenal-real-madrid-miercoles-sol": "2026-12-09",
+  "/news/elche-sevilla-friday-night-sol": "2026-12-11",
+  "/es/noticias/elche-sevilla-viernes-sol": "2026-12-11",
   "/news/leinster-sale-champions-cup-saturday-sol": "2026-12-12",
   "/es/noticias/leinster-sale-champions-cup-sabado-sol": "2026-12-12",
   "/news/nfl-week-14-sunday-plan-sol": "2026-12-13",

@@ -140,6 +140,14 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       ) : null}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-11" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">LaLiga, viernes 11 de diciembre:</strong> Elche–Sevilla a las 21:00 (Estadio Martínez Valero), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7, junto a Sol. Abrimos desde las 16:00.{" "}
+          <Link href="/es/noticias/elche-sevilla-viernes-sol" className="text-gold underline">
+            Elche–Sevilla: guía del viernes en Sol
+          </Link>
+        </p>
+      ) : null}
       {/* Euroliga Paris Basketball–Real Madrid: E2026 partido 154, 19:45Z = 20:45 Madrid (jue 10 dic). Artículo 8 dic 2026. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

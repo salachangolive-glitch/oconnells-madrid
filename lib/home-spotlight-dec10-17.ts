@@ -18,13 +18,13 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     throughYmd: "2026-12-11",
     en: {
       line: "Fri 11 Dec · 21:00 — Elche v Sevilla (LaLiga)",
-      href: "/whats-on",
-      label: "Full agenda",
+      href: "/news/elche-sevilla-friday-night-sol",
+      label: "Friday LaLiga guide",
     },
     es: {
       line: "Vie 11 dic · 21:00 — Elche–Sevilla (LaLiga)",
-      href: "/es/whats-on",
-      label: "Agenda completa",
+      href: "/es/noticias/elche-sevilla-viernes-sol",
+      label: "Guía LaLiga del viernes",
     },
   },
   {

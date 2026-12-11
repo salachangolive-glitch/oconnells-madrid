@@ -136,6 +136,18 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       ) : null}
+      {madridTodayYmd(agendaBuildNow()) <= "2026-12-11" ? (
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">LaLiga, Friday 11 December:</strong> Elche v Sevilla at 21:00 (Estadio Martínez Valero), live on our screens at O&apos;Connell St, Espoz y Mina 7, near Sol. We open from 16:00.{" "}
+          <Link href="/news/elche-sevilla-friday-night-sol" className="text-gold underline">
+            Elche v Sevilla Friday guide
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/elche-sevilla-viernes-sol" hrefLang="es" className="text-gold underline">
+            Elche–Sevilla (Español)
+          </Link>
+        </p>
+      ) : null}
       {/* EuroLeague Paris Basketball v Real Madrid: E2026 game 154, 19:45Z = 20:45 Madrid (Thu 10 Dec, Adidas Arena). Article 8 Dec 2026. Build-time date gate. */}
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
