@@ -58,6 +58,19 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
   {
     throughYmd: "2026-12-13",
     en: {
+      line: "Sun 13 Dec · 20:45 — AC Milan v Napoli (Serie A)",
+      href: "/news/ac-milan-napoli-serie-a-sunday-sol",
+      label: "Sunday Serie A guide",
+    },
+    es: {
+      line: "Dom 13 dic · 20:45 — AC Milan–Napoli (Serie A)",
+      href: "/es/noticias/ac-milan-napoli-serie-a-domingo-sol",
+      label: "Guía Serie A del domingo",
+    },
+  },
+  {
+    throughYmd: "2026-12-13",
+    en: {
       line: "Sun 13 Dec · 21:00 — Real Madrid v Osasuna (LaLiga)",
       href: "/whats-on",
       label: "What's On",
