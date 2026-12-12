@@ -1,76 +1,56 @@
-import Link from "next/link";
 import { agendaBuildNow } from "@/lib/fixtures";
 import { DirectionsButton } from "@/components/HowToGetHere";
-import { CHRISTMAS_EVE_OCONNELLS } from "@/lib/articles/christmas-eve-oconnells-sol";
 import {
-  NOCHEBUENA_FLYER_SRC,
+  NOCHEBUENA_HOME_FLYER_SRC,
   NOCHEBUENA_HOME_GATE_SCRIPT,
   NOCHEBUENA_HOME_HIDE_MS,
   nochebuenaHomeActive,
 } from "@/lib/nochebuena-dec24-home";
 
-const COPY = {
-  en: {
-    headline: "Christmas Eve at O'Connell's",
-    line:
-      "Thursday 24 December: we open from 18:00 at Calle de Espoz y Mina 7, by Puerta del Sol. The Dubliners team joins the O'Connell's team that night — one address.",
-    flyerAlt:
-      "Christmas Eve at O'Connell's and Dubliners together: 24 December from 18:00, Calle de Espoz y Mina 7 near Puerta del Sol",
-    sectionAria: "Christmas Eve 2026 at O'Connell St",
-    articleLabel: "Full Christmas Eve plan",
-  },
-  es: {
-    headline: "Nochebuena en O'Connell's",
-    line:
-      "Jueves 24 de diciembre: abrimos desde las 18:00 en Calle de Espoz y Mina 7, junto a Puerta del Sol. El equipo de Dubliners se une al de O'Connell's esa noche — una sola sede.",
-    flyerAlt:
-      "Cartel de Nochebuena en O'Connell's con Dubliners: 24 de diciembre desde las 18:00, Calle de Espoz y Mina 7 junto a Puerta del Sol",
-    sectionAria: "Nochebuena 2026 en O'Connell St",
-    articleLabel: "Plan completo de Nochebuena",
-  },
-} as const;
+/** Home cover EN+ES: English notice only (Ovidio 12 Dec 2026). Mandatory phrases appear once across flyer + HTML. */
+const HEADLINE = "Christmas Eve at O'Connell's";
+const TEAM_LINE = "The Dubliners team will join us at O'Connell's.";
+const VENUE_LINE = "One venue: O'Connell St, Calle de Espoz y Mina 7, by Puerta del Sol.";
+const FLYER_ALT =
+  "Compact Christmas Eve banner: Dubliners staff with O'Connell St at Espoz y Mina 7 near Puerta del Sol";
+const SECTION_ARIA = "Christmas Eve 2026 notice at O'Connell St";
 
 export function HomeNochebuenaDec24Block({ locale }: { locale: "en" | "es" }) {
+  void locale;
   const now = agendaBuildNow().getTime();
   if (!nochebuenaHomeActive(now)) return null;
   if (now >= NOCHEBUENA_HOME_HIDE_MS) return null;
-  const c = COPY[locale];
-  const articlePath = locale === "en" ? CHRISTMAS_EVE_OCONNELLS.paths.en : CHRISTMAS_EVE_OCONNELLS.paths.es;
-  const flyerSrc = NOCHEBUENA_FLYER_SRC[locale];
 
   return (
     <>
       <section
-        className="w-full border-b border-gold/40 bg-[#140a10]"
+        className="w-full border-b border-gold/30 bg-[#140a10]"
         data-home-nochebuena-2026="1"
-        aria-label={c.sectionAria}
+        aria-label={SECTION_ARIA}
         suppressHydrationWarning
       >
-        <div className="mx-auto w-full max-w-4xl px-4 py-4 sm:py-5">
-          <Link href={articlePath} className="mx-auto block w-full max-w-md sm:max-w-lg">
+        <div className="mx-auto w-full max-w-3xl px-4 py-2.5 sm:px-6 sm:py-3">
+          <div className="mx-auto w-full max-w-sm sm:max-w-md">
             <img
-              src={flyerSrc}
+              src={NOCHEBUENA_HOME_FLYER_SRC}
               width={1080}
-              height={1350}
-              alt={c.flyerAlt}
+              height={576}
+              alt={FLYER_ALT}
               decoding="async"
               fetchPriority="high"
-              className="block w-full rounded-lg border border-gold/30 shadow-lg"
+              className="block w-full rounded-md border border-gold/25 shadow-md"
               data-home-nochebuena-flyer
             />
-          </Link>
-          <div className="mx-auto mt-4 max-w-2xl text-center">
-            <h2 className="font-serif text-lg font-bold leading-snug tracking-wide text-gold sm:text-xl">
-              {c.headline}
+          </div>
+          <div className="mx-auto mt-2.5 max-w-md text-center sm:mt-3">
+            <h2 className="font-serif text-base font-bold leading-snug tracking-wide text-gold sm:text-lg">
+              {HEADLINE}
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-cream-muted sm:text-base">{c.line}</p>
-            <p className="mt-4">
-              <Link href={articlePath} className="text-sm font-medium text-gold underline hover:text-cream">
-                {c.articleLabel} →
-              </Link>
+            <p className="mt-1.5 text-xs leading-relaxed text-cream-muted sm:text-sm">
+              {TEAM_LINE} {VENUE_LINE}
             </p>
-            <p className="mt-4">
-              <DirectionsButton locale={locale} />
+            <p className="mt-2.5 sm:mt-3">
+              <DirectionsButton locale="en" className="!px-4 !py-2 text-sm" />
             </p>
           </div>
         </div>
