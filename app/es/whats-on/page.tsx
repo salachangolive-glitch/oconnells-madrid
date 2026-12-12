@@ -244,6 +244,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/champions-cup-saturday-leinster-munster-sol" hrefLang="en" className="text-gold underline">
             Champions Cup Saturday (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-esta-noche-jugadores-rugby-madrid-sol" className="text-gold underline">
+            ¿Juegas al rugby en Madrid? Leinster–Sale esta noche
+          </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-tonight-madrid-rugby-players-sol" hrefLang="en" className="text-gold underline">
+            Rugby players in Madrid (English)
+          </Link>
         </p>
       ) : null}
       {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}
@@ -289,6 +297,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/eagles-colts-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
             Eagles and Colts fans (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-14-estadounidenses-en-madrid-domingo-sol" className="text-gold underline">
+            Estadounidenses en Madrid: el domingo de NFL en hora de Madrid
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-14-americans-in-madrid-sunday-sol" hrefLang="en" className="text-gold underline">
+            Americans in Madrid (English)
+          </Link>
         </p>
       ) : null}
       {/* NFL semana 15: nfl.com by-week/week-15 (lectura 11 dic 2026) — sáb 19 23:00, dom 20 19:00 / 22:05 / 22:25 Madrid. TNF vie 02:15, madrugada del sáb 02:20, SNF lun 02:20 y MNF mar 02:15 no se anuncian (franja de cierre). Artículo 11 dic 2026. */}
@@ -322,6 +338,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-dubai-basketball-christmas-week-sol" hrefLang="en" className="text-gold underline">
             Christmas week (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol" className="text-gold underline">
+            ¿Primera Euroliga? El Real Madrid–Dubai explicado
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-first-euroleague-game-guide-sol" hrefLang="en" className="text-gold underline">
+            First EuroLeague game (English)
           </Link>
         </p>
       ) : null}
@@ -414,6 +438,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-valencia-basket-copa-thursday-17-sol" hrefLang="en" className="text-gold underline">
             EuroLeague and Copa, Thu 17 (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol" className="text-gold underline">
+            Duelo español en la Euroliga: Real Madrid–Valencia
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-spanish-derby-euroleague-sol" hrefLang="en" className="text-gold underline">
+            Spanish derby in the EuroLeague (English)
           </Link>
         </p>
       ) : null}

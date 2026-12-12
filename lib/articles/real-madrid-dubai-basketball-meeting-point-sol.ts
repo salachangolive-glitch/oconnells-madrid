@@ -87,6 +87,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       more: "More from O'Connell St",
       links: [
         { href: "/news/real-madrid-dubai-basketball-christmas-week-sol", label: "Christmas week: watch Real Madrid v Dubai near Sol" },
+        { href: "/news/real-madrid-dubai-first-euroleague-game-guide-sol", label: "First EuroLeague game? Real Madrid v Dubai explained" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
@@ -145,6 +146,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       more: "Más de O'Connell St",
       links: [
         { href: "/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol", label: "Semana de Navidad: el Real Madrid–Dubai en Sol" },
+        { href: "/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol", label: "¿Primera Euroliga? El Real Madrid–Dubai explicado" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/location", label: "Ubicación" },

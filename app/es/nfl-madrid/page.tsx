@@ -133,6 +133,10 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/aficion-eagles-colts-punto-encuentro-sol" className="text-cream underline">
               Afición de Eagles y Colts: punto de encuentro
             </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-14-estadounidenses-en-madrid-domingo-sol" className="text-cream underline">
+              Estadounidenses en Madrid: el domingo de NFL en hora de Madrid
+            </Link>
           </p>
         ) : null}
         {/* NFL semana 15, dom 20 dic (nfl.com week-15, Madrid 19:00/22:05/22:25; sáb 19 23:00). Artículo 11 dic 2026. Gate de build. */}

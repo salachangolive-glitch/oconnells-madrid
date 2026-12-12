@@ -80,6 +80,7 @@ export const RM_VALENCIA_COPA_THURSDAY: MatchArticleData = {
       links: [
         { href: "/es/noticias/aficion-valencia-basket-jueves-movistar-sol", label: "Valencia Basket fans: Thursday 17 December near Sol (Español)" },
         { href: "/thursday-1-euro-shots", label: "Thursday student night: Thursday €1 shots" },
+        { href: "/news/real-madrid-valencia-basket-spanish-derby-euroleague-sol", label: "A Spanish derby in the EuroLeague: Real Madrid v Valencia" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
@@ -145,6 +146,7 @@ export const RM_VALENCIA_COPA_THURSDAY: MatchArticleData = {
       links: [
         { href: "/es/noticias/aficion-valencia-basket-jueves-movistar-sol", label: "Afición del Valencia Basket: jueves 17 de diciembre en Sol" },
         { href: "/es/thursday-1-euro-shots", label: "Noche universitaria: chupitos a 1 € los jueves" },
+        { href: "/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol", label: "Duelo español en la Euroliga: Real Madrid–Valencia" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/location", label: "Ubicación" },

@@ -244,6 +244,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/champions-cup-sabado-leinster-munster-sol" hrefLang="es" className="text-gold underline">
             Sábado de Champions Cup (Español)
           </Link>
+          {" · "}
+          <Link href="/news/leinster-sale-tonight-madrid-rugby-players-sol" className="text-gold underline">
+            Play rugby in Madrid? Leinster v Sale tonight
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/leinster-sale-esta-noche-jugadores-rugby-madrid-sol" hrefLang="es" className="text-gold underline">
+            Jugadores de rugby en Madrid (Español)
+          </Link>
         </p>
       ) : null}
       {/* NFL Week 14 Sunday: nfl.com by-week/week-14 — 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. SNF 02:20 Mon not promised in full (Sun close 03:00). Article 8 Dec 2026. */}
@@ -289,6 +297,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/aficion-eagles-colts-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
             Afición de Eagles y Colts (Español)
           </Link>
+          {" · "}
+          <Link href="/news/nfl-week-14-americans-in-madrid-sunday-sol" className="text-gold underline">
+            Americans in Madrid: NFL Sunday in Madrid time
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-14-estadounidenses-en-madrid-domingo-sol" hrefLang="es" className="text-gold underline">
+            Estadounidenses en Madrid (Español)
+          </Link>
         </p>
       ) : null}
       {/* NFL Week 15: nfl.com by-week/week-15 (read 11 Dec 2026) — Sat 19 22:00Z (23:00), Sun 20 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. TNF Fri 02:15, Sat-night 02:20, SNF Mon 02:20 and MNF Tue 02:15 not announced (closing slot). Article 11 Dec 2026. */}
@@ -322,6 +338,14 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol" hrefLang="es" className="text-gold underline">
             Semana de Navidad (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-first-euroleague-game-guide-sol" className="text-gold underline">
+            First EuroLeague game? Real Madrid v Dubai explained
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol" hrefLang="es" className="text-gold underline">
+            Tu primera Euroliga (Español)
           </Link>
         </p>
       ) : null}
@@ -413,6 +437,14 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol" hrefLang="es" className="text-gold underline">
             Euroliga y Copa el jueves 17 (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-spanish-derby-euroleague-sol" className="text-gold underline">
+            A Spanish derby in the EuroLeague, explained
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol" hrefLang="es" className="text-gold underline">
+            Duelo español en la Euroliga (Español)
           </Link>
         </p>
       ) : null}
