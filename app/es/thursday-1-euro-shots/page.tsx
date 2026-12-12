@@ -2,12 +2,14 @@ import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
-import { MAPS_URL, SITE_NAME } from "@/lib/venue";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
+import { HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Jueves chupitos a 1 € cerca de Puerta del Sol",
+  title: "Noche universitaria de los jueves junto a Sol | O'Connell St",
   description:
-    "Jueves chupitos a 1 € en O'Connell St Madrid — Erasmus, internacionales, turistas y grupos cerca de Sol. También miércoles a 1 €.",
+    "Noche universitaria de los jueves junto a la Puerta del Sol, 10 de diciembre, en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 €.",
   path: "/es/thursday-1-euro-shots",
   locale: "es",
 });
@@ -15,37 +17,83 @@ export const metadata = buildMetadata({
 export default function EsThursdayShotsPage() {
   return (
     <PageShell locale="es" altLangHref="/thursday-1-euro-shots">
+      {/* Convocatoria universitaria jueves 10 dic 2026 (DG 9 dic, seguimiento; TAREAS.md 09/12). WebPage schema. */}
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/es/thursday-1-euro-shots",
+          name: "Noche universitaria de los jueves junto a Sol | O'Connell St",
+          description:
+            "Noche universitaria de los jueves junto a la Puerta del Sol, 10 de diciembre, en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 €.",
+          locale: "es",
+        })}
+      />
       <PageHero
         eyebrow="Jueves · 1 €"
-        title="Jueves · chupitos a 1 €"
-        lead={`En ${SITE_NAME}, el jueves es la noche de chupitos a 1 € — Erasmus, internacionales, turistas y quien quiera una noche fácil en Madrid Centro cerca de Sol.`}
+        title="Chupitos a 1 euro los jueves en Madrid"
+        lead="Los jueves tenemos chupitos a 1 € y deporte en directo en las pantallas, junto a Sol. Consulta en barra la selección disponible esa noche."
       />
-      <Section title="Por qué el jueves">
+      {/* Convocatoria universitaria jueves 10 dic 2026 (DG 9 dic, seguimiento; TAREAS.md 09/12). Solo promo fija: chupitos del jueves a 1 €. */}
+      <Section title="Jueves 10 de diciembre: noche universitaria junto a la Puerta del Sol">
         <p>
-          Chupitos a 1 €, a un paso de Puerta del Sol y ambiente de Irish pub —
-          la noche a la que los grupos sí vienen. Trae a tus compañeros Erasmus,
-          a la gente del hostel o al grupo de WhatsApp.
+          Este jueves 10 de diciembre, {SITE_NAME} abre a las{" "}
+          {HOURS.monThu.open}. Si eres estudiante Erasmus en Madrid o estás de
+          intercambio, pásate por una noche universitaria de jueves junto a la
+          Puerta del Sol y queda con otros estudiantes internacionales en este
+          pub irlandés, Calle de Espoz y Mina 7.
         </p>
-        <p>También hay miércoles a 1 €. El jueves es el que más se nota.</p>
+        <p>
+          Los jueves hay chupitos a 1 € en la barra.
+        </p>
+        <p>
+          <a
+            href={MAPS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-event="directions"
+            className="text-gold underline"
+          >
+            O&apos;Connell St en Google Maps
+          </a>
+          {" · "}
+          <Link href="/es/erasmus" className="text-gold underline">
+            Erasmus en Madrid
+          </Link>
+        </p>
       </Section>
-      <Section title="Bueno saberlo">
+      <Section title="Chupitos y partidos los jueves">
+        <p>
+          Los jueves tenemos chupitos a 1 €. Consulta en barra la selección
+          disponible esa noche.
+        </p>
+        <p>
+          Y el jueves también hay deporte en directo: tenemos
+          prácticamente todos los deportes.
+        </p>
+        <p>
+          {SITE_NAME} está en Calle de Espoz y Mina 7, junto a la Puerta del
+          Sol.
+        </p>
         <ul className="list-disc space-y-2 pl-5">
-          <li>Cerca de Sol — fácil para grupos mezclados y viajeros.</li>
-          <li>Pregunta en barra qué se sirve esa noche.</li>
+          <li>Solo los jueves.</li>
           <li>
-            Combínalo con un partido de{" "}
+            Los partidos de esta semana están en la{" "}
             <Link href="/es/whats-on" className="text-gold underline">
-              Partidos
+              Agenda
             </Link>
             .
           </li>
         </ul>
         <p>
-          ¿Dudas? <Link href="/es/contact" className="text-gold underline">Escríbenos</Link>. {" "}
+          ¿Dudas?{" "}
+          <Link href="/es/contact" className="text-gold underline">
+            Escríbenos
+          </Link>
+          .{" "}
           <a
             href={MAPS_URL}
             target="_blank"
             rel="noopener noreferrer"
+            data-event="directions"
             className="text-gold underline"
           >
             Cómo llegar
@@ -54,6 +102,12 @@ export default function EsThursdayShotsPage() {
           <Link href="/es/location" className="text-gold underline">
             Ubicación
           </Link>
+        </p>
+      </Section>
+      <Section title="Preguntas frecuentes">
+        <h3 className="font-semibold">¿A qué hora abrís los jueves?</h3>
+        <p>
+          Los jueves abrimos de {HOURS.monThu.open} a {HOURS.monThu.close}.
         </p>
       </Section>
     </PageShell>

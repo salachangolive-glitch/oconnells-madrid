@@ -2,39 +2,81 @@ import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
-import { MAPS_URL, SITE_NAME } from "@/lib/venue";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
+import { HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 
 export const metadata = buildMetadata({
-  title: "Thursday €1 shots near Puerta del Sol",
+  title: "Thursday student night near Puerta del Sol | O'Connell St Madrid",
   description:
-    "Thursday €1 shots at O'Connell St Madrid — Erasmus, internationals, tourists and friend groups near Sol. Wednesday €1 shots also on.",
+    "Thursday student night near Puerta del Sol, 10 December, at O'Connell St. For study abroad, American students in Madrid and Erasmus students. Thursday €1 shots.",
   path: "/thursday-1-euro-shots",
 });
 
 export default function ThursdayShotsPage() {
   return (
     <PageShell locale="en" altLangHref="/es/thursday-1-euro-shots">
+      {/* Convocatoria universitaria jueves 10 dic 2026 (DG 9 dic, seguimiento; TAREAS.md 09/12). WebPage schema. */}
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/thursday-1-euro-shots",
+          name: "Thursday student night near Puerta del Sol | O'Connell St Madrid",
+          description:
+            "Thursday student night near Puerta del Sol, 10 December, at O'Connell St. For study abroad, American students in Madrid and Erasmus students. Thursday €1 shots.",
+          locale: "en",
+        })}
+      />
       <PageHero
         eyebrow="Thursday · €1"
-        title="Thursday · €1 shots"
-        lead={`At ${SITE_NAME}, Thursday is the night for €1 shots — Erasmus students, internationals, tourists and anyone who wants an easy Madrid Centro night near Sol.`}
+        title="Thursday shots near Sol · €1"
+        lead="€1 shots every Thursday, with live sport on the screens. Ask at the bar for that night’s selection."
       />
-      <Section title="Why Thursday">
+      {/* Convocatoria universitaria jueves 10 dic 2026 (DG 9 dic, seguimiento; TAREAS.md 09/12). Solo promo fija: Thursday €1 shots. */}
+      <Section title="Thursday 10 December: student night near Puerta del Sol">
         <p>
-          €1 shots, a short walk from Puerta del Sol, Irish pub energy — it is
-          the night groups actually show up for. Bring your Erasmus flatmates,
-          your hostel friends, or the WhatsApp crew exploring Madrid.
+          This Thursday, 10 December, {SITE_NAME} opens at {HOURS.monThu.open}.
+          If you are studying abroad in Madrid, an American student on exchange
+          or an Erasmus student, come by for a Thursday student night near
+          Puerta del Sol and meet fellow international students at this Irish
+          pub, Calle de Espoz y Mina 7.
         </p>
-        <p>Wednesday €1 shots are on too. Thursday is the one everyone talks about.</p>
+        <p>
+          Thursday €1 shots are served at the bar.
+        </p>
+        <p>
+          <a
+            href={MAPS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-event="directions"
+            className="text-gold underline"
+          >
+            O&apos;Connell St on Google Maps
+          </a>
+          {" · "}
+          <Link href="/erasmus" className="text-gold underline">
+            Erasmus and study abroad in Madrid
+          </Link>
+        </p>
       </Section>
-      <Section title="Good to know">
+      <Section title="Shots and matches on Thursday">
+        <p>
+          €1 shots every Thursday. Ask at the bar for that night’s selection.
+        </p>
+        <p>
+          Thursday nights come with live sport too: we show
+          practically every sport.
+        </p>
+        <p>
+          {SITE_NAME} is at Calle de Espoz y Mina 7, just off Puerta
+          del Sol.
+        </p>
         <ul className="list-disc space-y-2 pl-5">
-          <li>Near Puerta del Sol — easy for mixed groups and travellers.</li>
-          <li>Ask at the bar for what is pouring that night.</li>
+          <li>Thursdays only.</li>
           <li>
-            Pair it with a match from{" "}
+            This week&apos;s matches are on{" "}
             <Link href="/whats-on" className="text-gold underline">
-              Fixtures
+              What&apos;s On
             </Link>
             .
           </li>
@@ -49,6 +91,7 @@ export default function ThursdayShotsPage() {
             href={MAPS_URL}
             target="_blank"
             rel="noopener noreferrer"
+            data-event="directions"
             className="text-gold underline"
           >
             Directions
@@ -57,6 +100,12 @@ export default function ThursdayShotsPage() {
           <Link href="/location" className="text-gold underline">
             Location
           </Link>
+        </p>
+      </Section>
+      <Section title="FAQ">
+        <h3 className="font-semibold">What time do you open on Thursdays?</h3>
+        <p>
+          On Thursdays we are open {HOURS.monThu.open}–{HOURS.monThu.close}.
         </p>
       </Section>
     </PageShell>

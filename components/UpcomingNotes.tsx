@@ -1,0 +1,70 @@
+import Link from "next/link";
+import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
+
+/** Internal links to upcoming match/event notes; each drops after its day. */
+const NOTES: { day: string; en?: [string, string]; es?: [string, string] }[] = [
+  { day: "2026-11-05", en: ["/news/getafe-brighton-thursday-night-sol", "Getafe v Brighton · Thu 5 Nov"], es: ["/es/noticias/getafe-brighton-jueves-sol", "Getafe–Brighton · jue 5 nov"] },
+  { day: "2026-11-10", en: ["/news/bryan-adams-madrid-gig-night-sol", "Bryan Adams gig night · Tue 10 Nov"] },
+  { day: "2026-11-12", en: ["/news/real-madrid-crvena-zvezda-thursday-sol", "Real Madrid v Crvena Zvezda · Thu 12 Nov"], es: ["/es/noticias/real-madrid-crvena-zvezda-jueves-sol", "Real Madrid–Crvena Zvezda · jue 12 nov"] },
+  { day: "2026-11-13", en: ["/news/serbia-germany-friday-night-sol", "Serbia v Germany · Fri 13 Nov"] },
+  { day: "2026-11-15", en: ["/news/spain-england-sunday-night-sol", "Spain v England · Sun 15 Nov"], es: ["/es/noticias/espana-inglaterra-domingo-sol", "España–Inglaterra · dom 15 nov"] },
+  { day: "2026-11-16", en: ["/news/germany-netherlands-monday-night-sol", "Germany v Netherlands · Mon 16 Nov"] },
+  { day: "2026-11-18", en: ["/news/inter-fans-madrid-womens-champions-league-sol", "Inter fans · Women's Champions League · Wed 18 Nov"], es: ["/es/noticias/aficionados-inter-madrid-champions-femenina-sol", "Afición Inter · Champions femenina · mié 18 nov"] },
+  { day: "2026-11-21", en: ["/news/real-madrid-celta-saturday-night-sol", "Real Madrid v Celta · Sat 21 Nov"] },
+  { day: "2026-11-22", en: ["/news/liverpool-manchester-united-sunday-sol", "Liverpool v Man United · Sun 22 Nov"], es: ["/es/noticias/liverpool-manchester-united-domingo-sol", "Liverpool–Man United · dom 22 nov"] },
+  { day: "2026-11-23", en: ["/news/tokio-hotel-madrid-gig-night-sol", "Tokio Hotel gig night · Mon 23 Nov"] },
+  { day: "2026-11-24", en: ["/news/real-madrid-psv-tuesday-night-sol", "Real Madrid v PSV · Tue 24 Nov"] },
+  { day: "2026-11-25", en: ["/news/real-madrid-zalgiris-wednesday-night-sol", "Real Madrid v Žalgiris · Wed 25 Nov"] },
+  { day: "2026-11-28", en: ["/news/real-madrid-alaves-saturday-night-sol", "Real Madrid v Alavés · Sat 28 Nov"] },
+  { day: "2026-11-29", en: ["/news/arsenal-manchester-city-sunday-sol", "Arsenal v Man City · Sun 29 Nov"], es: ["/es/noticias/arsenal-manchester-city-domingo-sol", "Arsenal–Man City · dom 29 nov"] },
+  { day: "2026-12-03", en: ["/news/real-madrid-barcelona-basketball-thursday-sol", "Real Madrid v Barça basketball · Thu 3 Dec"], es: ["/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol", "Real Madrid–Barça baloncesto · jue 3 dic"] },
+  { day: "2026-12-03", en: ["/news/real-madrid-barcelona-basketball-tonight-timeline-sol", "Real Madrid v Barça tonight: timeline · Thu 3 Dec"], es: ["/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol", "Real Madrid–Barça hoy: horarios · jue 3 dic"] },
+  { day: "2026-12-11", en: ["/news/elche-sevilla-friday-night-sol", "Elche v Sevilla · Fri 11 Dec"], es: ["/es/noticias/elche-sevilla-viernes-sol", "Elche–Sevilla · vie 11 dic"] },
+  { day: "2026-12-24", en: ["/news/christmas-eve-oconnells-sol", "Christmas Eve at O'Connell's · Thu 24 Dec"], es: ["/es/noticias/nochebuena-oconnells-sol", "Nochebuena en O'Connell's · jue 24 dic"] },
+  { day: "2026-12-12", en: ["/news/leinster-sale-champions-cup-saturday-sol", "Leinster v Sale Sharks rugby · Sat 12 Dec"], es: ["/es/noticias/leinster-sale-champions-cup-sabado-sol", "Leinster–Sale Sharks rugby · sáb 12 dic"] },
+  { day: "2026-12-12", en: ["/news/saturday-12-december-rugby-premier-league-sol", "Saturday 12 Dec: rugby and Premier League, hour by hour"], es: ["/es/noticias/sabado-12-diciembre-rugby-premier-sol", "Sábado 12 dic: rugby y Premier, hora a hora"] },
+  { day: "2026-12-12", en: ["/news/sale-sharks-fans-madrid-meeting-point-sol", "Sale Sharks fans: meeting point · Sat 12 Dec"], es: ["/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol", "Afición de Sale Sharks: punto de encuentro · sáb 12 dic"] },
+  { day: "2026-12-12", en: ["/news/leinster-sale-first-rugby-match-guide-sol", "First rugby match? Leinster v Sale explained · Sat 12 Dec"], es: ["/es/noticias/leinster-sale-primer-partido-rugby-guia-sol", "¿Primer partido de rugby? Leinster–Sale explicado · sáb 12 dic"] },
+  { day: "2026-12-12", en: ["/news/leinster-sale-saturday-arrival-and-after-sol", "Leinster v Sale: when to arrive and after the match · Sat 12 Dec"], es: ["/es/noticias/leinster-sale-sabado-llegada-y-despues-sol", "Leinster–Sale: a qué hora llegar y después · sáb 12 dic"] },
+  { day: "2026-12-12", en: ["/news/champions-cup-saturday-leinster-munster-sol", "Champions Cup Saturday: Leinster 18:30, Munster 21:00 · Sat 12 Dec"], es: ["/es/noticias/champions-cup-sabado-leinster-munster-sol", "Sábado de Champions Cup: Leinster 18:30 y Munster 21:00 · sáb 12 dic"] },
+  { day: "2026-12-12", en: ["/news/leinster-sale-tonight-madrid-rugby-players-sol", "Play rugby in Madrid? Leinster v Sale tonight · Sat 12 Dec"], es: ["/es/noticias/leinster-sale-esta-noche-jugadores-rugby-madrid-sol", "¿Juegas al rugby en Madrid? Leinster–Sale esta noche · sáb 12 dic"] },
+  { day: "2026-12-13", en: ["/news/ac-milan-napoli-serie-a-sunday-sol", "AC Milan v Napoli · Sun 13 Dec"], es: ["/es/noticias/ac-milan-napoli-serie-a-domingo-sol", "AC Milan–Napoli · dom 13 dic"] },
+  { day: "2026-12-13", en: ["/news/nfl-week-14-sunday-plan-sol", "NFL Week 14 Sunday plan · Sun 13 Dec"], es: ["/es/noticias/nfl-semana-14-domingo-sol", "NFL semana 14, el domingo · dom 13 dic"] },
+  { day: "2026-12-13", en: ["/news/chiefs-bengals-fans-meeting-point-sol", "Chiefs at Bengals: fans' meeting point · Sun 13 Dec"], es: ["/es/noticias/aficion-chiefs-bengals-punto-encuentro-sol", "Bengals–Chiefs: punto de encuentro · dom 13 dic"] },
+  { day: "2026-12-13", en: ["/news/nfl-week-14-late-games-sunday-sol", "NFL Week 14 late games 22:05/22:25 · Sun 13 Dec"], es: ["/es/noticias/nfl-semana-14-partidos-de-la-noche-domingo-sol", "NFL semana 14, partidos de la noche · dom 13 dic"] },
+  { day: "2026-12-13", en: ["/news/nfl-week-14-first-nfl-sunday-guide-sol", "Your first NFL Sunday: newcomer's guide · Sun 13 Dec"], es: ["/es/noticias/nfl-semana-14-primer-domingo-nfl-guia-sol", "Tu primer domingo de NFL: guía · dom 13 dic"] },
+  { day: "2026-12-13", en: ["/news/eagles-colts-fans-meeting-point-sol", "Colts at Eagles: fans' meeting point · Sun 13 Dec"], es: ["/es/noticias/aficion-eagles-colts-punto-encuentro-sol", "Eagles–Colts: punto de encuentro · dom 13 dic"] },
+  { day: "2026-12-13", en: ["/news/nfl-week-14-americans-in-madrid-sunday-sol", "Americans in Madrid: NFL Week 14 in Madrid time · Sun 13 Dec"], es: ["/es/noticias/nfl-semana-14-estadounidenses-en-madrid-domingo-sol", "Estadounidenses en Madrid: NFL semana 14 · dom 13 dic"] },
+  { day: "2026-12-17", en: ["/news/real-madrid-valencia-basket-copa-thursday-17-sol", "Real Madrid v Valencia Basket and the Copa · Thu 17 Dec"], es: ["/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol", "Real Madrid–Valencia Basket y Copa · jue 17 dic"] },
+  { day: "2026-12-17", en: ["/news/real-madrid-valencia-basket-spanish-derby-euroleague-sol", "Real Madrid v Valencia: a Spanish derby in the EuroLeague · Thu 17 Dec"], es: ["/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol", "Real Madrid–Valencia: duelo español en la Euroliga · jue 17 dic"] },
+  { day: "2026-12-20", en: ["/news/nfl-week-15-sunday-plan-sol", "NFL Week 15 Sunday plan · Sun 20 Dec"], es: ["/es/noticias/nfl-semana-15-domingo-sol", "NFL semana 15, el domingo · dom 20 dic"] },
+  { day: "2026-12-29", en: ["/news/real-madrid-dubai-basketball-fans-meeting-point-sol", "Real Madrid v Dubai Basketball · Tue 29 Dec"], es: ["/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", "Real Madrid–Dubai Basketball · mar 29 dic"] },
+  { day: "2026-12-29", en: ["/news/real-madrid-dubai-basketball-christmas-week-sol", "Real Madrid v Dubai: Christmas week near Sol · Tue 29 Dec"], es: ["/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol", "Real Madrid–Dubai: semana de Navidad en Sol · mar 29 dic"] },
+  { day: "2026-12-29", en: ["/news/real-madrid-dubai-first-euroleague-game-guide-sol", "First EuroLeague game? Real Madrid v Dubai explained · Tue 29 Dec"], es: ["/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol", "¿Primera Euroliga? Real Madrid–Dubai explicado · mar 29 dic"] },
+  { day: "2026-12-31", en: ["/news/new-years-eve-sol-practical-guide", "New Year's Eve near Sol: practical guide · Thu 31 Dec"], es: ["/es/noticias/nochevieja-sol-guia-practica", "Nochevieja junto a Sol: guía práctica · jue 31 dic"] },
+];
+
+export function UpcomingNotes({ locale = "en" }: { locale?: "en" | "es" }) {
+  const today = madridTodayYmd(agendaBuildNow());
+  const items = NOTES.filter((n) => n.day >= today)
+    .map((n) => (locale === "es" ? n.es : n.en))
+    .filter((x): x is [string, string] => Boolean(x));
+  if (!items.length) return null;
+  return (
+    <section className="mb-12 max-w-2xl">
+      <h2 className="font-serif text-xl font-bold text-cream">
+        {locale === "es" ? "Próximas notas de partido" : "Upcoming match notes"}
+      </h2>
+      <div className="pub-rule my-3" />
+      <ul className="space-y-1 text-sm sm:text-base">
+        {items.map(([href, label]) => (
+          <li key={href}>
+            <Link href={href} className="text-gold underline">
+              {label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
