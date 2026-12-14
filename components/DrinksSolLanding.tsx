@@ -137,6 +137,14 @@ export function DrinksSolLanding({ locale = "en" }: { locale?: "en" | "es" }) {
       <Section title={isEs ? "Preguntas frecuentes" : "FAQ"}>
         {isEs ? (
           <>
+            <h3 className="font-semibold">¿Dónde tomar copas en Madrid centro?</h3>
+            <p>
+              En {SITE_NAME}, {ADDRESS.full}: un pub irlandés que sale del
+              extremo este de la Puerta del Sol por la Calle de Espoz y Mina.
+              Copas después de una cena de grupo o una cena de empresa, hasta
+              las {HOURS.monThu.close} entre semana y las {HOURS.fri.close} el
+              viernes.
+            </p>
             <h3 className="font-semibold">¿Dónde tomar algo cerca de Sol?</h3>
             <p>
               En {SITE_NAME}, {ADDRESS.full}: un pub irlandés que sale del
@@ -147,6 +155,13 @@ export function DrinksSolLanding({ locale = "en" }: { locale?: "en" | "es" }) {
           </>
         ) : (
           <>
+            <h3 className="font-semibold">Where can I get drinks in Madrid centre?</h3>
+            <p>
+              At {SITE_NAME}, {ADDRESS.full}: an Irish pub on Calle de Espoz y
+              Mina, which leaves the east end of Puerta del Sol. Drinks after a
+              group dinner or an office dinner, until {HOURS.monThu.close} on
+              weeknights and {HOURS.fri.close} on Friday.
+            </p>
             <h3 className="font-semibold">Where can I get a drink near Sol?</h3>
             <p>
               At {SITE_NAME}, {ADDRESS.full}: an Irish pub on Calle de Espoz y
@@ -164,6 +179,10 @@ export function DrinksSolLanding({ locale = "en" }: { locale?: "en" | "es" }) {
                 Ubicación
               </Link>
               {" · "}
+              <Link href="/es/erasmus" className="text-gold underline">
+                Erasmus
+              </Link>
+              {" · "}
               <Link href="/es/about" className="text-gold underline">
                 Sobre nosotros
               </Link>
@@ -173,6 +192,10 @@ export function DrinksSolLanding({ locale = "en" }: { locale?: "en" | "es" }) {
               More:{" "}
               <Link href="/location" className="text-gold underline">
                 Location
+              </Link>
+              {" · "}
+              <Link href="/erasmus" className="text-gold underline">
+                Erasmus
               </Link>
               {" · "}
               <Link href="/about" className="text-gold underline">
