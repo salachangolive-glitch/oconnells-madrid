@@ -9,7 +9,7 @@ import { HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Thursday student night near Puerta del Sol | O'Connell St Madrid",
   description:
-    "Thursday student night near Puerta del Sol, 10 December, at O'Connell St. For study abroad, American students in Madrid and Erasmus students. Thursday €1 shots.",
+    "Every Thursday student night near Puerta del Sol at O'Connell St. For study abroad, American and Erasmus students. Thursday €1 shots from 18:00.",
   path: "/thursday-1-euro-shots",
 });
 
@@ -22,7 +22,7 @@ export default function ThursdayShotsPage() {
           path: "/thursday-1-euro-shots",
           name: "Thursday student night near Puerta del Sol | O'Connell St Madrid",
           description:
-            "Thursday student night near Puerta del Sol, 10 December, at O'Connell St. For study abroad, American students in Madrid and Erasmus students. Thursday €1 shots.",
+            "Every Thursday student night near Puerta del Sol at O'Connell St. For study abroad, American and Erasmus students. Thursday €1 shots from 18:00.",
           locale: "en",
         })}
       />
@@ -32,9 +32,9 @@ export default function ThursdayShotsPage() {
         lead="€1 shots every Thursday, with live sport on the screens. Ask at the bar for that night’s selection."
       />
       {/* Convocatoria universitaria jueves 10 dic 2026 (DG 9 dic, seguimiento; TAREAS.md 09/12). Solo promo fija: Thursday €1 shots. */}
-      <Section title="Thursday 10 December: student night near Puerta del Sol">
+      <Section title="Every Thursday: student night near Puerta del Sol">
         <p>
-          This Thursday, 10 December, {SITE_NAME} opens at {HOURS.monThu.open}.
+          Every Thursday, {SITE_NAME} opens at {HOURS.monThu.open}.
           If you are studying abroad in Madrid, an American student on exchange
           or an Erasmus student, come by for a Thursday student night near
           Puerta del Sol and meet fellow international students at this Irish

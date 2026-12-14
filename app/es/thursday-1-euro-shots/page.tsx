@@ -9,7 +9,7 @@ import { HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Noche universitaria de los jueves junto a Sol | O'Connell St",
   description:
-    "Noche universitaria de los jueves junto a la Puerta del Sol, 10 de diciembre, en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 €.",
+    "Noche universitaria todos los jueves junto a la Puerta del Sol en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 € desde las 18:00.",
   path: "/es/thursday-1-euro-shots",
   locale: "es",
 });
@@ -23,7 +23,7 @@ export default function EsThursdayShotsPage() {
           path: "/es/thursday-1-euro-shots",
           name: "Noche universitaria de los jueves junto a Sol | O'Connell St",
           description:
-            "Noche universitaria de los jueves junto a la Puerta del Sol, 10 de diciembre, en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 €.",
+            "Noche universitaria todos los jueves junto a la Puerta del Sol en O'Connell St. Estudiantes Erasmus Madrid y de intercambio. Chupitos a 1 € desde las 18:00.",
           locale: "es",
         })}
       />
@@ -33,9 +33,9 @@ export default function EsThursdayShotsPage() {
         lead="Los jueves tenemos chupitos a 1 € y deporte en directo en las pantallas, junto a Sol. Consulta en barra la selección disponible esa noche."
       />
       {/* Convocatoria universitaria jueves 10 dic 2026 (DG 9 dic, seguimiento; TAREAS.md 09/12). Solo promo fija: chupitos del jueves a 1 €. */}
-      <Section title="Jueves 10 de diciembre: noche universitaria junto a la Puerta del Sol">
+      <Section title="Todos los jueves: noche universitaria junto a la Puerta del Sol">
         <p>
-          Este jueves 10 de diciembre, {SITE_NAME} abre a las{" "}
+          Todos los jueves, {SITE_NAME} abre a las{" "}
           {HOURS.monThu.open}. Si eres estudiante Erasmus en Madrid o estás de
           intercambio, pásate por una noche universitaria de jueves junto a la
           Puerta del Sol y queda con otros estudiantes internacionales en este
