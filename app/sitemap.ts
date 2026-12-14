@@ -71,6 +71,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/ac-milan-napoli-serie-a-domingo-sol": "2026-12-12",
   "/news/crystal-palace-manchester-united-sunday-sol": "2026-12-13",
   "/es/noticias/crystal-palace-manchester-united-domingo-sol": "2026-12-13",
+  "/news/espanyol-celta-monday-night-sol": "2026-12-14",
+  "/es/noticias/espanyol-celta-lunes-sol": "2026-12-14",
   "/news/leinster-sale-champions-cup-saturday-sol": "2026-12-12",
   "/es/noticias/leinster-sale-champions-cup-sabado-sol": "2026-12-12",
   "/news/nfl-week-14-sunday-plan-sol": "2026-12-13",

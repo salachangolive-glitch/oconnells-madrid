@@ -221,6 +221,7 @@ export const EN_PATHS = [
   "/news/barcelona-manchester-city-tuesday-night-sol",
   "/news/ac-milan-napoli-serie-a-sunday-sol",
   "/news/crystal-palace-manchester-united-sunday-sol",
+  "/news/espanyol-celta-monday-night-sol",
   "/news/arsenal-real-madrid-wednesday-night-sol",
   "/news/leinster-sale-champions-cup-saturday-sol",
   "/news/nfl-week-14-sunday-plan-sol",
@@ -338,6 +339,7 @@ export const ES_PATHS = [
   "/es/noticias/barcelona-manchester-city-martes-sol",
   "/es/noticias/ac-milan-napoli-serie-a-domingo-sol",
   "/es/noticias/crystal-palace-manchester-united-domingo-sol",
+  "/es/noticias/espanyol-celta-lunes-sol",
   "/es/noticias/arsenal-real-madrid-miercoles-sol",
   "/es/noticias/leinster-sale-champions-cup-sabado-sol",
   "/es/noticias/nfl-semana-14-domingo-sol",
@@ -474,6 +476,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/barcelona-manchester-city-tuesday-night-sol": "/es/noticias/barcelona-manchester-city-martes-sol",
   "/news/ac-milan-napoli-serie-a-sunday-sol": "/es/noticias/ac-milan-napoli-serie-a-domingo-sol",
   "/news/crystal-palace-manchester-united-sunday-sol": "/es/noticias/crystal-palace-manchester-united-domingo-sol",
+  "/news/espanyol-celta-monday-night-sol": "/es/noticias/espanyol-celta-lunes-sol",
   "/news/arsenal-real-madrid-wednesday-night-sol":
     "/es/noticias/arsenal-real-madrid-miercoles-sol",
   "/news/leinster-sale-champions-cup-saturday-sol": "/es/noticias/leinster-sale-champions-cup-sabado-sol",
