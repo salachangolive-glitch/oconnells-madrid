@@ -19,6 +19,17 @@ import {
 
 type SchemaLocale = "en" | "es" | "de";
 
+/** Search variants of the pub name. Shared by BarOrPub, WebSite and Organization. */
+export const BRAND_ALTERNATE_NAMES = [
+  "O'Connell St Madrid",
+  "O'Connell's Madrid",
+  "O'Connells Madrid",
+  "OConnell St Madrid",
+  "O Connell St Madrid",
+  "O'Connell Street Madrid",
+  "O'Connell's",
+] as const;
+
 /** Per-language description. DE pages keep the EN text (no DE copy approved). */
 function description(locale: SchemaLocale): string {
   if (locale === "es") {
@@ -66,7 +77,7 @@ export function barOrPubJsonLd(locale: SchemaLocale = "en") {
     "@type": ["BarOrPub", "LocalBusiness"],
     "@id": `${site}/#pub`,
     name: SITE_NAME,
-    alternateName: `${SITE_NAME} Madrid`,
+    alternateName: [...BRAND_ALTERNATE_NAMES],
     description: description(locale),
     url: site,
     telephone: PHONE_DISPLAY,
@@ -185,6 +196,35 @@ export function visitingFansNewsJsonLd(opts: {
           },
         },
         organizer: org,
+      },
+    ],
+  };
+}
+
+/**
+ * Home (/ and /es) only: WebSite + Organization. BarOrPub stays in PageShell
+ * (same @id /#pub); this graph does not repeat it.
+ */
+export function homeBrandJsonLd(): Record<string, unknown> {
+  const site = getSiteUrl();
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${site}/#website`,
+        url: `${site}/`,
+        name: `${SITE_NAME} Madrid`,
+        alternateName: [...BRAND_ALTERNATE_NAMES],
+        publisher: { "@id": `${site}/#pub` },
+      },
+      {
+        "@type": "Organization",
+        "@id": `${site}/#organization`,
+        name: SITE_NAME,
+        alternateName: [...BRAND_ALTERNATE_NAMES],
+        url: `${site}/`,
+        sameAs: [GBP_MAPS_CID_URL],
       },
     ],
   };

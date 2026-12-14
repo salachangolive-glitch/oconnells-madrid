@@ -12,8 +12,10 @@ import { FixtureStrip } from "@/components/FixtureStrip";
 import { HomeCtaBand } from "@/components/HomeCtaBand";
 import { HomeGalleryPreview } from "@/components/GalleryMedia";
 import { InteriorGallery, InteriorPhoto } from "@/components/InteriorPhoto";
+import { JsonLd } from "@/components/JsonLd";
 import { PageShell } from "@/components/PageShell";
 import { Section } from "@/components/Prose";
+import { homeBrandJsonLd } from "@/lib/jsonld";
 import { ThursdayFeature } from "@/components/ThursdayFeature";
 import { LocaloFindUs } from "@/components/LocaloFindUs";
 import { VenueHero } from "@/components/VenueHero";
@@ -47,6 +49,7 @@ export default function HomePage() {
         </>
       }
     >
+      <JsonLd data={homeBrandJsonLd()} />
       <HomeBayernBasketDec15Block locale="en" />
       <HomeGetafeEscaldesDec10Block locale="en" />
       <HomeValenciaBasketDec17Block locale="en" />
