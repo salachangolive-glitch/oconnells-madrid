@@ -64,6 +64,17 @@ a {
   display: none;
 }
 
+/* Date-bound highlights (lib/date-bound.ts): wrapper does not add a box.
+   [hidden] from the Madrid client clock must beat `display: contents`. */
+[data-date-bound] {
+  display: contents;
+}
+[data-date-bound][hidden],
+[data-through-ymd][hidden],
+[data-date-bound-wrap][hidden] {
+  display: none !important;
+}
+
 /* Agenda badges (components/FixtureList.tsx OnNowBadge): label as generated
    content so the static HTML never contains it as text (bug 4 Nov 2026). */
 [data-fx-soon="en"]::after {
