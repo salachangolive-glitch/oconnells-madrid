@@ -409,10 +409,6 @@ export default function WhatsOnPage() {
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, Sunday 20 December:</strong> Getafe v Levante at 18:30 (Coliseum), live on our screens at O&apos;Connell St, Espoz y Mina 7. First come, first served.{" "}
-          <Link href="/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
-            Sunday 20: Rayo–Málaga and Getafe–Levante near Sol (Español)
-          </Link>
-          {" · "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"

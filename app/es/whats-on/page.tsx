@@ -410,10 +410,6 @@ export default function EsWhatsOnPage() {
       {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, domingo 20 de diciembre:</strong> Getafe–Levante a las 18:30 (Coliseum), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7. Sin reservas, acceso por orden de llegada.{" "}
-          <Link href="/es/noticias/domingo-20-diciembre-laliga-punto-encuentro-sol" className="text-gold underline">
-            Domingo 20: Rayo–Málaga y Getafe–Levante en Sol
-          </Link>
-          {" · "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
