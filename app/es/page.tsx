@@ -17,6 +17,8 @@ import { Section } from "@/components/Prose";
 import { ThursdayFeature } from "@/components/ThursdayFeature";
 import { LocaloFindUs } from "@/components/LocaloFindUs";
 import { VenueHero } from "@/components/VenueHero";
+import { JsonLd } from "@/components/JsonLd";
+import { homeBrandFaqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import { ownerPhotoAlt, OWNER_PHOTOS_17NOV } from "@/lib/owner-photos-17nov";
 import {
@@ -29,13 +31,15 @@ import {
 export const metadata = buildMetadata({
   title: `Pub irlandés en Sol con deportes en directo | ${SITE_NAME} Madrid`,
   description:
-    "Pub irlandés junto a Puerta del Sol, con deportes en directo y chupitos a 1 € los jueves. Calle de Espoz y Mina 7, Madrid.",
+    "O'Connell St Madrid — pub irlandés junto a Puerta del Sol en Espoz y Mina 7. Deportes en directo y chupitos a 1 € los jueves.",
   path: "/es",
   locale: "es",
 });
 
 export default function EsHomePage() {
   return (
+    <>
+      <JsonLd data={homeBrandFaqJsonLd("es")} />
     <PageShell
       locale="es"
       altLangHref="/"
@@ -87,6 +91,27 @@ export default function EsHomePage() {
             ver la NFL en Madrid
           </Link>{" "}
           en pantallas, y pregunta qué partido echan.
+        </p>
+      </section>
+
+      <section className="mb-12 max-w-2xl">
+        <h2 className="font-serif text-xl font-bold text-cream">
+          O&apos;Connell St Madrid — Espoz y Mina 7, junto a Puerta del Sol
+        </h2>
+        <div className="pub-rule my-3" />
+        <p className="text-sm text-cream-muted sm:text-base">
+          ¿Buscas <strong className="font-semibold text-cream">O&apos;Connell St Madrid</strong>?
+          Este pub irlandés y bar deportivo está en {ADDRESS.full}: en Google Maps la ficha usa el
+          nombre O&apos;Connell St en la calle Espoz y Mina, a un paso de Puerta del Sol. Fachada roja
+          y rótulo dorado O&apos;CONNELL ST. sobre la puerta. Los partidos confirmados están en la{" "}
+          <Link href="/es/whats-on" data-event="whats_on" className="text-gold underline">
+            Agenda
+          </Link>
+          ; para llegar y el pin de Maps de esta puerta, mira{" "}
+          <Link href="/es/location" className="text-gold underline">
+            ubicación y horarios
+          </Link>
+          .
         </p>
       </section>
 
@@ -280,6 +305,17 @@ export default function EsHomePage() {
       <Section title="Respuestas rápidas">
         <dl className="space-y-5">
           <div>
+            <dt className="font-semibold text-cream">¿Dónde está O&apos;Connell St Madrid?</dt>
+            <dd className="mt-1 text-cream/80">
+              En {ADDRESS.full}, junto a Puerta del Sol. En Maps este pub aparece como O&apos;Connell St
+              en Espoz y Mina —{" "}
+              <Link href="/es/location" className="text-gold underline">
+                cómo llegar
+              </Link>
+              .
+            </dd>
+          </div>
+          <div>
             <dt className="font-semibold text-cream">¿Cuál es el horario?</dt>
             <dd className="mt-1 text-cream/80">{HOURS.summaryEs}.</dd>
           </div>
@@ -354,5 +390,6 @@ export default function EsHomePage() {
         </p>
       </Section>
     </PageShell>
+    </>
   );
 }

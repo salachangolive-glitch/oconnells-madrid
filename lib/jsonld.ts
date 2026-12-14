@@ -66,7 +66,7 @@ export function barOrPubJsonLd(locale: SchemaLocale = "en") {
     "@type": ["BarOrPub", "LocalBusiness"],
     "@id": `${site}/#pub`,
     name: SITE_NAME,
-    alternateName: `${SITE_NAME} Madrid`,
+    alternateName: ["O'Connell St Madrid", `${SITE_NAME} Madrid`],
     description: description(locale),
     url: site,
     telephone: PHONE_DISPLAY,
@@ -187,6 +187,48 @@ export function visitingFansNewsJsonLd(opts: {
         organizer: org,
       },
     ],
+  };
+}
+
+/**
+ * Home EN/ES: FAQPage for brand queries such as «o'connell st madrid».
+ * Complements visible FAQ copy; does not change title or H1.
+ */
+export function homeBrandFaqJsonLd(locale: "en" | "es") {
+  const site = getSiteUrl();
+  const path = locale === "es" ? "/es" : "/";
+  const en = [
+    {
+      q: "Where is O'Connell St Madrid?",
+      a: `${SITE_NAME} Madrid is the Irish pub and sports bar at ${ADDRESS.full}, a short walk from Puerta del Sol. Google Maps lists this door as O'Connell St on Espoz y Mina 7 — use the pin on our location page for directions.`,
+    },
+    {
+      q: "Is O'Connell St Madrid the same as O'Connell's on Espoz y Mina?",
+      a: `Yes. Searches for O'Connell St Madrid or O'Connell's Espoz y Mina 7 refer to this pub at ${ADDRESS.street}: red facade, gold O'CONNELL ST. lettering, live sport on the screens when confirmed on What's On.`,
+    },
+  ];
+  const es = [
+    {
+      q: "¿Dónde está O'Connell St Madrid?",
+      a: `${SITE_NAME} Madrid es el pub irlandés y bar deportivo en ${ADDRESS.full}, a un paso de Puerta del Sol. En Google Maps esta puerta aparece como O'Connell St en Espoz y Mina 7 — usa el pin de nuestra página de ubicación para llegar.`,
+    },
+    {
+      q: "¿O'Connell St Madrid es el mismo local que O'Connell's en Espoz y Mina?",
+      a: `Sí. Las búsquedas de O'Connell St Madrid u O'Connell's en Espoz y Mina 7 apuntan a este pub en ${ADDRESS.street}: fachada roja, rótulo dorado O'CONNELL ST., deporte en directo en pantallas cuando está confirmado en la Agenda.`,
+    },
+  ];
+  const items = locale === "es" ? es : en;
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${site}${path}#brand-faq`,
+    url: `${site}${path}`,
+    inLanguage: locale === "es" ? "es-ES" : "en",
+    mainEntity: items.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
   };
 }
 

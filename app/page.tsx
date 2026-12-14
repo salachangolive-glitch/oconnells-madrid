@@ -17,6 +17,8 @@ import { Section } from "@/components/Prose";
 import { ThursdayFeature } from "@/components/ThursdayFeature";
 import { LocaloFindUs } from "@/components/LocaloFindUs";
 import { VenueHero } from "@/components/VenueHero";
+import { JsonLd } from "@/components/JsonLd";
+import { homeBrandFaqJsonLd } from "@/lib/jsonld";
 import { buildMetadata } from "@/lib/seo";
 import { ownerPhotoAlt, OWNER_PHOTOS_17NOV } from "@/lib/owner-photos-17nov";
 import {
@@ -29,12 +31,14 @@ import {
 export const metadata = buildMetadata({
   title: `Irish pub at Puerta del Sol with live sports | ${SITE_NAME} Madrid`,
   description:
-    "Irish pub by Puerta del Sol with live sports, international crowd and €1 shots on Thursdays.",
+    "O'Connell St Madrid — Irish pub by Puerta del Sol at Espoz y Mina 7. Live sports, international crowd and €1 shots on Thursdays.",
   path: "/",
 });
 
 export default function HomePage() {
   return (
+    <>
+      <JsonLd data={homeBrandFaqJsonLd("en")} />
     <PageShell
       locale="en"
       altLangHref="/es"
@@ -85,6 +89,27 @@ export default function HomePage() {
             watch NFL Madrid
           </Link>{" "}
           on the screens, and ask which game is on.
+        </p>
+      </section>
+
+      <section className="mb-12 max-w-2xl">
+        <h2 className="font-serif text-xl font-bold text-cream">
+          O&apos;Connell St Madrid — Espoz y Mina 7, off Puerta del Sol
+        </h2>
+        <div className="pub-rule my-3" />
+        <p className="text-sm text-cream-muted sm:text-base">
+          Looking for <strong className="font-semibold text-cream">O&apos;Connell St Madrid</strong>?
+          This is the Irish pub and sports bar at {ADDRESS.full}: the listing on Google Maps
+          uses the name O&apos;Connell St on Calle de Espoz y Mina, a short walk from Puerta del Sol.
+          Red facade, gold O&apos;CONNELL ST. lettering above the door. Confirmed live sport is on{" "}
+          <Link href="/whats-on" data-event="whats_on" className="text-gold underline">
+            What&apos;s On
+          </Link>
+          ; for directions and the Maps pin for this door, see{" "}
+          <Link href="/location" className="text-gold underline">
+            location &amp; hours
+          </Link>
+          .
         </p>
       </section>
 
@@ -275,6 +300,17 @@ export default function HomePage() {
       <Section title="Quick answers">
         <dl className="space-y-5">
           <div>
+            <dt className="font-semibold text-cream">Where is O&apos;Connell St Madrid?</dt>
+            <dd className="mt-1 text-cream/80">
+              At {ADDRESS.full}, off Puerta del Sol. Maps lists this pub as O&apos;Connell St on
+              Espoz y Mina —{" "}
+              <Link href="/location" className="text-gold underline">
+                how to get here
+              </Link>
+              .
+            </dd>
+          </div>
+          <div>
             <dt className="font-semibold text-cream">What are your hours?</dt>
             <dd className="mt-1 text-cream/80">{HOURS.summaryEn}.</dd>
           </div>
@@ -349,5 +385,6 @@ export default function HomePage() {
         </p>
       </Section>
     </PageShell>
+    </>
   );
 }
