@@ -99,13 +99,29 @@ export default function HomePage() {
         <div className="pub-rule my-3" />
         <p className="text-sm text-cream-muted sm:text-base">
           O&apos;Connell St is an Irish pub and sports bar at {ADDRESS.street},
-          just off Puerta del Sol in Madrid centre — a sports bar in Sol,
-          Madrid, with live screens. We&apos;re open every day, until 03:00 Sunday to Thursday and 03:30 on Friday and Saturday. Live sports play on big screens — confirmed
-          matches are on{" "}
+          in{" "}
+          <Link href="/location" className="text-gold underline">
+            Madrid centre
+          </Link>
+          , steps from{" "}
+          <Link href="/location" className="text-gold underline">
+            Puerta del Sol
+          </Link>{" "}
+          — a sports bar in Sol with live screens. We&apos;re open every day,
+          until 03:00 Sunday to Thursday and 03:30 on Friday and Saturday.
+          Live sports play on big screens — confirmed matches are on{" "}
           <Link href="/whats-on" className="text-gold underline">
             What&apos;s On
           </Link>
-          .
+          .{" "}
+          <Link href="/erasmus" className="text-gold underline">
+            Studying in Madrid
+          </Link>
+          ? See our Erasmus Thursdays guide. For{" "}
+          <Link href="/drinks-sol" className="text-gold underline">
+            drinks near Sol
+          </Link>
+          , the Thursday €1 shots page has the detail.
         </p>
         <p className="mt-3">
           <Link href="/location" className="text-sm text-gold hover:text-cream">
