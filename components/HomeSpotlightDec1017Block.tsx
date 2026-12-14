@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DateBound } from "@/components/DateBound";
 import { DirectionsButton } from "@/components/HowToGetHere";
 import { HomeSpotlightHeadline } from "@/components/HomeSpotlightHeadline";
 import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
@@ -56,6 +57,7 @@ export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
       <section
         className="w-full border-b border-gold/30 bg-[#090c14]"
         data-home-spotlight-dec10-17="2026"
+        data-date-bound-wrap=""
         aria-label={headline}
         suppressHydrationWarning
       >
@@ -69,7 +71,9 @@ export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
             {c.lead}
           </p>
           {showFeatured ? (
-            <FeaturedCard locale={locale} c={c} />
+            <DateBound throughYmd="2026-12-12">
+              <FeaturedCard locale={locale} c={c} />
+            </DateBound>
           ) : null}
           <ul
             className="mx-auto mt-5 max-w-xl space-y-3 text-left text-sm text-cream sm:text-base"
@@ -78,6 +82,7 @@ export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
             {rows.map((row) => (
               <li
                 key={row.href + row.line}
+                data-through-ymd={row.throughYmd}
                 className="rounded-md border border-gold/25 bg-pub-burgundy-deep/60 px-4 py-3 leading-snug"
               >
                 <p className="font-semibold">{row.line}</p>

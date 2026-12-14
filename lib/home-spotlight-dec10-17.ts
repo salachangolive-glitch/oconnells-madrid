@@ -1,3 +1,4 @@
+import { isVisibleThroughMadridYmd } from "@/lib/date-bound";
 import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 import { homeSpotlightHeadlineAt } from "@/lib/home-spotlight-headline";
 
@@ -148,10 +149,12 @@ export function homeSpotlightHeadline(locale: "en" | "es", now = agendaBuildNow(
 export function getVisibleSpotlightRows(
   locale: "en" | "es",
   now = agendaBuildNow(),
-): Array<{ line: string; href: string; label: string }> {
+): Array<{ line: string; href: string; label: string; throughYmd: string }> {
   const today = madridTodayYmd(now);
   if (today < HOME_SPOTLIGHT_SHOW_FROM_YMD || today > HOME_SPOTLIGHT_LAST_YMD) return [];
-  return HOME_SPOTLIGHT_ROWS.filter((r) => today <= r.throughYmd).map((r) => r[locale]);
+  return HOME_SPOTLIGHT_ROWS.filter((r) =>
+    isVisibleThroughMadridYmd({ throughYmd: r.throughYmd }, now),
+  ).map((r) => ({ ...r[locale], throughYmd: r.throughYmd }));
 }
 
 export const HOME_SPOTLIGHT_GATE_SCRIPT = `(function(){var t=Date.now(),on=t<${HOME_SPOTLIGHT_HIDE_MS};var e=document.querySelectorAll("[data-home-spotlight-dec10-17='2026']");for(var i=0;i<e.length;i++){if(on){e[i].style.display="";e[i].removeAttribute("hidden")}else{e[i].style.display="none";e[i].setAttribute("hidden","")}}})();`;

@@ -9,7 +9,8 @@ import { FixtureList } from "@/components/FixtureList";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
-import { agendaBuildNow, madridTodayYmd, RECURRING } from "@/lib/fixtures";
+import { DateBound } from "@/components/DateBound";
+import { RECURRING } from "@/lib/fixtures";
 import { ADDRESS, GBP_MAPS_CID_URL, SITE_NAME } from "@/lib/venue";
 import { sat28Nov14NoticeActive } from "@/lib/hours-exceptions";
 
@@ -37,80 +38,80 @@ export default function WhatsOnPage() {
       <RugbyHomeBanner locale="en" />
       <RugbyFinalsWeekendBanner locale="en" />
       {/* Spain v Chile rugby (ferugby.es 31 Aug 2026 calendar: sáb 14 nov 17:00 h, Butarque). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-14" ? (
+      <DateBound throughYmd="2026-11-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           World Rugby Nations Cup: Spain v Chile, Saturday 14 November, 17:00 (Estadio Ontime Butarque, Leganés), live near Sol. Chilean fans: a meeting point near Sol.
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-14" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Nations Championship rugby: Ireland v Fiji, Saturday 14 November, 21:10 Madrid time (Aviva Stadium, Dublin), live near Sol.
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-10" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-10">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Bryan Adams «Roll with the Punches» at the Movistar Arena, Tuesday 10 November, 20:30: meet at O&apos;Connell St, near Sol, before or after the concert.{" "}
           <Link href="/news/bryan-adams-madrid-gig-night-sol" className="text-gold underline">
             Bryan Adams gig night guide
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Serbia v Germany, UEFA Nations League (match.uefa.com id 2047887, 19:45Z = 20:45 CET; DFB 20:45 +0100; owner 12 Nov 14:58): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-13" ? (
+      <DateBound throughYmd="2026-11-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           UEFA Nations League: Serbia v Germany, Friday 13 November, 20:45 (Belgrade), live near Sol.{" "}
           <Link href="/news/serbia-germany-friday-night-sol" className="text-gold underline">
             Serbia v Germany: Friday night in Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Germany v Netherlands, UEFA Nations League (Radar OC11; match.uefa.com id 2047909, 19:45Z = 20:45 CET): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-16" ? (
+      <DateBound throughYmd="2026-11-16">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           UEFA Nations League: Germany v Netherlands, Monday 16 November, 20:45 (Berlin), live near Sol.{" "}
           <Link href="/news/germany-netherlands-monday-night-sol" className="text-gold underline">
             Germany v Netherlands: Monday night in Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v Celta, LaLiga J13 (Radar OC9; realmadrid.com 21/10/2026 21:00 CET, Bernabéu): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-21" ? (
+      <DateBound throughYmd="2026-11-21">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           LaLiga: Real Madrid v Celta, Saturday 21 November, 21:00 (Bernabéu), live near Sol.{" "}
           <Link href="/news/real-madrid-celta-saturday-night-sol" className="text-gold underline">
             Real Madrid v Celta: Saturday night in Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Liverpool v Manchester United, PL MW11 (premierleague.com API: Sun 22 Nov 2026 16:30 GMT = 17:30 Madrid, Anfield; DAZN): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-22" ? (
+      <DateBound throughYmd="2026-11-22">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Premier League: Liverpool v Manchester United, Sunday 22 November, 17:30 (Anfield), live near Sol. Open on Sundays from 16:00.{" "}
           <Link href="/news/liverpool-manchester-united-sunday-sol" className="text-gold underline">
             Liverpool v Man United: Sunday afternoon near Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v PSV, UCL MD5 (owner 23 Nov 19:00 — Champions lead). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-24" ? (
+      <DateBound throughYmd="2026-11-24">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Real Madrid v PSV, Tuesday 24 November, 21:00</strong> (Bernabéu). Meeting point at O&apos;Connell St, Espoz y Mina 7 — less than a minute from Sol. First come, first served.{" "}
           <Link href="/news/real-madrid-psv-tuesday-night-sol" className="text-gold underline">
             Real Madrid v PSV guide
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Tokio Hotel gig night (Radar OC14; palaciovistalegre.com: Mon 23 Nov 2026, start time TBC): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-23" ? (
+      <DateBound throughYmd="2026-11-23">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Tokio Hotel at Palacio Vistalegre, Monday 23 November, their only date in Spain: meet at O&apos;Connell St, near Sol, before or after the concert.{" "}
           <Link href="/news/tokio-hotel-madrid-gig-night-sol" className="text-gold underline">
             Tokio Hotel gig night guide
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Atlético v Real Betis, LaLiga J15 (laliga.com 2026-12-06T20:00Z = 21:00 Madrid, Metropolitano): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-06" ? (
+      <DateBound throughYmd="2026-12-06">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga: Atlético de Madrid v Real Betis, Sunday 6 December, 21:00</strong> (Riyadh Air Metropolitano). Betis fans travelling up from Sevilla: meet near Sol before the match and come back after the final whistle — live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. Open on Sundays from 16:00. First come, first served.{" "}
           <a
@@ -123,8 +124,8 @@ export default function WhatsOnPage() {
             Open directions
           </a>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-07" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, Monday 7 December:</strong> Sevilla v Málaga at 21:00 (Ramón Sánchez-Pizjuán), live on our screens at O&apos;Connell St, Espoz y Mina 7, near Sol. First come, first served.{" "}
           <Link href="/news/sevilla-malaga-monday-night-sol" className="text-gold underline">
@@ -135,8 +136,8 @@ export default function WhatsOnPage() {
             Sevilla–Málaga (Español)
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-11" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-11">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, Friday 11 December:</strong> Elche v Sevilla at 21:00 (Estadio Martínez Valero), live on our screens at O&apos;Connell St, Espoz y Mina 7, near Sol. We open from 16:00.{" "}
           <Link href="/news/elche-sevilla-friday-night-sol" className="text-gold underline">
@@ -147,9 +148,9 @@ export default function WhatsOnPage() {
             Elche–Sevilla (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* EuroLeague Paris Basketball v Real Madrid: E2026 game 154, 19:45Z = 20:45 Madrid (Thu 10 Dec, Adidas Arena). Article 8 Dec 2026. Build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
+      <DateBound throughYmd="2026-12-09">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 10 December:</strong> Paris Basketball v Real Madrid at 20:45 (Adidas Arena, Paris), live on our screens at O&apos;Connell St. We open at 18:00.{" "}
           <Link href="/news/paris-real-madrid-basketball-thursday-night-sol" className="text-gold underline">
@@ -192,9 +193,9 @@ export default function WhatsOnPage() {
             Tu primera Euroliga (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Leinster v Sale Sharks, Champions Cup R2: epcrugby.com match 293332, 17:30Z = 18:30 Madrid (Sat 12 Dec, Laya Arena). Article 8 Dec 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-12" ? (
+      <DateBound throughYmd="2026-12-12">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Champions Cup rugby, Saturday 12 December:</strong> Leinster v Sale Sharks at 18:30 Madrid time (Laya Arena, Dublin). Fans&apos; meeting point at Espoz y Mina 7 from 16:00, live on our screens.{" "}
           <Link href="/news/leinster-sale-champions-cup-saturday-sol" className="text-gold underline">
@@ -253,9 +254,9 @@ export default function WhatsOnPage() {
             Jugadores de rugby en Madrid (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* NFL Week 14 Sunday: nfl.com by-week/week-14 — 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. SNF 02:20 Mon not promised in full (Sun close 03:00). Article 8 Dec 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+      <DateBound throughYmd="2026-12-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">NFL Week 14, Sunday 13 December:</strong> 19:00 early games incl. Chiefs at Bengals, 22:05 Chargers at Raiders, 22:25 Giants at Seahawks and Rams at 49ers (Madrid time). Open 16:00–03:00, live on our screens.{" "}
           <Link href="/news/nfl-week-14-sunday-plan-sol" className="text-gold underline">
@@ -306,9 +307,9 @@ export default function WhatsOnPage() {
             Estadounidenses en Madrid (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* NFL Week 15: nfl.com by-week/week-15 (read 11 Dec 2026) — Sat 19 22:00Z (23:00), Sun 20 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. TNF Fri 02:15, Sat-night 02:20, SNF Mon 02:20 and MNF Tue 02:15 not announced (closing slot). Article 11 Dec 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+      <DateBound throughYmd="2026-12-20">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">NFL Week 15, Sunday 20 December:</strong> eight games at 19:00 incl. Ravens at Steelers, 22:05 Jets at Cardinals, 22:25 Cowboys at Rams and Broncos at Raiders (Madrid time). Plus Saturday 19 at 23:00: Seahawks at Eagles. Open Sunday 16:00–03:00, live on our screens.{" "}
           <Link href="/news/nfl-week-15-sunday-plan-sol" className="text-gold underline">
@@ -319,9 +320,9 @@ export default function WhatsOnPage() {
             NFL semana 15 (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v Dubai Basketball, EuroLeague R20: E2026 game 195, 20:00Z = 21:00 Madrid, confirmedHour (DG 23 Nov: feed beats movistararena.es 20:00). Article 8 Dec 2026 (T-21). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-29" ? (
+      <DateBound throughYmd="2026-12-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Tuesday 29 December:</strong> Real Madrid v Dubai Basketball at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before and after the game — live on our screens.{" "}
           <Link href="/news/real-madrid-dubai-basketball-fans-meeting-point-sol" className="text-gold underline">
@@ -348,9 +349,9 @@ export default function WhatsOnPage() {
             Tu primera Euroliga (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v FC Barcelona, EuroLeague R15 (E2026 game 145 + Movistar Arena: Thu 3 Dec 20:45 Madrid): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-03" ? (
+      <DateBound throughYmd="2026-12-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           EuroLeague: Real Madrid v FC Barcelona, Thursday 3 December, 20:45 (Movistar Arena). Meeting point near Sol from 18:00, before and after the game — live on our screens.{" "}
           <Link href="/news/real-madrid-barcelona-basketball-thursday-sol" className="text-gold underline">
@@ -369,26 +370,27 @@ export default function WhatsOnPage() {
             Tonight: when to arrive and after the game
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible desde el 9 dic (DG 9 dic 2026: enlazar la guía desde What's On) hasta el 31 dic. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
+      <DateBound throughYmd="2026-12-31">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           New Year&apos;s Eve near Sol, Thursday 31 December: a practical guide to before and after the chimes, the walk to Espoz y Mina 7 and nearby Metro stations.{" "}
           <Link href="/news/new-years-eve-sol-practical-guide" className="text-gold underline">
             New Year&apos;s Eve near Sol: practical guide
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-16" ? (
+      </DateBound>
+      {/* Osasuna Copa: rfef.es dieciseisavos (read 2026-12-08). Last Madrid day Wed 16; hidden from Thu 17 00:00. Sunday 13 Bernabéu is a separate DateBound through 13 Dec. */}
+      <DateBound throughYmd="2026-12-16">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Osasuna fans in Madrid, December:</strong> Real Madrid v Osasuna Sunday 13 at 21:00 (Bernabéu) and Rayo Majadahonda v Osasuna Wednesday 16 at 21:00 (Copa del Rey, Majadahonda), live on our screens at O&apos;Connell St, Espoz y Mina 7.{" "}
+          <strong className="text-cream">Osasuna fans in Madrid:</strong> Rayo Majadahonda v Osasuna, Wednesday 16 December at 21:00 (Copa del Rey, Majadahonda), live on our screens at O&apos;Connell St, Espoz y Mina 7 — meeting point near Sol.{" "}
           <Link href="/es/noticias/aficion-osasuna-diciembre-sol" hrefLang="es" className="text-gold underline">
             Osasuna fans guide: December 2026 near Sol (Español)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v Osasuna 21:00, LaLiga J16. Atlético v Valencia 14:00 is before Sunday doors (16:00, owner via DG 3 Dec 2026 01:21) and is not announced. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+      <DateBound throughYmd="2026-12-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, Sunday 13 December:</strong> Real Madrid v Osasuna at 21:00 (Bernabéu), live on our screens at Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s and Four Corner. Atlético v Valencia at 14:00 is not screened before Sunday opening (16:00); after the Metropolitano, meeting point at Espoz y Mina 7. First come, first served.{" "}
           <Link href="/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
@@ -405,8 +407,8 @@ export default function WhatsOnPage() {
             Open directions
           </a>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-20">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, Sunday 20 December:</strong> Getafe v Levante at 18:30 (Coliseum), live on our screens at O&apos;Connell St, Espoz y Mina 7. First come, first served.{" "}
           <a
@@ -419,8 +421,8 @@ export default function WhatsOnPage() {
             Open directions
           </a>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) >= "2026-12-03" && madridTodayYmd(agendaBuildNow()) <= "2026-12-17" ? (
+      </DateBound>
+      <DateBound fromYmd="2026-12-03" throughYmd="2026-12-17">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 17 December:</strong> Real Madrid v Valencia Basket at 20:45 (Movistar Arena). Valencia supporters: meeting point at O&apos;Connell St, Espoz y Mina 7, near Sol — and live on our screens. No booking.{" "}
           <Link href="/es/noticias/aficion-valencia-basket-jueves-movistar-sol" hrefLang="es" className="text-gold underline">
@@ -443,8 +445,8 @@ export default function WhatsOnPage() {
             Duelo español en la Euroliga (Español)
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-15" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-15">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           EuroLeague: Real Madrid v Bayern München, Tuesday 15 December, 20:45 (Movistar Arena). Bayern fans: meeting point near Sol — live on our screens at all three Irish bars.{" "}
           <Link href="/news/movistar-arena-bayern-fans-bar" className="text-gold underline">
@@ -471,9 +473,9 @@ export default function WhatsOnPage() {
             Spieltag-Zeitplan ab Sol (Deutsch)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Atlético v Viking FK, UCL MD5 (owner 25 Nov 08:00 — Champions lead before EuroLeague and rugby). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-25" ? (
+      <DateBound throughYmd="2026-11-25">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Atlético de Madrid v Viking FK, Wednesday 25 November, 21:00</strong> (Riyadh Air Metropolitano). Champions tonight — meeting point at O&apos;Connell St, Espoz y Mina 7, less than a minute from Sol. First come, first served. Not the NFL Minnesota Vikings.{" "}
           <Link href="/news/atletico-viking-wednesday-night-sol" className="text-gold underline">
@@ -484,9 +486,9 @@ export default function WhatsOnPage() {
             En español
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v Žalgiris, EuroLeague (Movistar Arena 25 Nov 20:45, E2026 game 139, round 14): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-25" ? (
+      <DateBound throughYmd="2026-11-25">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           EuroLeague: Real Madrid v Žalgiris, Wednesday 25 November, 20:45 (Movistar Arena). Lithuanian / Žalgiris fans: meeting point near Sol before or after.{" "}
           <Link href="/news/real-madrid-zalgiris-wednesday-night-sol" className="text-gold underline">
@@ -497,10 +499,9 @@ export default function WhatsOnPage() {
             After the game: Goya to Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Nations Championship Finals Weekend, Twickenham (additional; owner 22 Nov 19:44 — after near-term football/Champions). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-29" &&
-      madridTodayYmd(agendaBuildNow()) >= "2026-11-22" ? (
+      <DateBound fromYmd="2026-11-22" throughYmd="2026-11-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Nations Championship Finals at Twickenham, Friday 27 – Sunday 29 November (Madrid time): six matches live on our screens at O&apos;Connell St, {ADDRESS.street} — meeting point before and after — Italy v Fiji 17:40 Fri, Ireland v Australia 21:10 Fri, Wales v Japan 14:10 Sat, England v New Zealand 17:40 Sat, Scotland v Argentina 14:10 Sun, <strong className="text-cream">final France v South Africa 17:40 Sun</strong>. Saturday 28 November: doors open exceptionally at 14:00.{" "}
           <Link
@@ -526,9 +527,9 @@ export default function WhatsOnPage() {
             Scotland v Argentina: Sunday 14:10
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid v Alavés, LaLiga J14 (laliga.com gameweek-14, read 19 Nov 2026: 2026-11-28T20:00Z = 21:00 Madrid, Bernabéu): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-28" ? (
+      <DateBound throughYmd="2026-11-28">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           LaLiga: Real Madrid v Alavés, Saturday 28 November, 21:00 (Bernabéu), live near Sol. A fans meeting point near Sol before or after.{" "}
           {sat28Nov14NoticeActive()
@@ -538,50 +539,50 @@ export default function WhatsOnPage() {
             Real Madrid v Alavés: Saturday night near Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Arsenal v Manchester City, PL MW12 (premierleague.com API fixture 129033: Sun 29 Nov 2026 16:30 GMT = 17:30 Madrid, Emirates; DAZN): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-29" ? (
+      <DateBound throughYmd="2026-11-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Premier League: Arsenal v Manchester City, Sunday 29 November, 17:30 (Emirates Stadium), live near Sol. Open on Sundays from 16:00.{" "}
           <Link href="/news/arsenal-manchester-city-sunday-sol" className="text-gold underline">
             Arsenal v Man City: Sunday afternoon near Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Getafe v Brighton + Real Madrid v Crvena Zvezda, visiting-fans articles (owner order 4 Nov 2026 via DG; uefa.com / euroleague.net): build-time date gates. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-05" ? (
+      <DateBound throughYmd="2026-11-05">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           UEFA Conference League: Getafe v Brighton, Thursday 5 November, 21:00 (Coliseum, Getafe), live on the big screen near Sol. We open at 18:00.{" "}
           <Link href="/news/getafe-brighton-thursday-night-sol" className="text-gold underline">
             Brighton fans in Madrid: Getafe v Brighton near Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-12" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-12">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           EuroLeague: Real Madrid v Crvena Zvezda, Thursday 12 November, 21:00 (Movistar Arena), live near Sol.{" "}
           <Link href="/news/real-madrid-crvena-zvezda-thursday-sol" className="text-gold underline">
             Crvena Zvezda in Madrid: Thursday night near Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-13" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           EuroLeague: Panathinaikos v FC Barcelona, Friday 13 November, 20:15, live near Sol.
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-15">
         <NflSunday15NovWhatsOn locale="en" />
-      ) : null}
+      </DateBound>
       {/* Spain v England, UEFA Nations League; Radar file verified UEFA; on La 1. Sunday doors 16:00–03:00. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
+      <DateBound throughYmd="2026-11-15">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           UEFA Nations League: Spain v England, Sunday 15 November, 20:45 (Riyadh Air Metropolitano), on La 1, live on the big screen near Sol. Open on Sundays from 16:00 until 03:00. English fans: a meeting point near Sol. No reservations: first come, first served.{" "}
           <Link href="/news/spain-england-sunday-night-sol" className="text-gold underline">
             Spain v England: Sunday night in Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       <p className="mb-6 text-sm text-cream-muted sm:text-base">
         How the Confirmed label works on this list — Madrid time only, ask which
         game at the bar:{" "}

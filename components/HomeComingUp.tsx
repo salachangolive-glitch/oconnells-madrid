@@ -36,7 +36,11 @@ export function HomeComingUp({ locale }: { locale: Locale }) {
   const agenda = AGENDA[locale];
 
   return (
-    <section className="mb-12 max-w-2xl" aria-labelledby="home-coming-up">
+    <section
+      className="mb-12 max-w-2xl"
+      aria-labelledby="home-coming-up"
+      data-date-bound-wrap=""
+    >
       <h2
         id="home-coming-up"
         className="font-serif text-xl font-bold text-cream"
@@ -53,7 +57,11 @@ export function HomeComingUp({ locale }: { locale: Locale }) {
       </p>
       <ul className="space-y-4">
         {items.map((item) => (
-          <li key={item.id} className="text-sm text-cream-muted sm:text-base">
+          <li
+            key={item.id}
+            data-through-ymd={item.hideAfterYmd}
+            className="text-sm text-cream-muted sm:text-base"
+          >
             <p>{item.detail}</p>
             <p className="mt-1">
               <Link href={item.href} className="text-gold underline hover:text-cream">

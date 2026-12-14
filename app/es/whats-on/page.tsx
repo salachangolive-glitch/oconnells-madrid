@@ -9,7 +9,8 @@ import { FixtureList } from "@/components/FixtureList";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
-import { agendaBuildNow, madridTodayYmd, RECURRING } from "@/lib/fixtures";
+import { DateBound } from "@/components/DateBound";
+import { RECURRING } from "@/lib/fixtures";
 import { ADDRESS, GBP_MAPS_CID_URL, SITE_NAME } from "@/lib/venue";
 import { sat28Nov14NoticeActive } from "@/lib/hours-exceptions";
 
@@ -38,87 +39,87 @@ export default function EsWhatsOnPage() {
       <RugbyHomeBanner locale="es" />
       <RugbyFinalsWeekendBanner locale="es" />
       {/* España–Chile rugby (ferugby.es 31 ago 2026: sáb 14 nov 17:00 h, Butarque). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-14" ? (
+      <DateBound throughYmd="2026-11-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           World Rugby Nations Cup: España–Chile, sábado 14 de noviembre, 17:00 (Estadio Ontime Butarque, Leganés), en directo cerca de Sol. Aficionados chilenos: punto de encuentro junto a Sol.
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-14" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Nations Championship de rugby: Irlanda–Fiyi, sábado 14 de noviembre, 21:10 hora de Madrid (Aviva Stadium, Dublín), en directo cerca de Sol.
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-10" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-10">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Bryan Adams «Roll with the Punches» en el Movistar Arena, martes 10 de noviembre, 20:30: queda en O&apos;Connell St, cerca de Sol, antes o después del concierto.
         </p>
-      ) : null}
+      </DateBound>
       {/* Getafe–Brighton + Real Madrid–Crvena Zvezda, artículos para la afición visitante (orden del dueño 4 nov 2026 vía DG; uefa.com / euroleague.net): build-time date gates. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-05" ? (
+      <DateBound throughYmd="2026-11-05">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           UEFA Conference League: Getafe–Brighton, jueves 5 de noviembre, 21:00 (Coliseum, Getafe), en directo en pantalla grande cerca de Sol. Abrimos a las 18:00.{" "}
           <Link href="/es/noticias/getafe-brighton-jueves-sol" className="text-gold underline">
             Getafe–Brighton en Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-12" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-12">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Euroliga: Real Madrid–Crvena Zvezda, jueves 12 de noviembre, 21:00 (Movistar Arena), en directo cerca de Sol.{" "}
           <Link href="/es/noticias/real-madrid-crvena-zvezda-jueves-sol" className="text-gold underline">
             Real Madrid–Crvena Zvezda en Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-13" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Euroliga: Panathinaikos–FC Barcelona, viernes 13 de noviembre, 20:15, en directo cerca de Sol.
         </p>
-      ) : null}
+      </DateBound>
       {/* Serbia–Alemania, Liga de Naciones (match.uefa.com id 2047887, 19:45Z = 20:45 CET; DFB 20:45 +0100; orden dueño 12 nov 14:58): puerta por fecha de build. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-13" ? (
+      <DateBound throughYmd="2026-11-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Liga de Naciones: Serbia–Alemania, viernes 13 de noviembre, 20:45 (Belgrado), en directo cerca de Sol. Aficionados alemanes y serbios en Madrid, junto a Sol.
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-15">
         <NflSunday15NovWhatsOn locale="es" />
-      ) : null}
+      </DateBound>
       {/* España–Inglaterra, Liga de Naciones; Radar file verificado UEFA; en La 1. Apertura dominical 16:00–03:00. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-15" ? (
+      <DateBound throughYmd="2026-11-15">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Liga de Naciones: España–Inglaterra, domingo 15 de noviembre, 20:45 (Riyadh Air Metropolitano), en La 1, en directo en pantalla grande cerca de Sol. Los domingos desde las 16:00, abierto hasta las 03:00. Aficionados ingleses: punto de encuentro junto a Sol. Sin reservas: por orden de llegada.{" "}
           <Link href="/es/noticias/espana-inglaterra-domingo-sol" className="text-gold underline">
             España–Inglaterra: domingo de fútbol en Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-22" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-22">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Premier League: Liverpool–Manchester United, domingo 22 de noviembre, 17:30 (Anfield), en directo junto a Sol. Los domingos abrimos a las 16:00.{" "}
           <Link href="/es/noticias/liverpool-manchester-united-domingo-sol" className="text-gold underline">
             Liverpool–Man United: domingo de Premier junto a Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-24" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-24">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Real Madrid–PSV, martes 24 de noviembre, 21:00</strong> (Bernabéu). Punto de encuentro en O&apos;Connell St, Espoz y Mina 7 — a menos de un minuto de Sol. Entrada por orden de llegada.{" "}
           <Link href="/es/noticias/real-madrid-psv-martes-sol" className="text-gold underline">
             Guía Real Madrid–PSV
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-23" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-23">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Tokio Hotel en el Palacio Vistalegre, lunes 23 de noviembre, su única fecha en España: queda en O&apos;Connell St, cerca de Sol, antes o después del concierto.{" "}
           <Link href="/news/tokio-hotel-madrid-gig-night-sol" className="text-gold underline">
             Noche de concierto Tokio Hotel junto a Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Atlético–Real Betis, LaLiga J15 (laliga.com 2026-12-06T20:00Z = 21:00 Madrid, Metropolitano): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-06" ? (
+      <DateBound throughYmd="2026-12-06">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga: Atlético de Madrid–Real Betis, domingo 6 de diciembre, 21:00</strong> (Riyadh Air Metropolitano). Béticos que suben desde Sevilla: quedad junto a Sol antes del partido y volved después del pitido final — en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Los domingos abrimos desde las 16:00. Por orden de llegada.{" "}
           <a
@@ -131,25 +132,25 @@ export default function EsWhatsOnPage() {
             Cómo llegar
           </a>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-07" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, lunes 7 de diciembre:</strong> Sevilla–Málaga a las 21:00 (Ramón Sánchez-Pizjuán), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7, junto a Sol. Por orden de llegada.{" "}
           <Link href="/es/noticias/sevilla-malaga-lunes-sol" className="text-gold underline">
             Sevilla–Málaga: guía del lunes en Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-11" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-11">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, viernes 11 de diciembre:</strong> Elche–Sevilla a las 21:00 (Estadio Martínez Valero), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7, junto a Sol. Abrimos desde las 16:00.{" "}
           <Link href="/es/noticias/elche-sevilla-viernes-sol" className="text-gold underline">
             Elche–Sevilla: guía del viernes en Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Euroliga Paris Basketball–Real Madrid: E2026 partido 154, 19:45Z = 20:45 Madrid (jue 10 dic). Artículo 8 dic 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-09" ? (
+      <DateBound throughYmd="2026-12-09">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 10 de diciembre:</strong> Paris Basketball–Real Madrid a las 20:45 (Adidas Arena, París), en directo en nuestras pantallas en O&apos;Connell St. Abrimos a las 18:00.{" "}
           <Link href="/es/noticias/paris-real-madrid-baloncesto-jueves-sol" className="text-gold underline">
@@ -192,9 +193,9 @@ export default function EsWhatsOnPage() {
             First EuroLeague night (English)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Leinster–Sale Sharks, Champions Cup J2: epcrugby.com 293332, 17:30Z = 18:30 Madrid. Artículo 8 dic 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-12" ? (
+      <DateBound throughYmd="2026-12-12">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Rugby, Champions Cup, sábado 12 de diciembre:</strong> Leinster–Sale Sharks a las 18:30 hora de Madrid (Laya Arena, Dublín). Punto de encuentro en Espoz y Mina 7 desde las 16:00, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/leinster-sale-champions-cup-sabado-sol" className="text-gold underline">
@@ -253,9 +254,9 @@ export default function EsWhatsOnPage() {
             Rugby players in Madrid (English)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* NFL semana 14 domingo: nfl.com week-14 — 19:00, 22:05, 22:25 Madrid. SNF 02:20 lun no se promete entero (cierre dom 03:00). Artículo 8 dic 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+      <DateBound throughYmd="2026-12-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">NFL semana 14, domingo 13 de diciembre:</strong> 19:00 primera franja con Bengals–Chiefs, 22:05 Raiders–Chargers, 22:25 Seahawks–Giants y 49ers–Rams (hora de Madrid). Abrimos de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/nfl-semana-14-domingo-sol" className="text-gold underline">
@@ -306,9 +307,9 @@ export default function EsWhatsOnPage() {
             Americans in Madrid (English)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* NFL semana 15: nfl.com by-week/week-15 (lectura 11 dic 2026) — sáb 19 23:00, dom 20 19:00 / 22:05 / 22:25 Madrid. TNF vie 02:15, madrugada del sáb 02:20, SNF lun 02:20 y MNF mar 02:15 no se anuncian (franja de cierre). Artículo 11 dic 2026. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+      <DateBound throughYmd="2026-12-20">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">NFL semana 15, domingo 20 de diciembre:</strong> ocho partidos a las 19:00 con Steelers–Ravens, 22:05 Cardinals–Jets, 22:25 Rams–Cowboys y Raiders–Broncos (hora de Madrid). Y el sábado 19 a las 23:00: Eagles–Seahawks. El domingo abrimos de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/nfl-semana-15-domingo-sol" className="text-gold underline">
@@ -319,9 +320,9 @@ export default function EsWhatsOnPage() {
             NFL Week 15 (English)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid–Dubai Basketball, Euroliga J20: E2026 partido 195, 21:00 Madrid (DG 23 nov). Artículo 8 dic 2026 (T-21). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-29" ? (
+      <DateBound throughYmd="2026-12-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, martes 29 de diciembre:</strong> Real Madrid–Dubai Basketball a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes y después del partido — en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol" className="text-gold underline">
@@ -348,9 +349,9 @@ export default function EsWhatsOnPage() {
             First EuroLeague game (English)
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Real Madrid–FC Barcelona, Euroliga J15 (E2026 partido 145 + Movistar Arena: jue 3 dic 20:45 Madrid): build-time date gate. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-03" ? (
+      <DateBound throughYmd="2026-12-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Euroliga: Real Madrid–FC Barcelona, jueves 3 de diciembre, 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes y después del partido, y en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol" className="text-gold underline">
@@ -369,26 +370,26 @@ export default function EsWhatsOnPage() {
             Hoy: a qué hora llegar y después del partido
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       {/* Nochevieja 2026 junto a Sol: guía práctica (encargo M-33). Sin horario ni medidas 2026. Visible desde el 9 dic (DG 9 dic 2026: enlazar la guía desde What's On) hasta el 31 dic. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-31" ? (
+      <DateBound throughYmd="2026-12-31">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Nochevieja junto a Sol, jueves 31 de diciembre: guía práctica para antes y después de las campanadas, a pie hasta Espoz y Mina 7 y estaciones de metro cercanas.{" "}
           <Link href="/es/noticias/nochevieja-sol-guia-practica" className="text-gold underline">
             Nochevieja junto a Sol: guía práctica
           </Link>
         </p>
-      ) : null}
-      {/* Real Madrid–Osasuna 21:00, LaLiga J16. Atlético–Valencia 14:00 queda antes de la apertura dominical (16:00, dueño vía DG 3 dic 2026 01:21) y no se anuncia. */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-16" ? (
+      </DateBound>
+      {/* Copa Osasuna: rfef.es dieciseisavos (lectura 2026-12-08). Último día Madrid mié 16; oculto desde jue 17 00:00. El Bernabéu del domingo 13 va en un DateBound aparte hasta el 13. */}
+      <DateBound throughYmd="2026-12-16">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Afición de Osasuna en diciembre:</strong> Real Madrid–Osasuna domingo 13 a las 21:00 (Bernabéu) y Rayo Majadahonda–Osasuna miércoles 16 a las 21:00 (Copa del Rey, Majadahonda), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7.{" "}
+          <strong className="text-cream">Afición de Osasuna:</strong> Rayo Majadahonda–Osasuna, miércoles 16 de diciembre a las 21:00 (Copa del Rey, Majadahonda), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7 — punto de encuentro junto a Sol.{" "}
           <Link href="/es/noticias/aficion-osasuna-diciembre-sol" className="text-gold underline">
             Guía afición Osasuna: dic 2026 en Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-13" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-13">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, domingo 13 de diciembre:</strong> Real Madrid–Osasuna a las 21:00 (Bernabéu), en directo en nuestras pantallas en Dubliners, O&apos;Connell&apos;s, O&apos;Reilly&apos;s y Four Corner. Atlético–Valencia a las 14:00 no se emite antes de la apertura dominical (16:00); después del Metropolitano, punto de encuentro en Espoz y Mina 7. Por orden de llegada.{" "}
           <Link href="/es/noticias/domingo-13-diciembre-laliga-punto-encuentro-sol" className="text-gold underline">
@@ -405,9 +406,9 @@ export default function EsWhatsOnPage() {
             Cómo llegar
           </a>
         </p>
-      ) : null}
+      </DateBound>
       {/* LaLiga J17 dom 20 dic: Rayo–Málaga 14:00 (Vallecas, punto de encuentro tras partido) + Getafe–Levante 18:30 Coliseum (getafecf.com, read 2026-12-06). */}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-20" ? (
+      <DateBound throughYmd="2026-12-20">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">LaLiga, domingo 20 de diciembre:</strong> Getafe–Levante a las 18:30 (Coliseum), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7. Sin reservas, acceso por orden de llegada.{" "}
           <a
@@ -420,8 +421,8 @@ export default function EsWhatsOnPage() {
             Cómo llegar
           </a>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) >= "2026-12-03" && madridTodayYmd(agendaBuildNow()) <= "2026-12-17" ? (
+      </DateBound>
+      <DateBound fromYmd="2026-12-03" throughYmd="2026-12-17">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 17 de diciembre:</strong> Real Madrid–Valencia Basket a las 20:45 (Movistar Arena). Afición del Valencia: punto de encuentro en O&apos;Connell St, Espoz y Mina 7, junto a Sol — y en directo en nuestras pantallas. Sin reservas.{" "}
           <Link href="/es/noticias/aficion-valencia-basket-jueves-movistar-sol" className="text-gold underline">
@@ -444,8 +445,8 @@ export default function EsWhatsOnPage() {
             Spanish derby in the EuroLeague (English)
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-12-15" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-12-15">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Euroliga: Real Madrid–Bayern Múnich, martes 15 de diciembre, 20:45 (Movistar Arena). Afición del Bayern: punto de encuentro junto a Sol — en directo en nuestras pantallas en los tres pubs irlandeses.{" "}
           <Link href="/news/movistar-arena-bayern-fans-bar" hrefLang="en" className="text-gold underline">
@@ -472,16 +473,16 @@ export default function EsWhatsOnPage() {
             Spieltag-Zeitplan ab Sol (alemán)
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-25" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-25">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Atlético de Madrid–Viking FK, miércoles 25 de noviembre, 21:00</strong> (Riyadh Air Metropolitano). Champions esta noche — punto de encuentro en O&apos;Connell St, Espoz y Mina 7, a menos de un minuto de Sol. Entrada por orden de llegada. No los Minnesota Vikings de la NFL.{" "}
           <Link href="/es/noticias/atletico-viking-miercoles-sol" className="text-gold underline">
             Guía Atlético–Viking FK
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-25" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-25">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Euroliga: Real Madrid–Žalgiris, miércoles 25 de noviembre, 20:45 (Movistar Arena). Afición Žalgiris: punto de encuentro junto a Sol antes o después.{" "}
           <Link href="/news/real-madrid-zalgiris-wednesday-night-sol" className="text-gold underline">
@@ -492,9 +493,8 @@ export default function EsWhatsOnPage() {
             Después del partido: de Goya a Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-29" &&
-      madridTodayYmd(agendaBuildNow()) >= "2026-11-22" ? (
+      </DateBound>
+      <DateBound fromYmd="2026-11-22" throughYmd="2026-11-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Finales del Nations Championship en Twickenham, del viernes 27 al domingo 29 de noviembre (hora de Madrid): seis partidos en directo en nuestras pantallas en O&apos;Connell St, {ADDRESS.street} — punto de encuentro antes y después — Italia–Fiyi 17:40 vie, Irlanda–Australia 21:10 vie, Gales–Japón 14:10 sáb, Inglaterra–Nueva Zelanda 17:40 sáb, Escocia–Argentina 14:10 dom, <strong className="text-cream">final Francia–Sudáfrica 17:40 dom</strong>. Sábado 28 de noviembre: apertura excepcional a las 14:00.{" "}
           <Link
@@ -520,8 +520,8 @@ export default function EsWhatsOnPage() {
             Escocia–Argentina: domingo 14:10
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-28" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-28">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           LaLiga: Real Madrid–Alavés, sábado 28 de noviembre, 21:00 (Bernabéu), en directo junto a Sol. Punto de encuentro junto a Sol antes o después.{" "}
           {sat28Nov14NoticeActive()
@@ -531,15 +531,15 @@ export default function EsWhatsOnPage() {
             Real Madrid–Alavés: sábado por la noche junto a Sol
           </Link>
         </p>
-      ) : null}
-      {madridTodayYmd(agendaBuildNow()) <= "2026-11-29" ? (
+      </DateBound>
+      <DateBound throughYmd="2026-11-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Premier League: Arsenal–Manchester City, domingo 29 de noviembre, 17:30 (Emirates Stadium), en directo junto a Sol. Los domingos abrimos a las 16:00.{" "}
           <Link href="/es/noticias/arsenal-manchester-city-domingo-sol" className="text-gold underline">
             Arsenal–Man City: domingo de Premier junto a Sol
           </Link>
         </p>
-      ) : null}
+      </DateBound>
       <p className="mb-6 text-sm text-cream-muted sm:text-base">
         Cómo funciona la etiqueta Confirmado en esta lista — solo hora de Madrid;
         pregunta en la barra:{" "}

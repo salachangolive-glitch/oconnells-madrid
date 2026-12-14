@@ -1,4 +1,5 @@
-import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
+import { isVisibleThroughMadridYmd } from "@/lib/date-bound";
+import { agendaBuildNow } from "@/lib/fixtures";
 
 export type ComingUpLocaleCopy = {
   href: string;
@@ -149,12 +150,12 @@ export const HOME_COMING_UP: ComingUpItem[] = [
 export function getVisibleComingUp(
   locale: "en" | "es",
   now = agendaBuildNow(),
-): Array<ComingUpLocaleCopy & { id: string }> {
-  const today = madridTodayYmd(now);
-  return HOME_COMING_UP.filter((item) => today <= item.hideAfterYmd).map(
-    (item) => ({
-      id: item.id,
-      ...item[locale],
-    }),
-  );
+): Array<ComingUpLocaleCopy & { id: string; hideAfterYmd: string }> {
+  return HOME_COMING_UP.filter((item) =>
+    isVisibleThroughMadridYmd({ throughYmd: item.hideAfterYmd }, now),
+  ).map((item) => ({
+    id: item.id,
+    hideAfterYmd: item.hideAfterYmd,
+    ...item[locale],
+  }));
 }
