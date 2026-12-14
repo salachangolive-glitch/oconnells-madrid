@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { DirectionsButton } from "@/components/HowToGetHere";
+import { HomeSpotlightHeadline } from "@/components/HomeSpotlightHeadline";
 import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 import {
   HOME_SPOTLIGHT_GATE_SCRIPT,
@@ -7,12 +8,12 @@ import {
   HOME_SPOTLIGHT_LAST_YMD,
   HOME_SPOTLIGHT_SHOW_FROM_YMD,
   getVisibleSpotlightRows,
+  homeSpotlightHeadline,
 } from "@/lib/home-spotlight-dec10-17";
 import { furyJoshuaHomeVideoActive } from "@/lib/fury-joshua-home-video";
 
 const COPY = {
   en: {
-    headline: "LIVE SPORT NEAR PUERTA DEL SOL — 10–17 DECEMBER",
     lead:
       "O'Connell St, Espoz y Mina 7 — European nights, weekend rugby and Premier League, LaLiga, Copa and more on our screens while we're open.",
     featuredLabel: "Next big day",
@@ -24,7 +25,6 @@ const COPY = {
     more: "Full What's On agenda",
   },
   es: {
-    headline: "DEPORTE EN DIRECTO JUNTO A SOL — 10–17 DE DICIEMBRE",
     lead:
       "O'Connell St, Espoz y Mina 7 — noches europeas, rugby y Premier el fin de semana, LaLiga, Copa y más en nuestras pantallas dentro de nuestro horario.",
     featuredLabel: "Próxima jornada fuerte",
@@ -48,6 +48,7 @@ export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
   if (!rows.length) return null;
 
   const c = COPY[locale];
+  const headline = homeSpotlightHeadline(locale, now);
   const showFeatured = today <= "2026-12-12";
 
   return (
@@ -55,13 +56,15 @@ export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
       <section
         className="w-full border-b border-gold/30 bg-[#090c14]"
         data-home-spotlight-dec10-17="2026"
-        aria-label={c.headline}
+        aria-label={headline}
         suppressHydrationWarning
       >
         <div className="mx-auto w-full max-w-4xl px-4 py-5 text-center sm:py-6">
-          <h2 className="font-serif text-lg font-bold leading-snug tracking-wide text-gold sm:text-xl">
-            {c.headline}
-          </h2>
+          <HomeSpotlightHeadline
+            locale={locale}
+            initial={headline}
+            className="font-serif text-lg font-bold leading-snug tracking-wide text-gold sm:text-xl"
+          />
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-cream-muted sm:text-base">
             {c.lead}
           </p>

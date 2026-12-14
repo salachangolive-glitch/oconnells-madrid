@@ -1,4 +1,5 @@
 import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
+import { homeSpotlightHeadlineAt } from "@/lib/home-spotlight-headline";
 
 /** Home cover spotlight: Thu 10 – Wed 17 Dec 2026 (Madrid), links only to published guides. */
 export const HOME_SPOTLIGHT_HIDE_MS = Date.parse("2026-12-18T00:00:00+01:00");
@@ -137,6 +138,11 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
 
 export function homeSpotlightActive(nowMs = Date.now()): boolean {
   return nowMs < HOME_SPOTLIGHT_HIDE_MS;
+}
+
+/** H2 / aria-label at build time (Europe/Madrid via agendaBuildNow). */
+export function homeSpotlightHeadline(locale: "en" | "es", now = agendaBuildNow()): string {
+  return homeSpotlightHeadlineAt(locale, now);
 }
 
 export function getVisibleSpotlightRows(
