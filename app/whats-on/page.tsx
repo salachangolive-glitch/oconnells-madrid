@@ -308,7 +308,7 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* NFL Week 15: nfl.com by-week/week-15 (read 11 Dec 2026) — Sat 19 22:00Z (23:00), Sun 20 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. TNF Fri 02:15, Sat-night 02:20, SNF Mon 02:20 and MNF Tue 02:15 not announced (closing slot). Article 11 Dec 2026. */}
+      {/* NFL Week 15: nfl.com by-week/week-15 (read 11 Dec 2026) — Sat 19 22:00Z (23:00), Sun 20 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. TNF Fri 02:15, SNF Mon 02:20 and MNF Tue 02:15 not announced (kick-off <60 min before close). Article 11 Dec 2026. Sat-night pair (Seahawks–Eagles 23:00, Bears–Bills Sun 02:20; Sat close 03:30, last kick-off 02:30) added 15 Dec 2026 (nfl.com re-read 15 Dec). */}
       <DateBound throughYmd="2026-12-20">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">NFL Week 15, Sunday 20 December:</strong> eight games at 19:00 incl. Ravens at Steelers, 22:05 Jets at Cardinals, 22:25 Cowboys at Rams and Broncos at Raiders (Madrid time). Plus Saturday 19 at 23:00: Seahawks at Eagles. Open Sunday 16:00–03:00, live on our screens.{" "}
@@ -318,6 +318,14 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/nfl-semana-15-domingo-sol" hrefLang="es" className="text-gold underline">
             NFL semana 15 (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-15-saturday-night-double-sol" className="text-gold underline">
+            Saturday night: Seahawks–Eagles 23:00, Bears–Bills 02:20
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" hrefLang="es" className="text-gold underline">
+            Sábado noche (Español)
           </Link>
         </p>
       </DateBound>
@@ -347,6 +355,14 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol" hrefLang="es" className="text-gold underline">
             Tu primera Euroliga (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-tip-off-time-madrid-dubai-sol" className="text-gold underline">
+            21:00 in Madrid, midnight in Dubai: tip-off times
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-hora-madrid-y-dubai-sol" hrefLang="es" className="text-gold underline">
+            Hora en Madrid y en Dubái (Español)
           </Link>
         </p>
       </DateBound>
@@ -443,6 +459,14 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol" hrefLang="es" className="text-gold underline">
             Duelo español en la Euroliga (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-after-game-arena-to-sol" className="text-gold underline">
+            After the game: from the Movistar Arena back to Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-despues-partido-pabellon-a-sol" hrefLang="es" className="text-gold underline">
+            Después del partido (Español)
           </Link>
         </p>
       </DateBound>

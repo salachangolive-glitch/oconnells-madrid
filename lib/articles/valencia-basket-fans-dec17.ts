@@ -60,6 +60,7 @@ export const VALENCIA_BASKET_FANS_DEC17 = {
     links: [
       { href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol", label: "¿Sin entrada? Real Madrid–Valencia Basket y la Copa, jueves 17 en Sol" },
       { href: "/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol", label: "Duelo español en la Euroliga: Real Madrid–Valencia" },
+      { href: "/es/noticias/real-madrid-valencia-basket-despues-partido-pabellon-a-sol", label: "Después del partido: del Movistar Arena a Sol" },
       { href: "/es/whats-on", label: "Agenda" },
       { href: "/es/location", label: "Horario y ubicación" },
       { href: "/es/watch-football-madrid", label: "Deportes en Sol" },

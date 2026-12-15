@@ -148,6 +148,10 @@ export default function NflMadridPage() {
             <Link href="/news/nfl-week-15-sunday-plan-sol" className="text-cream underline">
               NFL Week 15: Sunday plan near Sol
             </Link>
+            {" · "}
+            <Link href="/news/nfl-week-15-saturday-night-double-sol" className="text-cream underline">
+              NFL Week 15 Saturday night: Seahawks–Eagles and Bears–Bills
+            </Link>
           </p>
         ) : null}
       </Section>

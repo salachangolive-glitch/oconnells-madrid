@@ -149,6 +149,10 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/nfl-semana-15-domingo-sol" className="text-cream underline">
               NFL semana 15: el plan del domingo en Sol
             </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" className="text-cream underline">
+              NFL semana 15, sábado noche: Eagles–Seahawks y Bills–Bears
+            </Link>
           </p>
         ) : null}
       </Section>

@@ -79,6 +79,7 @@ export const NFL_WEEK15_SUNDAY_PLAN: MatchArticleData = {
       links: [
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/news/nfl-week-14-sunday-plan-sol", label: "NFL Week 14: Sunday plan near Sol" },
+        { href: "/news/nfl-week-15-saturday-night-double-sol", label: "NFL Week 15 Saturday night: Seahawks–Eagles and Bears–Bills" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Location" },
       ],
@@ -137,6 +138,7 @@ export const NFL_WEEK15_SUNDAY_PLAN: MatchArticleData = {
       links: [
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/noticias/nfl-semana-14-domingo-sol", label: "NFL semana 14: el plan del domingo en Sol" },
+        { href: "/es/noticias/nfl-semana-15-noche-del-sabado-sol", label: "NFL semana 15, sábado noche: Eagles–Seahawks y Bills–Bears" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación" },
       ],

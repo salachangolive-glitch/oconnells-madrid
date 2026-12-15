@@ -308,7 +308,7 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* NFL semana 15: nfl.com by-week/week-15 (lectura 11 dic 2026) — sáb 19 23:00, dom 20 19:00 / 22:05 / 22:25 Madrid. TNF vie 02:15, madrugada del sáb 02:20, SNF lun 02:20 y MNF mar 02:15 no se anuncian (franja de cierre). Artículo 11 dic 2026. */}
+      {/* NFL semana 15: nfl.com by-week/week-15 (lectura 11 dic 2026) — sáb 19 23:00, dom 20 19:00 / 22:05 / 22:25 Madrid. TNF vie 02:15, SNF lun 02:20 y MNF mar 02:15 no se anuncian (saque <60 min antes del cierre). Artículo 11 dic 2026. Par del sábado noche (Eagles–Seahawks 23:00, Bills–Bears dom 02:20; cierre sáb 03:30, último saque 02:30) añadido 15 dic 2026 (nfl.com releído 15 dic). */}
       <DateBound throughYmd="2026-12-20">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">NFL semana 15, domingo 20 de diciembre:</strong> ocho partidos a las 19:00 con Steelers–Ravens, 22:05 Cardinals–Jets, 22:25 Rams–Cowboys y Raiders–Broncos (hora de Madrid). Y el sábado 19 a las 23:00: Eagles–Seahawks. El domingo abrimos de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
@@ -318,6 +318,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-15-sunday-plan-sol" hrefLang="en" className="text-gold underline">
             NFL Week 15 (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" className="text-gold underline">
+            Sábado noche: Eagles–Seahawks 23:00 y Bills–Bears 02:20
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-15-saturday-night-double-sol" hrefLang="en" className="text-gold underline">
+            Saturday night (English)
           </Link>
         </p>
       </DateBound>
@@ -347,6 +355,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-dubai-first-euroleague-game-guide-sol" hrefLang="en" className="text-gold underline">
             First EuroLeague game (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-hora-madrid-y-dubai-sol" className="text-gold underline">
+            21:00 en Madrid, medianoche en Dubái: el horario
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-tip-off-time-madrid-dubai-sol" hrefLang="en" className="text-gold underline">
+            Madrid and Dubai times (English)
           </Link>
         </p>
       </DateBound>
@@ -443,6 +459,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-valencia-basket-spanish-derby-euroleague-sol" hrefLang="en" className="text-gold underline">
             Spanish derby in the EuroLeague (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-despues-partido-pabellon-a-sol" className="text-gold underline">
+            Después del partido: del Movistar Arena a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-after-game-arena-to-sol" hrefLang="en" className="text-gold underline">
+            After the game (English)
           </Link>
         </p>
       </DateBound>

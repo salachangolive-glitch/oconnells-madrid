@@ -88,6 +88,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       links: [
         { href: "/news/real-madrid-dubai-basketball-christmas-week-sol", label: "Christmas week: watch Real Madrid v Dubai near Sol" },
         { href: "/news/real-madrid-dubai-first-euroleague-game-guide-sol", label: "First EuroLeague game? Real Madrid v Dubai explained" },
+        { href: "/news/real-madrid-dubai-tip-off-time-madrid-dubai-sol", label: "Real Madrid v Dubai: 21:00 in Madrid, midnight in Dubai" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/location", label: "Location" },
@@ -147,6 +148,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       links: [
         { href: "/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol", label: "Semana de Navidad: el Real Madrid–Dubai en Sol" },
         { href: "/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol", label: "¿Primera Euroliga? El Real Madrid–Dubai explicado" },
+        { href: "/es/noticias/real-madrid-dubai-hora-madrid-y-dubai-sol", label: "Real Madrid–Dubai: 21:00 en Madrid, medianoche en Dubái" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/location", label: "Ubicación" },
