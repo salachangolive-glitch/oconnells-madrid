@@ -130,19 +130,19 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
-    id: "euroleague-rm-bayern-dec15",
+    id: "copa-zaragoza-barcelona-dec15",
     hideAfterYmd: "2026-12-15",
     en: {
-      href: "/news/movistar-arena-bayern-fans-bar",
-      label: "Real Madrid v Bayern, Tuesday 15 December",
+      href: "/news/zaragoza-barcelona-tuesday-night-sol",
+      label: "Zaragoza v Barcelona · Tue 15 Dec",
       detail:
-        "Real Madrid v Bayern, EuroLeague, Tuesday 15 December, 20:45 (Movistar Arena): meeting point and live near Sol.",
+        "Real Zaragoza v FC Barcelona, Copa del Rey, Tuesday 15 December, 21:00 Madrid time — live on our screens near Sol. Doors open from 18:00.",
     },
     es: {
-      href: "/news/movistar-arena-bayern-fans-bar",
-      label: "Real Madrid–Bayern, martes 15 de diciembre",
+      href: "/es/noticias/zaragoza-barcelona-martes-sol",
+      label: "Zaragoza–Barcelona · mar 15 dic",
       detail:
-        "Real Madrid–Bayern, Euroliga, martes 15 de diciembre, 20:45 (Movistar Arena): punto de encuentro y en directo junto a Sol.",
+        "Real Zaragoza–FC Barcelona, Copa del Rey, martes 15 de diciembre, 21:00 hora de Madrid — en directo en nuestras pantallas junto a Sol. Abrimos desde las 18:00.",
     },
   },
 ];

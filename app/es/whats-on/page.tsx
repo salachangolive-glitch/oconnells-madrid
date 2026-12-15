@@ -448,6 +448,28 @@ export default function EsWhatsOnPage() {
       </DateBound>
       <DateBound throughYmd="2026-12-15">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Copa del Rey, martes 15 de diciembre:</strong> Real Zaragoza–FC Barcelona a las 21:00 (La Romareda), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7 — abrimos desde las 18:00.{" "}
+          <Link href="/es/noticias/zaragoza-barcelona-martes-sol" className="text-gold underline">
+            Guía Real Zaragoza–Barcelona del martes
+          </Link>
+          {" · "}
+          <Link href="/news/zaragoza-barcelona-tuesday-night-sol" hrefLang="en" className="text-gold underline">
+            Zaragoza v Barcelona guide (English)
+          </Link>
+          {" · "}
+          <a
+            href={GBP_MAPS_CID_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-event="directions"
+            className="text-gold underline"
+          >
+            Cómo llegar
+          </a>
+        </p>
+      </DateBound>
+      <DateBound throughYmd="2026-12-15">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
           Euroliga: Real Madrid–Bayern Múnich, martes 15 de diciembre, 20:45 (Movistar Arena). Afición del Bayern: punto de encuentro junto a Sol — en directo en nuestras pantallas en los tres pubs irlandeses.{" "}
           <Link href="/news/movistar-arena-bayern-fans-bar" hrefLang="en" className="text-gold underline">
             Movistar Arena Bayern Fans Bar (inglés)

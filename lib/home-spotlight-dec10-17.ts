@@ -84,29 +84,16 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-14",
-    en: {
-      line: "Mon 14 Dec · 18:30–21:00 — Serie A & Premier League evening (Atalanta–Genoa, Juventus–Monza, Hull–Spurs, Espanyol–Celta)",
-      href: "/whats-on",
-      label: "Monday on the agenda",
-    },
-    es: {
-      line: "Lun 14 dic · 18:30–21:00 — Serie A y Premier por la noche (Atalanta–Genoa, Juventus–Monza, Hull–Spurs, Espanyol–Celta)",
-      href: "/es/whats-on",
-      label: "El lunes en la agenda",
-    },
-  },
-  {
     throughYmd: "2026-12-15",
     en: {
-      line: "Tue 15 Dec · 19:00–21:00 — Copa del Rey & Carabao Cup (Zaragoza–Barça, Man City–Bradford & more)",
-      href: "/whats-on",
-      label: "Tuesday Copa night",
+      line: "Tue 15 Dec · 21:00 — Real Zaragoza v Barcelona (Copa del Rey)",
+      href: "/news/zaragoza-barcelona-tuesday-night-sol",
+      label: "Tuesday Copa del Rey guide",
     },
     es: {
-      line: "Mar 15 dic · 19:00–21:00 — Copa del Rey y Carabao Cup (Zaragoza–Barça, Man City–Bradford y más)",
-      href: "/es/whats-on",
-      label: "Martes de Copa",
+      line: "Mar 15 dic · 21:00 — Real Zaragoza–FC Barcelona (Copa del Rey)",
+      href: "/es/noticias/zaragoza-barcelona-martes-sol",
+      label: "Guía Copa del martes",
     },
   },
   {

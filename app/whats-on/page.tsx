@@ -448,6 +448,28 @@ export default function WhatsOnPage() {
       </DateBound>
       <DateBound throughYmd="2026-12-15">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Copa del Rey, Tuesday 15 December:</strong> Real Zaragoza v FC Barcelona at 21:00 (La Romareda), live on our screens at O&apos;Connell St, Espoz y Mina 7 — doors open from 18:00.{" "}
+          <Link href="/news/zaragoza-barcelona-tuesday-night-sol" className="text-gold underline">
+            Zaragoza v Barcelona Tuesday guide
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/zaragoza-barcelona-martes-sol" hrefLang="es" className="text-gold underline">
+            Guía Zaragoza–Barcelona (Español)
+          </Link>
+          {" · "}
+          <a
+            href={GBP_MAPS_CID_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-event="directions"
+            className="text-gold underline"
+          >
+            Get directions
+          </a>
+        </p>
+      </DateBound>
+      <DateBound throughYmd="2026-12-15">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
           EuroLeague: Real Madrid v Bayern München, Tuesday 15 December, 20:45 (Movistar Arena). Bayern fans: meeting point near Sol — live on our screens at all three Irish bars.{" "}
           <Link href="/news/movistar-arena-bayern-fans-bar" className="text-gold underline">
             Movistar Arena Bayern Fans Bar
