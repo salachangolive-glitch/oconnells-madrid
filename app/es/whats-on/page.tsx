@@ -468,6 +468,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/real-madrid-valencia-basket-after-game-arena-to-sol" hrefLang="en" className="text-gold underline">
             After the game (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-antes-del-partido-sol-al-pabellon" className="text-gold underline">
+            Antes del partido: quedada en Sol y línea 2 a Goya
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-before-game-sol-to-arena" hrefLang="en" className="text-gold underline">
+            Before the game (English)
+          </Link>
         </p>
       </DateBound>
       <DateBound throughYmd="2026-12-15">
