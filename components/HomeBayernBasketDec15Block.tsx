@@ -2,8 +2,8 @@ import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 import { MAPS_URL } from "@/lib/venue";
 
 /** Owner 26 Nov 2026 T52 — hide from Wednesday 16 Dec (Madrid). */
-/** Home promo ends after Monday 14 Dec (Bayern stays on What's On only). */
-const SHOW_UNTIL_YMD = "2026-12-14";
+/** Home promo through match day Tue 15 Dec (What's On + Today until game ends). */
+const SHOW_UNTIL_YMD = "2026-12-15";
 const HIDE_FROM_MS = Date.parse("2026-12-16T00:00:00+01:00");
 const HIDE_SCRIPT = `(function(){if(Date.now()>=${HIDE_FROM_MS}){var e=document.querySelectorAll("[data-home-bayern-basket='2026-12-15']");for(var i=0;i<e.length;i++){e[i].style.display="none";e[i].setAttribute("hidden","")}}})();`;
 
