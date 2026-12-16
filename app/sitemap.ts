@@ -111,6 +111,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/champions-cup-sabado-leinster-munster-sol": "2026-12-12",
   "/news/eagles-colts-fans-meeting-point-sol": "2026-12-13",
   "/es/noticias/aficion-eagles-colts-punto-encuentro-sol": "2026-12-13",
+  "/news/real-madrid-valencia-basket-by-train-from-valencia-to-sol": "2026-12-17",
+  "/es/noticias/real-madrid-valencia-basket-en-tren-desde-valencia-a-sol": "2026-12-17",
   "/news/real-madrid-valencia-basket-visitors-thursday-night-sol": "2026-12-17",
   "/es/noticias/real-madrid-valencia-basket-visitantes-jueves-noche-sol": "2026-12-17",
   "/news/nfl-week-16-christmas-in-madrid-sol": "2026-12-27",

@@ -497,6 +497,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/real-madrid-valencia-basket-visitors-thursday-night-sol" hrefLang="en" className="text-gold underline">
             Visiting Madrid (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-en-tren-desde-valencia-a-sol" className="text-gold underline">
+            En tren desde Valencia: de la estación a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-by-train-from-valencia-to-sol" hrefLang="en" className="text-gold underline">
+            By train from Valencia (English)
+          </Link>
         </p>
       </DateBound>
       <DateBound throughYmd="2026-12-15">

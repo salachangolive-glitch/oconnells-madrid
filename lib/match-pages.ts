@@ -62,6 +62,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/nfl-week-14-first-nfl-sunday-guide-sol", "/es/noticias/nfl-semana-14-primer-domingo-nfl-guia-sol", "2026-12-13T22:25:00+01:00"),
   ...pair("/news/champions-cup-saturday-leinster-munster-sol", "/es/noticias/champions-cup-sabado-leinster-munster-sol", "2026-12-12T21:00:00+01:00"),
   ...pair("/news/eagles-colts-fans-meeting-point-sol", "/es/noticias/aficion-eagles-colts-punto-encuentro-sol", "2026-12-13T19:00:00+01:00"),
+  ...pair("/news/real-madrid-valencia-basket-by-train-from-valencia-to-sol", "/es/noticias/real-madrid-valencia-basket-en-tren-desde-valencia-a-sol", "2026-12-17T20:45:00+01:00"),
   ...pair("/news/real-madrid-valencia-basket-visitors-thursday-night-sol", "/es/noticias/real-madrid-valencia-basket-visitantes-jueves-noche-sol", "2026-12-17T20:45:00+01:00"),
   ...pair("/news/nfl-week-16-christmas-in-madrid-sol", "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", "2026-12-27T22:25:00+01:00"),
   ...pair("/news/real-madrid-valencia-basket-before-game-sol-to-arena", "/es/noticias/real-madrid-valencia-basket-antes-del-partido-sol-al-pabellon", "2026-12-17T20:45:00+01:00"),
