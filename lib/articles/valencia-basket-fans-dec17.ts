@@ -62,6 +62,7 @@ export const VALENCIA_BASKET_FANS_DEC17 = {
       { href: "/es/noticias/real-madrid-valencia-basket-duelo-espanol-euroliga-sol", label: "Duelo español en la Euroliga: Real Madrid–Valencia" },
       { href: "/es/noticias/real-madrid-valencia-basket-despues-partido-pabellon-a-sol", label: "Después del partido: del Movistar Arena a Sol" },
       { href: "/es/noticias/real-madrid-valencia-basket-antes-del-partido-sol-al-pabellon", label: "Antes del partido: quedada en Sol y línea 2 al Movistar Arena" },
+      { href: "/es/noticias/real-madrid-valencia-basket-visitantes-jueves-noche-sol", label: "¿De visita en Madrid el jueves? Real Madrid–Valencia y la noche de deporte en Sol" },
       { href: "/es/whats-on", label: "Agenda" },
       { href: "/es/location", label: "Horario y ubicación" },
       { href: "/es/watch-football-madrid", label: "Deportes en Sol" },

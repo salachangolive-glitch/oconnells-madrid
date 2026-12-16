@@ -329,6 +329,19 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}
+      <DateBound throughYmd="2026-12-27">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL semana 16, semana de Navidad:</strong> sábado 26 de diciembre, 22:30 Colts–Bengals y 02:00 Vikings–Commanders; domingo 27 de diciembre, seis partidos a las 19:00, 22:05 Raiders–Titans y 22:25 Chiefs–49ers (hora de Madrid). Punto de encuentro junto a Sol, en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/nfl-semana-16-navidad-en-madrid-sol" className="text-gold underline">
+            NFL semana 16: Navidad en Madrid
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-16-christmas-in-madrid-sol" hrefLang="en" className="text-gold underline">
+            NFL Week 16 (English)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid–Dubai Basketball, Euroliga J20: E2026 partido 195, 21:00 Madrid (DG 23 nov). Artículo 8 dic 2026 (T-21). */}
       <DateBound throughYmd="2026-12-29">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
@@ -475,6 +488,14 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-valencia-basket-before-game-sol-to-arena" hrefLang="en" className="text-gold underline">
             Before the game (English)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-visitantes-jueves-noche-sol" className="text-gold underline">
+            ¿De visita en Madrid el jueves? La noche de deporte hora a hora
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-visitors-thursday-night-sol" hrefLang="en" className="text-gold underline">
+            Visiting Madrid (English)
           </Link>
         </p>
       </DateBound>
