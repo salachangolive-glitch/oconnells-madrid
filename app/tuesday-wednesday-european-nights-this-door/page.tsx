@@ -51,7 +51,7 @@ export default function EuropeanNightsWeeknightDoorPage() {
           marks it Confirmed, in Madrid time. Ask which game is on. The
           competition landing — fixtures, not this door-clock — is{" "}
           <Link href="/champions-league" className="text-cream underline">
-            Champions League pub near Sol
+            Watch Champions League Madrid
           </Link>
           .
         </p>

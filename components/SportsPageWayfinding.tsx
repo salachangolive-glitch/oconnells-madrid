@@ -26,7 +26,7 @@ const COPY = {
       },
       {
         href: "/champions-league",
-        label: "Champions League near Sol",
+        label: "Watch Champions League Madrid",
         note: "UEFA nights — Confirmed rows only",
       },
       {
@@ -63,7 +63,7 @@ const COPY = {
       },
       {
         href: "/es/champions-league",
-        label: "Champions League junto a Sol",
+        label: "Ver la Champions en Madrid",
         note: "Noches UEFA — solo filas Confirmado",
       },
       {

@@ -66,7 +66,7 @@ export default function WatchFootballPage() {
           </Link>
           {" · "}
           <Link href="/champions-league" className="text-cream underline">
-            Champions League
+            Watch Champions League Madrid
           </Link>
           .
         </p>

@@ -53,7 +53,7 @@ export default function NochesEuropeasEntreSemanaPage() {
           la marca Confirmado, en hora de Madrid. Pregunta qué partido echan.
           La ficha de competición — los cruces, no este reloj de puerta — es{" "}
           <Link href="/es/champions-league" className="text-cream underline">
-            ver la Champions junto a Sol
+            ver la Champions en Madrid
           </Link>
           .
         </p>

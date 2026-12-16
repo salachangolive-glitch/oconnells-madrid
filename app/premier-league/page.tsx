@@ -54,6 +54,12 @@ export default function PremierLeaguePage() {
           answer.
         </p>
         <p>
+          Looking for a Premier League pub in Madrid? O&apos;Connell St is an
+          Irish pub at Espoz y Mina 7, steps from Sol. Weekend English kick-offs go on our
+          screens when the screening is confirmed, and What&apos;s On shows the
+          named fixtures in Madrid time.
+        </p>
+        <p>
           Kickoffs on this site are Madrid clocks. Converting a UK Saturday
           graphic once:{" "}
           <Link
@@ -64,11 +70,11 @@ export default function PremierLeaguePage() {
           </Link>
           . Broader match days:{" "}
           <Link href="/sports" className="text-cream underline">
-            live sports
+            live sports near Puerta del Sol
           </Link>
           {" · "}
           <Link href="/champions-league" className="text-cream underline">
-            Champions League
+            Watch Champions League Madrid
           </Link>
           {" · "}
           <Link href="/watch-football-madrid" className="text-cream underline">

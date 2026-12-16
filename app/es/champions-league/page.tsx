@@ -5,6 +5,8 @@ import { PageShell } from "@/components/PageShell";
 import { PremierLeagueLines } from "@/components/PremierLeagueLines";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, SITE_NAME } from "@/lib/venue";
 
@@ -19,6 +21,15 @@ export const metadata = buildMetadata({
 export default function EsChampionsLeaguePage() {
   return (
     <PageShell locale="es" altLangHref="/champions-league">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/es/champions-league",
+          name: "Ver la Champions en Madrid, junto a Sol: O'Connell St",
+          description:
+            "Ver la Champions en Madrid en O'Connell St, pub irlandés en Espoz y Mina 7, a pocos pasos de Puerta del Sol. Cruces UCL nombrados solo si la Agenda los marca Confirmado.",
+          locale: "es",
+        })}
+      />
       <PageHero
         eyebrow="Pub Champions Madrid · noches UEFA"
         title={`Pub para ver la Champions junto a Sol: ${SITE_NAME}`}
@@ -53,6 +64,11 @@ export default function EsChampionsLeaguePage() {
             deportes en directo
           </Link>
           .
+        </p>
+        <p>
+          Si buscas dónde ver la Champions en Madrid, este pub irlandés en
+          Espoz y Mina 7 está a pocos pasos de Sol, con el cruce en nuestras
+          pantallas cuando la Agenda lo marca Confirmado.
         </p>
       </Section>
       <Section title="Cruces Champions nombrados (Confirmado, hora Madrid)">

@@ -124,7 +124,7 @@ export default function EsHomePage() {
         fútbol inglés en pantallas cuando está confirmado, en la misma sala que
         la NFL. Más:{" "}
         <Link href="/es/premier-league" className="text-gold underline">
-          Premier League
+          pub de Premier League en Madrid
         </Link>
         ,{" "}
         <Link
@@ -135,7 +135,7 @@ export default function EsHomePage() {
         </Link>
         ,{" "}
         <Link href="/es/champions-league" className="text-gold underline">
-          noches de Champions
+          ver la Champions en Madrid
         </Link>
         ,{" "}
         <Link

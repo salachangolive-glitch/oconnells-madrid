@@ -79,11 +79,11 @@ export default function EsAboutPage() {
         <p>
           Más sobre el fútbol:{" "}
           <Link href="/es/premier-league" className="text-cream underline">
-            Premier League
+            Pub de Premier League en Madrid
           </Link>
           {" · "}
           <Link href="/es/champions-league" className="text-cream underline">
-            Champions League
+            Ver la Champions en Madrid
           </Link>
           {" · "}
           <Link href="/es/watch-football-madrid" className="text-cream underline">

@@ -63,7 +63,7 @@ export default function EsSportsPage() {
           </Link>
           {" · "}
           <Link href="/es/champions-league" className="text-gold underline">
-            Champions League
+            Ver la Champions en Madrid
           </Link>
           .
         </p>

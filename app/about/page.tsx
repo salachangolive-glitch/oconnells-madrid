@@ -77,11 +77,11 @@ export default function AboutPage() {
         <p>
           More on the football:{" "}
           <Link href="/premier-league" className="text-cream underline">
-            Premier League
+            Premier League pub Madrid
           </Link>
           {" · "}
           <Link href="/champions-league" className="text-cream underline">
-            Champions League
+            Watch Champions League Madrid
           </Link>
           {" · "}
           <Link href="/watch-football-madrid" className="text-cream underline">
@@ -132,7 +132,7 @@ export default function AboutPage() {
         </p>
         <p>
           <Link href="/location" className="text-cream underline">
-            Location
+            Irish pub Madrid: location
           </Link>
           {" · "}
           <Link href="/sports" className="text-cream underline">

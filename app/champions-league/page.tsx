@@ -5,6 +5,8 @@ import { PageShell } from "@/components/PageShell";
 import { PremierLeagueLines } from "@/components/PremierLeagueLines";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, SITE_NAME } from "@/lib/venue";
 
@@ -18,6 +20,15 @@ export const metadata = buildMetadata({
 export default function ChampionsLeaguePage() {
   return (
     <PageShell locale="en" altLangHref="/es/champions-league">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/champions-league",
+          name: "Watch Champions League Madrid, by Sol: O'Connell St",
+          description:
+            "Watch Champions League Madrid at O'Connell St, an Irish pub at Espoz y Mina 7, steps from Puerta del Sol. Named UCL ties only when What's On marks them Confirmed.",
+          locale: "en",
+        })}
+      />
       <PageHero
         eyebrow="Champions League pub Madrid · UEFA nights"
         title={`Champions League pub near Sol: ${SITE_NAME}`}
@@ -49,9 +60,16 @@ export default function ChampionsLeaguePage() {
           </Link>
           {" · "}
           <Link href="/sports" className="text-cream underline">
-            live sports
+            live sports near Puerta del Sol
           </Link>
           .
+        </p>
+        <p>
+          Coming to Madrid for a European night and looking for where to watch
+          Champions League Madrid? This Irish pub at Espoz y Mina 7 is steps
+          from Sol, with the tie on our screens when What&apos;s On lists it as
+          Confirmed. Check the named fixtures below for the upcoming UCL
+          nights.
         </p>
       </Section>
       <Section title="Named Champions fixtures (Confirmed, Madrid time)">

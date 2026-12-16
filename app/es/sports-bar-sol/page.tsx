@@ -61,7 +61,7 @@ export default function EsSportsBarSolPage() {
         </p>
         <p>
           <Link href="/es/champions-league" className="text-cream underline">
-            Champions League
+            Ver la Champions en Madrid
           </Link>
           {" · "}
           <Link href="/es/sports" className="text-cream underline">

@@ -123,7 +123,7 @@ export default function HomePage() {
         English football on the screens when confirmed, in the same room as NFL.
         More:{" "}
         <Link href="/premier-league" className="text-gold underline">
-          Premier League
+          Premier League pub Madrid
         </Link>
         ,{" "}
         <Link
@@ -134,7 +134,7 @@ export default function HomePage() {
         </Link>
         ,{" "}
         <Link href="/champions-league" className="text-gold underline">
-          Champions League nights
+          watch Champions League Madrid
         </Link>
         ,{" "}
         <Link
@@ -332,7 +332,7 @@ export default function HomePage() {
         </p>
         <p>
           <Link href="/location" className="text-gold underline">
-            Location &amp; hours →
+            Irish pub Madrid: location &amp; hours →
           </Link>
         </p>
       </Section>

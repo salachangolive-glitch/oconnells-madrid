@@ -60,7 +60,7 @@ export default function SportsBarSolPage() {
         </p>
         <p>
           <Link href="/champions-league" className="text-cream underline">
-            Champions League
+            Watch Champions League Madrid
           </Link>
           {" · "}
           <Link href="/sports" className="text-cream underline">

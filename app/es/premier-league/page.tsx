@@ -5,6 +5,8 @@ import { PremierLeagueLines } from "@/components/PremierLeagueLines";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { ADDRESS, SITE_NAME } from "@/lib/venue";
 
@@ -19,6 +21,15 @@ export const metadata = buildMetadata({
 export default function EsPremierLeaguePage() {
   return (
     <PageShell locale="es" altLangHref="/premier-league">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/es/premier-league",
+          name: "Pub de Premier League en Madrid, junto a Sol: O'Connell St",
+          description:
+            "Pub de Premier League en Madrid en O'Connell St, pub irlandés en Espoz y Mina 7, a pocos pasos de Puerta del Sol. Cruces nombrados solo si la Agenda marca Confirmado.",
+          locale: "es",
+        })}
+      />
       <PageHero
         eyebrow="Pub de Premier League en Madrid · pub irlandés"
         title={`Pub de Premier League en Madrid: ${SITE_NAME}`}
@@ -58,7 +69,7 @@ export default function EsPremierLeaguePage() {
           </Link>
           {" · "}
           <Link href="/es/champions-league" className="text-cream underline">
-            Champions League
+            Ver la Champions en Madrid
           </Link>
           {" · "}
           <Link href="/es/watch-football-madrid" className="text-cream underline">

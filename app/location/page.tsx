@@ -8,6 +8,8 @@ import { VenueHero } from "@/components/VenueHero";
 import { BAR_MAPS } from "@/lib/after-game-sunday-8-nov";
 import { LISTING_NUMBER_SEVEN_PATHS } from "@/lib/listing-number-seven-pin";
 import { buildMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { hubWebPageJsonLd } from "@/lib/jsonld";
 import {
   ADDRESS,
   HOURS,
@@ -26,6 +28,15 @@ export const metadata = buildMetadata({
 export default function LocationPage() {
   return (
     <PageShell locale="en" altLangHref="/es/location">
+      <JsonLd
+        data={hubWebPageJsonLd({
+          path: "/location",
+          name: "Irish pub Madrid — irish bar Puerta del Sol: O'Connell St",
+          description:
+            "Irish pub Madrid: O'Connell St at Espoz y Mina 7, steps from Puerta del Sol — irish bar and sports bar with live sport when confirmed.",
+          locale: "en",
+        })}
+      />
       <PageHero
         eyebrow="Irish pub · sports bar · Puerta del Sol"
         title={`How to get to this Irish pub near Sol — ${SITE_NAME}`}
@@ -52,7 +63,17 @@ export default function LocationPage() {
           <Link href="/watch-football-madrid" className="text-cream underline">
             watch football in Sol
           </Link>
+          {" · "}
+          <Link href="/champions-league" className="text-cream underline">
+            Watch Champions League Madrid
+          </Link>
           .
+        </p>
+        <p>
+          O&apos;Connell St is an Irish pub in Madrid, at Espoz y
+          Mina 7, steps from Sol, with live sport on our screens when
+          What&apos;s On marks it Confirmed. The address, opening hours and
+          the Maps pin are on this page.
         </p>
       </Section>
       <Section title="Address & hours">

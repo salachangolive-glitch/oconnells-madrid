@@ -78,7 +78,7 @@ export default function EsWatchFootballPage() {
           </Link>
           {" · "}
           <Link href="/es/champions-league" className="text-cream underline">
-            Champions League
+            Ver la Champions en Madrid
           </Link>
           .
         </p>
