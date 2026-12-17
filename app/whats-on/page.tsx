@@ -534,6 +534,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/real-madrid-valencia-basket-hoy-plan-ultima-hora-sol" hrefLang="es" className="text-gold underline">
             Hoy: plan de última hora (Español)
           </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-staying-the-night-in-madrid-sol" className="text-gold underline">
+            Staying the night in Madrid after Real Madrid v Valencia
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-quedarse-a-dormir-en-madrid-sol" hrefLang="es" className="text-gold underline">
+            Quedarse a dormir en Madrid (Español)
+          </Link>
         </p>
       </DateBound>
       {/* Atlético v Viking FK, UCL MD5 (owner 25 Nov 08:00 — Champions lead before EuroLeague and rugby). */}

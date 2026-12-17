@@ -534,6 +534,14 @@ export default function EsWhatsOnPage() {
           <Link href="/news/real-madrid-valencia-basket-tonight-last-minute-plan-sol" hrefLang="en" className="text-gold underline">
             Tonight: last-minute plan (English)
           </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-quedarse-a-dormir-en-madrid-sol" className="text-gold underline">
+            ¿Te quedas a dormir en Madrid tras el Real Madrid–Valencia?
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-staying-the-night-in-madrid-sol" hrefLang="en" className="text-gold underline">
+            Staying the night in Madrid (English)
+          </Link>
         </p>
       </DateBound>
       <DateBound throughYmd="2026-11-25">

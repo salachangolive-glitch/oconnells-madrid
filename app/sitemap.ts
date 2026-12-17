@@ -113,6 +113,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/champions-cup-sabado-leinster-munster-sol": "2026-12-12",
   "/news/eagles-colts-fans-meeting-point-sol": "2026-12-13",
   "/es/noticias/aficion-eagles-colts-punto-encuentro-sol": "2026-12-13",
+  "/news/real-madrid-valencia-basket-staying-the-night-in-madrid-sol": "2026-12-17",
+  "/es/noticias/real-madrid-valencia-basket-quedarse-a-dormir-en-madrid-sol": "2026-12-17",
   "/news/real-madrid-valencia-basket-tonight-last-minute-plan-sol": "2026-12-17",
   "/es/noticias/real-madrid-valencia-basket-hoy-plan-ultima-hora-sol": "2026-12-17",
   "/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol": "2026-12-29",
