@@ -377,6 +377,14 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/real-madrid-dubai-hora-madrid-y-dubai-sol" hrefLang="es" className="text-gold underline">
             Hora en Madrid y en Dubái (Español)
           </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol" className="text-gold underline">
+            Plan ahead: organise Tuesday 29 Dec near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol" hrefLang="es" className="text-gold underline">
+            Organiza el martes 29 (Español)
+          </Link>
         </p>
       </DateBound>
       {/* Real Madrid v FC Barcelona, EuroLeague R15 (E2026 game 145 + Movistar Arena: Thu 3 Dec 20:45 Madrid): build-time date gate. */}
@@ -504,6 +512,14 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-valencia-basket-en-tren-desde-valencia-a-sol" hrefLang="es" className="text-gold underline">
             En tren desde Valencia (Español)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-valencia-basket-tonight-last-minute-plan-sol" className="text-gold underline">
+            Tonight: last-minute plan for Real Madrid v Valencia
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-valencia-basket-hoy-plan-ultima-hora-sol" hrefLang="es" className="text-gold underline">
+            Hoy: plan de última hora (Español)
           </Link>
         </p>
       </DateBound>
