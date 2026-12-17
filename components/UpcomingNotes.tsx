@@ -52,6 +52,7 @@ const NOTES: { day: string; en?: [string, string]; es?: [string, string] }[] = [
   { day: "2026-12-29", en: ["/news/real-madrid-dubai-first-euroleague-game-guide-sol", "First EuroLeague game? Real Madrid v Dubai explained · Tue 29 Dec"], es: ["/es/noticias/real-madrid-dubai-primer-partido-euroliga-guia-sol", "¿Primera Euroliga? Real Madrid–Dubai explicado · mar 29 dic"] },
   { day: "2026-12-29", en: ["/news/real-madrid-dubai-tip-off-time-madrid-dubai-sol", "Real Madrid v Dubai: 21:00 Madrid, midnight in Dubai · Tue 29 Dec"], es: ["/es/noticias/real-madrid-dubai-hora-madrid-y-dubai-sol", "Real Madrid–Dubai: 21:00 en Madrid, medianoche en Dubái · mar 29 dic"] },
   { day: "2026-12-29", en: ["/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol", "Plan ahead: Real Madrid v Dubai, Tue 29 Dec 21:00, near Sol"], es: ["/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol", "Organiza el plan: Real Madrid–Dubai, mar 29 dic 21:00, en Sol"] },
+  { day: "2027-01-07", en: ["/news/real-madrid-olympiacos-fans-meeting-point-sol", "Olympiacos fans in Madrid: Real Madrid v Olympiacos, Thu 7 Jan 20:45, meeting point near Sol"], es: ["/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", "Afición del Olympiacos en Madrid: Real Madrid–Olympiacos, jue 7 ene 20:45, punto de encuentro en Sol"] },
   { day: "2026-12-31", en: ["/news/new-years-eve-sol-practical-guide", "New Year's Eve near Sol: practical guide · Thu 31 Dec"], es: ["/es/noticias/nochevieja-sol-guia-practica", "Nochevieja junto a Sol: guía práctica · jue 31 dic"] },
 ];
 

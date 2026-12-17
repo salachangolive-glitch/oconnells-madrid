@@ -387,6 +387,19 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Real Madrid v Olympiacos, EuroLeague R21: E2026 game 210, localDate 2027-01-07T20:45:00, confirmedDate/confirmedHour true, MOVISTAR ARENA (re-checked 17 Dec 2026 10:33). Article 17 Dec 2026 (T-21), visiting Olympiacos fans. */}
+      <DateBound throughYmd="2027-01-07">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">EuroLeague, Thursday 7 January 2027:</strong> Real Madrid v Olympiacos at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" className="text-gold underline">
+            Olympiacos fans in Madrid: meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
+            Real Madrid–Olympiacos (Español)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid v FC Barcelona, EuroLeague R15 (E2026 game 145 + Movistar Arena: Thu 3 Dec 20:45 Madrid): build-time date gate. */}
       <DateBound throughYmd="2026-12-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

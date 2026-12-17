@@ -387,6 +387,19 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Real Madrid–Olympiacos, Euroliga J21: E2026 partido 210, 2027-01-07 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (comprobado 17 dic 2026 10:33). Artículo 17 dic 2026 (T-21), afición visitante del Olympiacos. */}
+      <DateBound throughYmd="2027-01-07">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, jueves 7 de enero de 2027:</strong> Real Madrid–Olympiacos a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" className="text-gold underline">
+            Afición del Olympiacos en Madrid: punto de encuentro en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Olympiacos fans (English)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid–FC Barcelona, Euroliga J15 (E2026 partido 145 + Movistar Arena: jue 3 dic 20:45 Madrid): build-time date gate. */}
       <DateBound throughYmd="2026-12-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

@@ -81,6 +81,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/nfl-semana-14-domingo-sol": "2026-12-13",
   "/news/real-madrid-dubai-basketball-fans-meeting-point-sol": "2026-12-29",
   "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol": "2026-12-29",
+  "/news/real-madrid-olympiacos-fans-meeting-point-sol": "2027-01-07",
+  "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol": "2027-01-07",
   "/news/paris-real-madrid-basketball-thursday-night-sol": "2026-12-10",
   "/es/noticias/paris-real-madrid-baloncesto-jueves-sol": "2026-12-10",
   "/news/paris-real-madrid-thursday-evening-plan-sol": "2026-12-10",
