@@ -130,19 +130,19 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
-    id: "copa-zaragoza-barcelona-dec15",
-    hideAfterYmd: "2026-12-15",
+    id: "rm-valencia-copa-thu-dec17",
+    hideAfterYmd: "2026-12-17",
     en: {
-      href: "/news/zaragoza-barcelona-tuesday-night-sol",
-      label: "Zaragoza v Barcelona · Tue 15 Dec",
+      href: "/news/real-madrid-valencia-basket-copa-thursday-17-sol",
+      label: "Real Madrid double night · Thu 17 Dec",
       detail:
-        "Real Zaragoza v FC Barcelona, Copa del Rey, Tuesday 15 December, 21:00 Madrid time — live on our screens near Sol. Doors open from 18:00.",
+        "Real Madrid v Valencia Basket, EuroLeague, 20:45, then Real Ávila v Real Madrid, Copa del Rey, 21:00 — both live on our screens near Sol. Doors open from 18:00.",
     },
     es: {
-      href: "/es/noticias/zaragoza-barcelona-martes-sol",
-      label: "Zaragoza–Barcelona · mar 15 dic",
+      href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol",
+      label: "Noche doble del Real Madrid · jue 17 dic",
       detail:
-        "Real Zaragoza–FC Barcelona, Copa del Rey, martes 15 de diciembre, 21:00 hora de Madrid — en directo en nuestras pantallas junto a Sol. Abrimos desde las 18:00.",
+        "Real Madrid–Valencia Basket, Euroliga, 20:45, y Real Ávila–Real Madrid, Copa del Rey, 21:00 — los dos en directo en nuestras pantallas junto a Sol. Abrimos desde las 18:00.",
     },
   },
 ];

@@ -28,26 +28,7 @@ type DeItem = {
 };
 
 /** Next German pieces (OC-29, OC-30): add here when the pages are live. */
-const DE_UPCOMING: DeItem[] = [
-  {
-    href: "/de/real-madrid-bayern-basketball-treffpunkt-sol",
-    title: "Bayern Fans Madrid Treffpunkt — Real Madrid–Bayern, 15. Dez.",
-    text: "Dienstag, 15. Dezember 2026, 20:45 Uhr, Movistar Arena: Treffpunkt Mo 14. und Di 15. — live auf unseren Screens in allen drei Pubs nahe Sol.",
-    throughYmd: "2026-12-15",
-  },
-  {
-    href: "/de/real-madrid-bayern-hin-und-zurueck-sol-goya",
-    title: "Real Madrid–Bayern: Von Sol zur Movistar Arena und zurück",
-    text: "Metro-Linie 2 von Sol nach Goya ohne Umstieg, zurück Richtung Cuatro Caminos — Treffpunkt im O'Connell St vor und nach dem Spiel, Di 15. Dez. bis 03:00 Uhr.",
-    throughYmd: "2026-12-15",
-  },
-  {
-    href: "/de/real-madrid-bayern-spieltag-zeitplan-sol",
-    title: "Real Madrid–Bayern Spieltag: Zeitplan ab Sol",
-    text: "Ab 18:00 Uhr Treffpunkt im O'Connell St, rechtzeitig los zur Movistar Arena (Anpfiff 20:45 Uhr), nach dem Spiel zurück bis 03:00 Uhr.",
-    throughYmd: "2026-12-15",
-  },
-];
+const DE_UPCOMING: DeItem[] = [];
 
 export const metadata = buildMetadata({
   title: "O'Connell St Madrid auf Deutsch: Irish Pub an der Puerta del Sol",

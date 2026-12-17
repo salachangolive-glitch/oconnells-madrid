@@ -3,7 +3,6 @@ import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { HomeNochebuenaDec24Block } from "@/components/HomeNochebuenaDec24Block";
 import { HomeFuryJoshuaDec11Block } from "@/components/HomeFuryJoshuaDec11Block";
 import { HomeSpotlightDec1017Block } from "@/components/HomeSpotlightDec1017Block";
-import { HomeBayernBasketDec15Block } from "@/components/HomeBayernBasketDec15Block";
 import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
 import { HomeValenciaBasketDec17Block } from "@/components/HomeValenciaBasketDec17Block";
 import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNotice";
@@ -54,7 +53,6 @@ export default function EsHomePage() {
       }
     >
       <JsonLd data={homeBrandJsonLd()} />
-      <HomeBayernBasketDec15Block locale="es" />
       <HomeGetafeEscaldesDec10Block locale="es" />
       <HomeValenciaBasketDec17Block locale="es" />
       <header className="mb-8 max-w-2xl text-center sm:mx-auto">

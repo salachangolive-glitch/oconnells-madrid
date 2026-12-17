@@ -507,56 +507,6 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      <DateBound throughYmd="2026-12-15">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Copa del Rey, martes 15 de diciembre:</strong> Real Zaragoza–FC Barcelona a las 21:00 (La Romareda), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7 — abrimos desde las 18:00.{" "}
-          <Link href="/es/noticias/zaragoza-barcelona-martes-sol" className="text-gold underline">
-            Guía Real Zaragoza–Barcelona del martes
-          </Link>
-          {" · "}
-          <Link href="/news/zaragoza-barcelona-tuesday-night-sol" hrefLang="en" className="text-gold underline">
-            Zaragoza v Barcelona guide (English)
-          </Link>
-          {" · "}
-          <a
-            href={GBP_MAPS_CID_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-event="directions"
-            className="text-gold underline"
-          >
-            Cómo llegar
-          </a>
-        </p>
-      </DateBound>
-      <DateBound throughYmd="2026-12-15">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          Euroliga: Real Madrid–Bayern Múnich, martes 15 de diciembre, 20:45 (Movistar Arena). Afición del Bayern: punto de encuentro junto a Sol — en directo en nuestras pantallas en los tres pubs irlandeses.{" "}
-          <Link href="/news/movistar-arena-bayern-fans-bar" hrefLang="en" className="text-gold underline">
-            Movistar Arena Bayern Fans Bar (inglés)
-          </Link>
-          {" · "}
-          <Link href="/de/real-madrid-bayern-basketball-treffpunkt-sol" hrefLang="de" className="text-gold underline">
-            Bayern Fans Madrid Treffpunkt (alemán)
-          </Link>
-          {" · "}
-          <Link href="/news/real-madrid-bayern-sol-goya-and-back" hrefLang="en" className="text-gold underline">
-            De Sol al Movistar Arena y vuelta (inglés)
-          </Link>
-          {" · "}
-          <Link href="/de/real-madrid-bayern-hin-und-zurueck-sol-goya" hrefLang="de" className="text-gold underline">
-            Hin und zurück: Sol – Goya (alemán)
-          </Link>
-          {" · "}
-          <Link href="/news/real-madrid-bayern-match-day-timing-sol" hrefLang="en" className="text-gold underline">
-            Horario del día de partido desde Sol (inglés)
-          </Link>
-          {" · "}
-          <Link href="/de/real-madrid-bayern-spieltag-zeitplan-sol" hrefLang="de" className="text-gold underline">
-            Spieltag-Zeitplan ab Sol (alemán)
-          </Link>
-        </p>
-      </DateBound>
       <DateBound throughYmd="2026-11-25">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Atlético de Madrid–Viking FK, miércoles 25 de noviembre, 21:00</strong> (Riyadh Air Metropolitano). Champions esta noche — punto de encuentro en O&apos;Connell St, Espoz y Mina 7, a menos de un minuto de Sol. Entrada por orden de llegada. No los Minnesota Vikings de la NFL.{" "}

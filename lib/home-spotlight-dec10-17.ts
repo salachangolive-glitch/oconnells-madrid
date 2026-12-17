@@ -84,19 +84,6 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-15",
-    en: {
-      line: "Tue 15 Dec · 21:00 — Real Zaragoza v Barcelona (Copa del Rey)",
-      href: "/news/zaragoza-barcelona-tuesday-night-sol",
-      label: "Tuesday Copa del Rey guide",
-    },
-    es: {
-      line: "Mar 15 dic · 21:00 — Real Zaragoza–FC Barcelona (Copa del Rey)",
-      href: "/es/noticias/zaragoza-barcelona-martes-sol",
-      label: "Guía Copa del martes",
-    },
-  },
-  {
     throughYmd: "2026-12-16",
     en: {
       line: "Wed 16 Dec · 19:00–21:00 — Copa del Rey & Women's Champions League (Roma v Real Madrid 21:00)",
@@ -112,14 +99,14 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
   {
     throughYmd: "2026-12-17",
     en: {
-      line: "Thu 17 Dec · 19:00–21:00 — Copa del Rey (Real Ávila v Real Madrid 21:00, Granada–Athletic & more)",
-      href: "/whats-on",
-      label: "Thursday Copa",
+      line: "Thu 17 Dec · 20:45 & 21:00 — Real Madrid v Valencia Basket (EuroLeague) + Real Ávila v Real Madrid (Copa)",
+      href: "/news/real-madrid-valencia-basket-copa-thursday-17-sol",
+      label: "Thursday night guide",
     },
     es: {
-      line: "Jue 17 dic · 19:00–21:00 — Copa del Rey (Real Ávila–Real Madrid 21:00, Granada–Athletic y más)",
-      href: "/es/whats-on",
-      label: "Jueves de Copa",
+      line: "Jue 17 dic · 20:45 y 21:00 — Real Madrid–Valencia Basket (Euroliga) + Real Ávila–Real Madrid (Copa)",
+      href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol",
+      label: "Guía del jueves por la noche",
     },
   },
 ];
