@@ -2,10 +2,10 @@ import { isVisibleThroughMadridYmd } from "@/lib/date-bound";
 import { agendaBuildNow, madridTodayYmd } from "@/lib/fixtures";
 import { homeSpotlightHeadlineAt } from "@/lib/home-spotlight-headline";
 
-/** Home cover spotlight: Thu 10 – Wed 17 Dec 2026 (Madrid), links only to published guides. */
-export const HOME_SPOTLIGHT_HIDE_MS = Date.parse("2026-12-18T00:00:00+01:00");
+/** Home cover spotlight: Thu 10 Dec 2026 – early Jan 2027 (Madrid), links only to published guides. */
+export const HOME_SPOTLIGHT_HIDE_MS = Date.parse("2027-01-07T00:00:00+01:00");
 export const HOME_SPOTLIGHT_SHOW_FROM_YMD = "2026-12-10";
-export const HOME_SPOTLIGHT_LAST_YMD = "2026-12-17";
+export const HOME_SPOTLIGHT_LAST_YMD = "2027-01-06";
 
 export type SpotlightRow = {
   /** Last day (Madrid) this row appears on the home spotlight. */
@@ -107,6 +107,71 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
       line: "Jue 17 dic · 20:45 y 21:00 — Real Madrid–Valencia Basket (Euroliga) + Real Ávila–Real Madrid (Copa)",
       href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol",
       label: "Guía del jueves por la noche",
+    },
+  },
+  {
+    throughYmd: "2027-01-06",
+    en: {
+      line: "Christmas lights at Sol — carry on at Espoz y Mina 7",
+      href: "/news/christmas-lights-plans-near-sol",
+      label: "After the lights",
+    },
+    es: {
+      line: "Luces de Navidad en Sol — seguir en Espoz y Mina 7",
+      href: "/es/noticias/planes-luces-navidad-junto-sol",
+      label: "Tras las luces",
+    },
+  },
+  {
+    throughYmd: "2026-12-31",
+    en: {
+      line: "Tardeo and drinks next to Puerta del Sol",
+      href: "/news/tardeo-and-drinks-near-sol",
+      label: "Tardeo near Sol",
+    },
+    es: {
+      line: "Tardeo y copas junto a la Puerta del Sol",
+      href: "/es/noticias/tardeo-y-copas-junto-sol",
+      label: "Tardeo en Sol",
+    },
+  },
+  {
+    throughYmd: "2026-12-21",
+    en: {
+      line: "Fri 18 – Mon 21 Dec — LaLiga and Premier on our screens",
+      href: "/news/weekend-matches-18-21-december-sol",
+      label: "Weekend matches",
+    },
+    es: {
+      line: "Vie 18 – lun 21 dic — LaLiga y Premier en pantalla",
+      href: "/es/noticias/partidos-finde-18-21-diciembre-sol",
+      label: "Partidos del finde",
+    },
+  },
+  {
+    throughYmd: "2026-12-25",
+    en: {
+      line: "Fri 25 Dec · 19:00 & 22:30 — NFL Christmas Day",
+      href: "/news/nfl-christmas-day-friday-25-december-sol",
+      label: "NFL Christmas Day",
+    },
+    es: {
+      line: "Vie 25 dic · 19:00 y 22:30 — NFL día de Navidad",
+      href: "/es/noticias/nfl-dia-navidad-viernes-25-diciembre-sol",
+      label: "NFL en Navidad",
+    },
+  },
+  {
+    throughYmd: "2026-12-26",
+    en: {
+      line: "Sat 26 Dec · 18:30 & 21:00 — Premier League Boxing Day",
+      href: "/news/premier-league-boxing-day-saturday-26-december-sol",
+      label: "Boxing Day Premier",
+    },
+    es: {
+      line: "Sáb 26 dic · 18:30 y 21:00 — Premier League Boxing Day",
+      href: "/es/noticias/premier-league-boxing-day-sabado-26-diciembre-sol",
+      label: "Premier Boxing Day",
     },
   },
 ];

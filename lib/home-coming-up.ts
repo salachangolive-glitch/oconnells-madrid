@@ -145,6 +145,70 @@ export const HOME_COMING_UP: ComingUpItem[] = [
         "Real Madrid–Valencia Basket, Euroliga, 20:45, y Real Ávila–Real Madrid, Copa del Rey, 21:00 — los dos en directo en nuestras pantallas junto a Sol. Abrimos desde las 18:00.",
     },
   },
+  {
+    id: "organic-christmas-lights-dec18",
+    hideAfterYmd: "2027-01-06",
+    en: {
+      href: "/news/christmas-lights-plans-near-sol",
+      label: "Christmas lights at Sol",
+      detail:
+        "Walk the lights at Puerta del Sol, then drinks or sport at O'Connell St — Espoz y Mina 7, less than a minute from the square.",
+    },
+    es: {
+      href: "/es/noticias/planes-luces-navidad-junto-sol",
+      label: "Luces de Navidad en Sol",
+      detail:
+        "Pasea las luces de la Puerta del Sol y sigue con copas o deporte en O'Connell St — Espoz y Mina 7, a menos de un minuto de la plaza.",
+    },
+  },
+  {
+    id: "organic-weekend-matches-dec18",
+    hideAfterYmd: "2026-12-21",
+    en: {
+      href: "/news/weekend-matches-18-21-december-sol",
+      label: "Weekend matches 18–21 Dec",
+      detail:
+        "Friday 18 to Monday 21 December: LaLiga and Premier kick-offs we carry near Sol — Saturday stack from 16:00, Monday from 18:00.",
+    },
+    es: {
+      href: "/es/noticias/partidos-finde-18-21-diciembre-sol",
+      label: "Partidos del finde 18–21 dic",
+      detail:
+        "Del viernes 18 al lunes 21 de diciembre: saques de LaLiga y Premier que llevamos junto a Sol — sábado desde las 16:00, lunes desde las 18:00.",
+    },
+  },
+  {
+    id: "organic-nfl-christmas-dec25",
+    hideAfterYmd: "2026-12-25",
+    en: {
+      href: "/news/nfl-christmas-day-friday-25-december-sol",
+      label: "NFL Christmas Day · Fri 25 Dec",
+      detail:
+        "Christmas Day NFL: Packers at Bears 19:00 and Bills at Broncos 22:30 Madrid time — live on our screens near Sol. Doors from 16:00.",
+    },
+    es: {
+      href: "/es/noticias/nfl-dia-navidad-viernes-25-diciembre-sol",
+      label: "NFL Navidad · vie 25 dic",
+      detail:
+        "NFL día de Navidad: Packers en Bears 19:00 y Bills en Broncos 22:30 hora Madrid — en nuestras pantallas junto a Sol. Puerta desde las 16:00.",
+    },
+  },
+  {
+    id: "organic-premier-boxing-dec26",
+    hideAfterYmd: "2026-12-26",
+    en: {
+      href: "/news/premier-league-boxing-day-saturday-26-december-sol",
+      label: "Premier Boxing Day · Sat 26 Dec",
+      detail:
+        "Boxing Day Premier: Hull v Liverpool 18:30 and Newcastle v Manchester City 21:00 Madrid time — doors from 16:00 near Sol.",
+    },
+    es: {
+      href: "/es/noticias/premier-league-boxing-day-sabado-26-diciembre-sol",
+      label: "Premier Boxing Day · sáb 26 dic",
+      detail:
+        "Premier Boxing Day: Hull–Liverpool 18:30 y Newcastle–Manchester City 21:00 hora Madrid — puerta desde las 16:00 junto a Sol.",
+    },
+  },
 ];
 
 export function getVisibleComingUp(
