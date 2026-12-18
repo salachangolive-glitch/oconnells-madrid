@@ -69,7 +69,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/real-madrid-valencia-basket-by-train-from-valencia-to-sol", "/es/noticias/real-madrid-valencia-basket-en-tren-desde-valencia-a-sol", "2026-12-17T20:45:00+01:00"),
   ...pair("/news/real-madrid-valencia-basket-visitors-thursday-night-sol", "/es/noticias/real-madrid-valencia-basket-visitantes-jueves-noche-sol", "2026-12-17T20:45:00+01:00"),
   ...pair("/news/nfl-week-16-christmas-in-madrid-sol", "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", "2026-12-27T22:25:00+01:00"),
-  ...pair("/news/christmas-lights-plans-near-sol", "/es/noticias/planes-luces-navidad-junto-sol", "2026-01-06T23:59:00+01:00"),
+  ...pair("/news/christmas-lights-plans-near-sol", "/es/noticias/planes-luces-navidad-junto-sol", "2027-01-06T23:59:00+01:00"),
   ...pair("/news/tardeo-and-drinks-near-sol", "/es/noticias/tardeo-y-copas-junto-sol", "2026-12-31T23:59:00+01:00"),
   ...pair("/news/weekend-matches-18-21-december-sol", "/es/noticias/partidos-finde-18-21-diciembre-sol", "2026-12-21T21:00:00+01:00"),
   ...pair("/news/nfl-christmas-day-friday-25-december-sol", "/es/noticias/nfl-dia-navidad-viernes-25-diciembre-sol", "2026-12-25T22:30:00+01:00"),

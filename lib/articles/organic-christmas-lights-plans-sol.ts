@@ -11,7 +11,7 @@ export const ORGANIC_CHRISTMAS_LIGHTS_PLANS: MatchArticleData = {
     es: "/es/noticias/planes-luces-navidad-junto-sol",
   },
   published: "2026-12-18T08:00:00+01:00",
-  startDate: "2026-01-06T23:59:00+01:00",
+  startDate: "2027-01-06T23:59:00+01:00",
   sport: "Event",
   sportsEventName: "Christmas lights near Puerta del Sol",
   homeTeam: "Puerta del Sol",
