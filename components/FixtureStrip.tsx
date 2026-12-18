@@ -4,14 +4,19 @@ import {
   displayCompetition,
   fixtureMatchLabel,
   formatFixtureDay,
+  FIXTURES,
+  fixtureDataAttrs,
+  fixtureStartMs,
   getAgendaCandidates,
   getAgendaCandidatesWindow,
-  pruneNeverVisible,
-  fixtureDataAttrs,
   getUpcomingFixtures,
+  HOME_STRIP_PIN_IDS,
+  isConfirmedFixture,
+  isNotFinished,
   isOnNow,
-  madridTodayYmd,
   isScreeningTbc,
+  madridTodayYmd,
+  pruneNeverVisible,
   screenPolicyLine,
   type Fixture,
 } from "@/lib/fixtures";
@@ -105,7 +110,7 @@ export function FixtureStrip({
   const weekendHome = Boolean(homeHighlight && windowOnly && isWeekendSportsDay(now));
   const stripLimit = weekendHome ? HOME_WEEKEND_STRIP_LIMIT : STRIP_LIMIT;
   const weekendRows = weekendHome ? getHomeWeekendSportsFixtures(now) : [];
-  const rows =
+  let rows: Fixture[] =
     weekendHome
       ? weekendRows
       : maxRows && maxRows > 0
@@ -119,6 +124,22 @@ export function FixtureStrip({
   const visibleIds = new Set(
     visibleSource.slice(0, stripLimit).map((f) => f.id),
   );
+  if (homeHighlight && windowOnly) {
+    for (const id of HOME_STRIP_PIN_IDS) {
+      const pin = FIXTURES.find((f) => f.id === id);
+      if (pin && isConfirmedFixture(pin) && isNotFinished(pin, now)) {
+        visibleIds.add(pin.id);
+        if (!rows.some((r) => r.id === pin.id)) {
+          rows = [...rows, pin];
+        }
+      }
+    }
+    rows = [...rows].sort(
+      (a, b) =>
+        (fixtureStartMs(a) ?? 0) - (fixtureStartMs(b) ?? 0) ||
+        a.id.localeCompare(b.id),
+    );
+  }
 
   const title = homeHighlight && windowOnly
     ? homeSportsSectionTitle(locale, now)

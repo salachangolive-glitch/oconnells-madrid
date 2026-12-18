@@ -896,6 +896,8 @@ export const FIXTURES: Fixture[] = [
   { id: "2026-12-19-valencia-espanyol", competition: "LaLiga", homeTeam: "Valencia", awayTeam: "Espanyol", date: "2026-12-19", kickoffMadrid: "16:15", note: "LaLiga J17; Saturday 19 December 16:15 Madrid. Channel not named; Saturday doors 16:00; week agenda 14–20 Dec 2026.", line: { en: "Valencia v Espanyol on Saturday afternoon: LaLiga at an Irish pub near Sol.", es: "Valencia–Espanyol el sábado por la tarde: LaLiga en un pub irlandés junto a Sol." } },
   { id: "2026-12-19-osasuna-villarreal", competition: "LaLiga", homeTeam: "Osasuna", awayTeam: "Villarreal", date: "2026-12-19", kickoffMadrid: "18:30", note: "LaLiga J17; Saturday 19 December 18:30 Madrid. Channel not named; Saturday doors 16:00; week agenda 14–20 Dec 2026.", line: { en: "Osasuna v Villarreal on Saturday evening: LaLiga live on our screens near Sol.", es: "Osasuna–Villarreal el sábado por la tarde-noche: LaLiga en directo en nuestras pantallas junto a Sol." } },
   { id: "2026-12-19-barcelona-real-sociedad", competition: "LaLiga", homeTeam: "Barcelona", awayTeam: "Real Sociedad", date: "2026-12-19", kickoffMadrid: "21:00", note: "LaLiga J17; Saturday 19 December 21:00 Madrid. Channel not named; Saturday doors 16:00; week agenda 14–20 Dec 2026 (priority).", line: { en: "Barcelona v Real Sociedad on Saturday night: LaLiga live on our screens near Sol.", es: "Barcelona–Real Sociedad el sábado por la noche: LaLiga en directo en nuestras pantallas junto a Sol." } },
+  { id: "2026-12-19-tennessee-iowa", competition: "NCAA Football", homeTeam: "Tennessee", awayTeam: "Iowa", date: "2026-12-19", kickoffMadrid: "18:00", tbc: true, note: "College football; owner order 18 Dec 2026 Madrid, kickoff 18:00 CET; channel not named; in-pub broadcast not confirmed — fans meeting point at Espoz y Mina 7 near Sol before and after; Saturday doors 16:00.", line: { en: "Tennessee v Iowa, college football, Saturday 19 December, 18:00 Madrid time: fans' meeting point at O'Connell St near Puerta del Sol before and after the game.", es: "Tennessee–Iowa, fútbol americano universitario, sábado 19 de diciembre, 18:00 hora de Madrid: punto de encuentro en O'Connell St junto a la Puerta del Sol antes y después del partido." } },
+  { id: "2026-12-19-texas-boise-state", competition: "NCAA Football", homeTeam: "Texas", awayTeam: "Boise State", date: "2026-12-19", kickoffMadrid: "21:30", tbc: true, note: "College football; owner order 18 Dec 2026 Madrid, kickoff 21:30 CET; channel not named; in-pub broadcast not confirmed — fans meeting point at Espoz y Mina 7 near Sol before and after; Saturday doors 16:00.", line: { en: "Texas v Boise State, college football, Saturday 19 December, 21:30 Madrid time: fans' meeting point at O'Connell St near Puerta del Sol before and after the game.", es: "Texas–Boise State, fútbol americano universitario, sábado 19 de diciembre, 21:30 hora de Madrid: punto de encuentro en O'Connell St junto a la Puerta del Sol antes y después del partido." } },
   { id: "2026-12-20-celta-atletico", competition: "LaLiga", homeTeam: "Celta Vigo", awayTeam: "Atlético de Madrid", date: "2026-12-20", kickoffMadrid: "16:15", note: "LaLiga J17; Sunday 20 December 16:15 Madrid. Channel not named; Sunday doors 16:00; week agenda 14–20 Dec 2026.", line: { en: "Celta Vigo v Atlético de Madrid on Sunday afternoon: LaLiga live on our screens near Sol.", es: "Celta–Atlético el domingo por la tarde: LaLiga en directo en nuestras pantallas junto a Sol." } },
   { id: "2026-12-20-alaves-elche", competition: "LaLiga", homeTeam: "Alavés", awayTeam: "Elche", date: "2026-12-20", kickoffMadrid: "18:30", note: "LaLiga J17; Sunday 20 December 18:30 Madrid. Channel not named; Sunday doors 16:00; week agenda 14–20 Dec 2026.", line: { en: "Alavés v Elche on Sunday evening: LaLiga live on our screens near Sol.", es: "Alavés–Elche el domingo por la tarde-noche: LaLiga en directo en nuestras pantallas junto a Sol." } },
   { id: "2026-12-20-deportivo-real-madrid", competition: "LaLiga", homeTeam: "Deportivo", awayTeam: "Real Madrid", date: "2026-12-20", kickoffMadrid: "21:00", note: "LaLiga J17; Sunday 20 December 21:00 Madrid. Channel not named; Sunday doors 16:00; week agenda 14–20 Dec 2026 (priority).", line: { en: "Deportivo v Real Madrid on Sunday night: LaLiga live on our screens near Sol. Madridistas, a meeting point near Sol.", es: "Deportivo–Real Madrid el domingo por la noche: LaLiga en directo en nuestras pantallas junto a Sol. Madridistas, un punto de encuentro junto a Sol." } },
@@ -1094,13 +1096,23 @@ export function fixtureSport(f: Fixture): Sport {
 }
 
 /**
- * Owner order 26 Nov 2026 11:13 (via DG): Dubliners, O'Connell's and O'Reilly's
- * show all major sport live, NFL and basketball included, so no row is shown
- * as "To be confirmed" / "Por confirmar" any more.
+ * Rows with tbc hide the "On the screens" line and show Por confirmar / To be
+ * confirmed (meeting-point copy lives in fixture line). Football and rugby
+ * ignore tbc at runtime via owner broadcast rule in isScreeningTbc callers
+ * only when competition is football/rugby — see isScreeningTbc below.
  */
-export function isScreeningTbc(_f: Fixture): boolean {
-  return false;
+export function isScreeningTbc(f: Fixture): boolean {
+  if (!f.tbc) return false;
+  const sport = fixtureSport(f);
+  if (sport === "football" || sport === "rugby") return false;
+  return true;
 }
+
+/** College bowl rows pinned on the home strip until played (owner 18 Dec 2026). */
+export const HOME_STRIP_PIN_IDS: readonly string[] = [
+  "2026-12-19-tennessee-iowa",
+  "2026-12-19-texas-boise-state",
+];
 
 export function fixtureEndMs(f: Fixture): number | null {
   const start = fixtureStartMs(f);
