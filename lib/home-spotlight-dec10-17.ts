@@ -97,19 +97,6 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-17",
-    en: {
-      line: "Thu 17 Dec · 20:45 & 21:00 — Real Madrid v Valencia Basket (EuroLeague) + Real Ávila v Real Madrid (Copa)",
-      href: "/news/real-madrid-valencia-basket-copa-thursday-17-sol",
-      label: "Thursday night guide",
-    },
-    es: {
-      line: "Jue 17 dic · 20:45 y 21:00 — Real Madrid–Valencia Basket (Euroliga) + Real Ávila–Real Madrid (Copa)",
-      href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol",
-      label: "Guía del jueves por la noche",
-    },
-  },
-  {
     throughYmd: "2027-01-06",
     en: {
       line: "Christmas lights at Sol — carry on at Espoz y Mina 7",

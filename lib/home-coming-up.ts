@@ -130,22 +130,6 @@ export const HOME_COMING_UP: ComingUpItem[] = [
     },
   },
   {
-    id: "rm-valencia-copa-thu-dec17",
-    hideAfterYmd: "2026-12-17",
-    en: {
-      href: "/news/real-madrid-valencia-basket-copa-thursday-17-sol",
-      label: "Real Madrid double night · Thu 17 Dec",
-      detail:
-        "Real Madrid v Valencia Basket, EuroLeague, 20:45, then Real Ávila v Real Madrid, Copa del Rey, 21:00 — both live on our screens near Sol. Doors open from 18:00.",
-    },
-    es: {
-      href: "/es/noticias/real-madrid-valencia-basket-copa-jueves-17-sol",
-      label: "Noche doble del Real Madrid · jue 17 dic",
-      detail:
-        "Real Madrid–Valencia Basket, Euroliga, 20:45, y Real Ávila–Real Madrid, Copa del Rey, 21:00 — los dos en directo en nuestras pantallas junto a Sol. Abrimos desde las 18:00.",
-    },
-  },
-  {
     id: "organic-christmas-lights-dec18",
     hideAfterYmd: "2027-01-06",
     en: {
