@@ -324,6 +324,10 @@ export default function EsWhatsOnPage() {
             Sábado noche: Eagles–Seahawks 23:00 y Bills–Bears 02:20
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-15-partidos-noche-domingo-sol" className="text-gold underline">
+            Partidos de la noche 22:05 y 22:25: Rams–Cowboys y Raiders–Broncos
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-15-saturday-night-double-sol" hrefLang="en" className="text-gold underline">
             Saturday night (English)
           </Link>
@@ -337,8 +341,25 @@ export default function EsWhatsOnPage() {
             NFL semana 16: Navidad en Madrid
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-16-finde-tras-navidad-sol" className="text-gold underline">
+            Fin de semana tras Navidad: sáb 26 y dom 27 dic
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-16-christmas-in-madrid-sol" hrefLang="en" className="text-gold underline">
             NFL Week 16 (English)
+          </Link>
+        </p>
+      </DateBound>
+      {/* NFL semana 17 (domingo de Año Nuevo 3 ene 2027): nfl.com by-week/week-17 verificado 18 dic 2026, ET+6. Siete partidos 19:00, Cardinals-Raiders 22:05, Bears-Lions 22:25. Abierto 16:00-03:00. Sin partidos TBD ni madrugadas 02:15/02:20. */}
+      <DateBound throughYmd="2027-01-03">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL semana 17, domingo de Año Nuevo 3 de enero:</strong> siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05 Cardinals–Raiders y 22:25 Bears–Lions (hora de Madrid). Punto de encuentro a menos de un minuto de Sol, abierto de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-gold underline">
+            NFL semana 17: domingo de Año Nuevo en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-gold underline">
+            NFL Week 17 (English)
           </Link>
         </p>
       </DateBound>

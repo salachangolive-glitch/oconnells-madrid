@@ -324,6 +324,10 @@ export default function WhatsOnPage() {
             Saturday night: Seahawks–Eagles 23:00, Bears–Bills 02:20
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-15-late-games-sunday-sol" className="text-gold underline">
+            Sunday late games 22:05 &amp; 22:25: Cowboys–Rams, Broncos–Raiders
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" hrefLang="es" className="text-gold underline">
             Sábado noche (Español)
           </Link>
@@ -337,8 +341,25 @@ export default function WhatsOnPage() {
             NFL Week 16: Christmas in Madrid
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-16-post-christmas-weekend-sol" className="text-gold underline">
+            Post-Christmas weekend: Sat 26 &amp; Sun 27 Dec
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-navidad-en-madrid-sol" hrefLang="es" className="text-gold underline">
             NFL semana 16 (Español)
+          </Link>
+        </p>
+      </DateBound>
+      {/* NFL Week 17 (New Year's Sunday 3 Jan 2027): nfl.com by-week/week-17 re-verified 18 Dec 2026, ET+6. 7 games 19:00, Raiders at Cardinals 22:05, Lions at Bears 22:25. Open 16:00-03:00. TBD games and 02:15/02:20 closing slots excluded. */}
+      <DateBound throughYmd="2027-01-03">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">NFL Week 17, New Year&apos;s Sunday 3 January:</strong> seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05 Raiders at Cardinals, 22:25 Lions at Bears (Madrid time). Fans&apos; meeting point less than a minute from Sol, open 16:00–03:00, live on our screens.{" "}
+          <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-gold underline">
+            NFL Week 17: New Year&apos;s Sunday near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-gold underline">
+            NFL semana 17 (Español)
           </Link>
         </p>
       </DateBound>
