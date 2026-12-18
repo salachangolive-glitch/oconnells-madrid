@@ -127,6 +127,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/nfl-semana-16-navidad-en-madrid-sol": "2026-12-27",
   "/news/nfl-week-15-late-games-sunday-sol": "2026-12-20",
   "/es/noticias/nfl-semana-15-partidos-noche-domingo-sol": "2026-12-20",
+  "/news/nfl-week-15-americans-in-madrid-sol": "2026-12-20",
+  "/es/noticias/nfl-semana-15-estadounidenses-en-madrid-sol": "2026-12-20",
   "/news/nfl-week-16-post-christmas-weekend-sol": "2026-12-27",
   "/es/noticias/nfl-semana-16-finde-tras-navidad-sol": "2026-12-27",
   "/news/nfl-week-17-new-year-sunday-sol": "2027-01-03",

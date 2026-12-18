@@ -328,6 +328,10 @@ export default function EsWhatsOnPage() {
             Partidos de la noche 22:05 y 22:25: Rams–Cowboys y Raiders–Broncos
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-15-estadounidenses-en-madrid-sol" className="text-gold underline">
+            Estadounidenses en Madrid: punto de encuentro 19 y 20 dic
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-15-saturday-night-double-sol" hrefLang="en" className="text-gold underline">
             Saturday night (English)
           </Link>

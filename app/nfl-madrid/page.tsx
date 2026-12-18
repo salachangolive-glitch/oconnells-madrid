@@ -156,6 +156,10 @@ export default function NflMadridPage() {
             <Link href="/news/nfl-week-15-late-games-sunday-sol" className="text-cream underline">
               NFL Week 15 late games 22:05 &amp; 22:25: Cowboys–Rams, Broncos–Raiders
             </Link>
+            {" · "}
+            <Link href="/news/nfl-week-15-americans-in-madrid-sol" className="text-cream underline">
+              Americans in Madrid: NFL Week 15 meeting point near Sol
+            </Link>
           </p>
         ) : null}
         {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}

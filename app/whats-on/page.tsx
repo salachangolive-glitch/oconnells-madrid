@@ -328,6 +328,10 @@ export default function WhatsOnPage() {
             Sunday late games 22:05 &amp; 22:25: Cowboys–Rams, Broncos–Raiders
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-15-americans-in-madrid-sol" className="text-gold underline">
+            Americans in Madrid: Sat 19 &amp; Sun 20 Dec meeting point
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" hrefLang="es" className="text-gold underline">
             Sábado noche (Español)
           </Link>

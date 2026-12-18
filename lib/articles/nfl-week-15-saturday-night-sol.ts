@@ -82,6 +82,7 @@ export const NFL_WEEK15_SATURDAY_NIGHT: MatchArticleData = {
       links: [
         { href: "/news/nfl-week-15-sunday-plan-sol", label: "NFL Week 15: Sunday plan near Sol" },
         { href: "/news/nfl-week-15-late-games-sunday-sol", label: "NFL Week 15 late games 22:05 & 22:25: Cowboys–Rams, Broncos–Raiders, Jets–Cardinals" },
+        { href: "/news/nfl-week-15-americans-in-madrid-sol", label: "Americans in Madrid for NFL Week 15: meeting point near Sol" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/news/nfl-week-16-christmas-in-madrid-sol", label: "NFL Week 16: Christmas in Madrid, Sat 26 and Sun 27 Dec" },
         { href: "/whats-on", label: "What's On" },
@@ -146,6 +147,7 @@ export const NFL_WEEK15_SATURDAY_NIGHT: MatchArticleData = {
       links: [
         { href: "/es/noticias/nfl-semana-15-domingo-sol", label: "NFL semana 15: el plan del domingo en Sol" },
         { href: "/es/noticias/nfl-semana-15-partidos-noche-domingo-sol", label: "NFL semana 15, partidos de la noche: Rams–Cowboys, Raiders–Broncos y Cardinals–Jets" },
+        { href: "/es/noticias/nfl-semana-15-estadounidenses-en-madrid-sol", label: "Estadounidenses en Madrid en la NFL semana 15: punto de encuentro en Sol" },
         { href: "/es/nfl-madrid", label: "La NFL en Madrid" },
         { href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", label: "NFL semana 16: Navidad en Madrid, sáb 26 y dom 27 dic" },
         { href: "/es/whats-on", label: "Agenda" },
