@@ -45,6 +45,7 @@ export const NFL_CHRISTMAS_DAY_FRIDAY_25: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-16-sunday-27-december-sol", label: "NFL Week 16 Sunday 27 Dec near Sol: 19:00 games to 49ers–Chiefs 22:25" },
         { href: "/news/premier-league-boxing-day-saturday-26-december-sol", label: "Premier League Boxing Day Saturday 26 December" },
         { href: "/news/nfl-week-16-christmas-in-madrid-sol", label: "NFL Christmas week in Madrid" },
         { href: "/whats-on", label: "What's On" },
@@ -87,6 +88,7 @@ export const NFL_CHRISTMAS_DAY_FRIDAY_25: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más en O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-16-domingo-27-diciembre-sol", label: "NFL semana 16 domingo 27 dic en Sol: de las 19:00 a 49ers–Chiefs 22:25" },
         { href: "/es/noticias/premier-league-boxing-day-sabado-26-diciembre-sol", label: "Premier League Boxing Day, sábado 26 de diciembre" },
         { href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", label: "NFL semana 16 Navidad en Madrid" },
         { href: "/es/whats-on", label: "Agenda" },

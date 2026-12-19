@@ -77,6 +77,7 @@ export const NFL_WEEK15_SUNDAY_PLAN: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-15-tonight-weekend-plan-sol", label: "NFL Week 15 tonight & tomorrow near Sol (Sat 19 & Sun 20 Dec)" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/news/nfl-week-14-sunday-plan-sol", label: "NFL Week 14: Sunday plan near Sol" },
         { href: "/news/nfl-week-15-saturday-night-double-sol", label: "NFL Week 15 Saturday night: Seahawks–Eagles and Bears–Bills" },
@@ -139,6 +140,7 @@ export const NFL_WEEK15_SUNDAY_PLAN: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-15-hoy-y-manana-sol", label: "NFL semana 15 hoy y mañana en Sol (sáb 19 y dom 20 dic)" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/noticias/nfl-semana-14-domingo-sol", label: "NFL semana 14: el plan del domingo en Sol" },
         { href: "/es/noticias/nfl-semana-15-noche-del-sabado-sol", label: "NFL semana 15, sábado noche: Eagles–Seahawks y Bills–Bears" },

@@ -160,6 +160,10 @@ export default function NflMadridPage() {
             <Link href="/news/nfl-week-15-americans-in-madrid-sol" className="text-cream underline">
               Americans in Madrid: NFL Week 15 meeting point near Sol
             </Link>
+            {" · "}
+            <Link href="/news/nfl-week-15-tonight-weekend-plan-sol" className="text-cream underline">
+              Tonight &amp; tomorrow: Sat 19 &amp; Sun 20 Dec plan
+            </Link>
           </p>
         ) : null}
         {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}
@@ -175,6 +179,10 @@ export default function NflMadridPage() {
             {" · "}
             <Link href="/news/nfl-week-16-post-christmas-weekend-sol" className="text-cream underline">
               Post-Christmas weekend: Sat 26 &amp; Sun 27 Dec
+            </Link>
+            {" · "}
+            <Link href="/news/nfl-week-16-sunday-27-december-sol" className="text-cream underline">
+              Sunday 27 Dec: 19:00 games to 49ers–Chiefs 22:25
             </Link>
           </p>
         ) : null}

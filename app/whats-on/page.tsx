@@ -332,6 +332,10 @@ export default function WhatsOnPage() {
             Americans in Madrid: Sat 19 &amp; Sun 20 Dec meeting point
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-15-tonight-weekend-plan-sol" className="text-gold underline">
+            Tonight &amp; tomorrow: Sat 19 &amp; Sun 20 Dec game-day plan
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" hrefLang="es" className="text-gold underline">
             Sábado noche (Español)
           </Link>
@@ -347,6 +351,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-16-post-christmas-weekend-sol" className="text-gold underline">
             Post-Christmas weekend: Sat 26 &amp; Sun 27 Dec
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-16-sunday-27-december-sol" className="text-gold underline">
+            Sunday 27 Dec: 19:00 games to 49ers–Chiefs 22:25
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-16-navidad-en-madrid-sol" hrefLang="es" className="text-gold underline">
@@ -407,6 +415,10 @@ export default function WhatsOnPage() {
             Plan ahead: organise Tuesday 29 Dec near Sol
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-arena-to-sol-metro" className="text-gold underline">
+            Movistar Arena to Sol by Metro line 2
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol" hrefLang="es" className="text-gold underline">
             Organiza el martes 29 (Español)
           </Link>
@@ -418,6 +430,10 @@ export default function WhatsOnPage() {
           <strong className="text-cream">EuroLeague, Thursday 7 January 2027:</strong> Real Madrid v Olympiacos at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
           <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" className="text-gold underline">
             Olympiacos fans in Madrid: meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-sol-to-arena-metro" className="text-gold underline">
+            Sol to Movistar Arena by Metro line 2
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" hrefLang="es" className="text-gold underline">

@@ -332,6 +332,10 @@ export default function EsWhatsOnPage() {
             Estadounidenses en Madrid: punto de encuentro 19 y 20 dic
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-15-hoy-y-manana-sol" className="text-gold underline">
+            Hoy y mañana: plan de partido sáb 19 y dom 20 dic
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-15-saturday-night-double-sol" hrefLang="en" className="text-gold underline">
             Saturday night (English)
           </Link>
@@ -347,6 +351,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/nfl-semana-16-finde-tras-navidad-sol" className="text-gold underline">
             Fin de semana tras Navidad: sáb 26 y dom 27 dic
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-16-domingo-27-diciembre-sol" className="text-gold underline">
+            Domingo 27 dic: de las 19:00 a 49ers–Chiefs 22:25
           </Link>
           {" · "}
           <Link href="/news/nfl-week-16-christmas-in-madrid-sol" hrefLang="en" className="text-gold underline">
@@ -407,6 +415,10 @@ export default function EsWhatsOnPage() {
             Organiza el plan del martes 29 dic en Sol
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-movistar-arena-a-sol-metro" className="text-gold underline">
+            De Movistar Arena a Sol en Metro línea 2
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol" hrefLang="en" className="text-gold underline">
             Plan ahead (English)
           </Link>
@@ -418,6 +430,10 @@ export default function EsWhatsOnPage() {
           <strong className="text-cream">Euroliga, jueves 7 de enero de 2027:</strong> Real Madrid–Olympiacos a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" className="text-gold underline">
             Afición del Olympiacos en Madrid: punto de encuentro en Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro" className="text-gold underline">
+            De Sol al Movistar Arena en Metro línea 2
           </Link>
           {" · "}
           <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
