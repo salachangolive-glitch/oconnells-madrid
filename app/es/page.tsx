@@ -97,13 +97,30 @@ export default function EsHomePage() {
         <div className="pub-rule my-3" />
         <p className="text-sm text-cream-muted sm:text-base">
           O&apos;Connell St es un pub irlandés y bar deportivo en la{" "}
-          {ADDRESS.street}, junto a la Puerta del Sol, en pleno centro de
-          Madrid — un bar deportivo en Sol, Madrid, con pantallas. Abrimos todos los días, hasta las 03:00 de domingo a jueves y hasta las 03:30 viernes y sábado. Hay deportes en
-          directo en pantallas grandes; los partidos confirmados están en la{" "}
+          {ADDRESS.street}, en pleno{" "}
+          <Link href="/es/location" className="text-gold underline">
+            centro de Madrid
+          </Link>
+          , junto a{" "}
+          <Link href="/es/location" className="text-gold underline">
+            Puerta del Sol
+          </Link>{" "}
+          — un bar deportivo en Sol con pantallas. Abrimos todos los días, hasta
+          las 03:00 de domingo a jueves y hasta las 03:30 viernes y sábado. Hay
+          deportes en directo en pantallas grandes; los partidos confirmados
+          están en la{" "}
           <Link href="/es/whats-on" className="text-gold underline">
             Agenda
           </Link>
-          .
+          .{" "}
+          <Link href="/es/erasmus" className="text-gold underline">
+            Estudiar en Madrid
+          </Link>
+          : guía Erasmus para los jueves. Para{" "}
+          <Link href="/es/copas-sol" className="text-gold underline">
+            copas junto a Sol
+          </Link>
+          , mira los chupitos a 1 € los jueves.
         </p>
         <p className="mt-3">
           <Link href="/es/location" className="text-sm text-gold hover:text-cream">

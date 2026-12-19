@@ -10,10 +10,10 @@ function homeAlternates(base: string, path: string) {
   if (!HOME_GROUP?.es || !HOME_GROUP.de || !["/", "/es", "/de"].includes(path)) return undefined;
   return {
     languages: {
-      en: `${base}/`,
-      es: `${base}${HOME_GROUP.es}`,
-      de: `${base}${HOME_GROUP.de}`,
-      "x-default": `${base}/`,
+      en: `${base.replace(/\/$/, "")}/`,
+      es: `${base.replace(/\/$/, "")}${HOME_GROUP.es}/`,
+      de: `${base.replace(/\/$/, "")}${HOME_GROUP.de}/`,
+      "x-default": `${base.replace(/\/$/, "")}/`,
     },
   };
 }
@@ -280,7 +280,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const end = EVENT_LAST_DAY[path];
     return !end || end >= today;
   }).map((path) => ({
-    url: path === "/" ? base : `${base}${path}`,
+    url:
+      path === "/"
+        ? `${base.replace(/\/$/, "")}/`
+        : path === "/es" || path === "/de"
+          ? `${base.replace(/\/$/, "")}${path}/`
+          : `${base.replace(/\/$/, "")}${path}`,
     ...(newsAlternates(base, path) ? { alternates: newsAlternates(base, path) } : {}),
     ...(homeAlternates(base, path) ? { alternates: homeAlternates(base, path) } : {}),
     ...(lastmod[path] ? { lastModified: lastmod[path] } : {}),
