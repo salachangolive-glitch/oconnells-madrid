@@ -9,7 +9,7 @@ import { ADDRESS, HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Study abroad Madrid: student night near Puerta del Sol",
   description:
-    "Study abroad in Madrid? American students and Erasmus students: Thursday 10 December student night near Puerta del Sol at O'Connell St, Espoz y Mina 7.",
+    "Erasmus bars Madrid: Thursday nights at O'Connell St, an Irish pub next to Puerta del Sol. Study-abroad and Erasmus students. Thursday €1 shots. Espoz y Mina 7.",
   path: "/erasmus",
 });
 
@@ -22,7 +22,7 @@ export default function ErasmusPage() {
           path: "/erasmus",
           name: "Study abroad Madrid: student night near Puerta del Sol | O'Connell St",
           description:
-            "Study abroad in Madrid? American students and Erasmus students: Thursday 10 December student night near Puerta del Sol at O'Connell St, Espoz y Mina 7.",
+            "Erasmus and study-abroad students in Madrid: Thursday nights at O'Connell St, an Irish pub next to Puerta del Sol. Thursday €1 shots. Espoz y Mina 7.",
           locale: "en",
         })}
       />
@@ -31,14 +31,14 @@ export default function ErasmusPage() {
         title="Erasmus in Madrid: Thursday nights next to Sol"
         lead="Erasmus students, visitors and people from all over end up at this Irish pub, a short walk from Puerta del Sol. Thursday is the night the international crowd fills the bar."
       />
-      {/* Convocatoria universitaria jueves 10 dic 2026 (P0 dueño vía DG, 9 dic; TAREAS.md 09/12). Solo promo fija: Thursday €1 shots. */}
-      <Section title="Thursday 10 December: student night near Puerta del Sol">
+      {/* Promo fija: Thursday €1 shots. Sin fechas de convocatoria caducada. */}
+      <Section title="Every Thursday: student night next to Puerta del Sol">
         <p>
-          This Thursday, 10 December, {SITE_NAME} opens at {HOURS.monThu.open}.
+          Every Thursday {SITE_NAME} opens at {HOURS.monThu.open}.
           If you are studying abroad in Madrid, an American student on exchange
-          or an Erasmus student, come by for a Thursday student night near
-          Puerta del Sol and meet fellow international students at this Irish
-          pub, {ADDRESS.full}.
+          or an Erasmus student looking for Erasmus bars in Madrid, come by for
+          a Thursday student night next to Puerta del Sol and meet fellow
+          international students at this Irish pub, {ADDRESS.full}.
         </p>
         <p>
           Thursday €1 shots are served at the bar.
