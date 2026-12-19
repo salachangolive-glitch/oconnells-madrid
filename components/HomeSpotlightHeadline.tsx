@@ -3,12 +3,7 @@
 import { useEffect, useRef } from "react";
 import { homeSpotlightHeadlineAt } from "@/lib/home-spotlight-headline";
 
-/**
- * First paint / hydration use `initial` (build-time Madrid date) so the
- * static HTML and the client tree match. After mount, recompute from the
- * visitor clock in Europe/Madrid — days 10–16 keep the same character
- * length (`NN–17`), so a stale export does not shift layout.
- */
+/** Build-time `initial` matches the timeless headline; client sync is a no-op. */
 export function HomeSpotlightHeadline({
   locale,
   initial,

@@ -1,8 +1,8 @@
-/** Home spotlight H2 range: Madrid calendar day, Dec 10–17 2026. */
+/** Home spotlight H2 — timeless (no calendar day); owner 19 Dec 2026 Search landing /es. */
 
-const PREFIX = {
-  en: "LIVE SPORT NEAR PUERTA DEL SOL — ",
-  es: "DEPORTE EN DIRECTO JUNTO A SOL — ",
+const HEADLINE = {
+  en: "LIVE SPORT NEAR PUERTA DEL SOL",
+  es: "DEPORTE EN DIRECTO JUNTO A SOL",
 } as const;
 
 export function madridYmdFrom(now: Date): string {
@@ -14,29 +14,15 @@ export function madridYmdFrom(now: Date): string {
   }).format(now);
 }
 
-/** Clamp to 10–17 so a stale page never shows a past start day. */
-export function homeSpotlightStartDay(todayYmd: string): number {
-  const d = Number(todayYmd.slice(8, 10));
-  if (!Number.isFinite(d)) return 10;
-  return Math.min(17, Math.max(10, d));
+/** @deprecated Date-range headlines removed 19 Dec 2026; kept for callers that pass ymd. */
+export function homeSpotlightStartDay(_todayYmd: string): number {
+  return 10;
 }
 
-export function homeSpotlightHeadlineFromYmd(
-  locale: "en" | "es",
-  todayYmd: string,
-): string {
-  const start = homeSpotlightStartDay(todayYmd);
-  const range =
-    start >= 17
-      ? locale === "en"
-        ? "17 DECEMBER"
-        : "17 DE DICIEMBRE"
-      : locale === "en"
-        ? `${start}–17 DECEMBER`
-        : `${start}–17 DE DICIEMBRE`;
-  return `${PREFIX[locale]}${range}`;
+export function homeSpotlightHeadlineFromYmd(locale: "en" | "es", _todayYmd: string): string {
+  return HEADLINE[locale];
 }
 
-export function homeSpotlightHeadlineAt(locale: "en" | "es", now: Date): string {
-  return homeSpotlightHeadlineFromYmd(locale, madridYmdFrom(now));
+export function homeSpotlightHeadlineAt(locale: "en" | "es", _now: Date): string {
+  return HEADLINE[locale];
 }
