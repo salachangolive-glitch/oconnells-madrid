@@ -44,7 +44,7 @@ export const SIX_NATIONS_2027_IRELAND_MADRID: MatchArticleData = {
             "Saturday 13 March 2027, 21:10 — Ireland v France (Aviva Stadium, Dublin)",
           ],
           note:
-            "Dates and kick-offs from the official Six Nations SDP feed (sdp.sixnationsrugby.com), re-read 21 December 2026, converted to Europe/Madrid. Kick-offs can move — check on the day. We do not name a broadcaster on this page.",
+            "Dates and kick-offs from the Six Nations SDP feed (sdp.sixnationsrugby.com), re-read 21 December 2026, converted to Europe/Madrid. Kick-offs can move — check on the day. We do not name a broadcaster on this page.",
         },
         {
           title: "Friday nights and Saturday evenings",
