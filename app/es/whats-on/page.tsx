@@ -308,39 +308,6 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* NFL semana 15: nfl.com by-week/week-15 (lectura 11 dic 2026) — sáb 19 23:00, dom 20 19:00 / 22:05 / 22:25 Madrid. TNF vie 02:15, SNF lun 02:20 y MNF mar 02:15 no se anuncian (saque <60 min antes del cierre). Artículo 11 dic 2026. Par del sábado noche (Eagles–Seahawks 23:00, Bills–Bears dom 02:20; cierre sáb 03:30, último saque 02:30) añadido 15 dic 2026 (nfl.com releído 15 dic). */}
-      <DateBound throughYmd="2026-12-20">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL semana 15, domingo 20 de diciembre:</strong> ocho partidos a las 19:00 con Steelers–Ravens, 22:05 Cardinals–Jets, 22:25 Rams–Cowboys y Raiders–Broncos (hora de Madrid). Y el sábado 19 a las 23:00: Eagles–Seahawks. El domingo abrimos de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
-          <Link href="/es/noticias/nfl-semana-15-domingo-sol" className="text-gold underline">
-            NFL semana 15: el plan del domingo en Sol
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-15-sunday-plan-sol" hrefLang="en" className="text-gold underline">
-            NFL Week 15 (English)
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" className="text-gold underline">
-            Sábado noche: Eagles–Seahawks 23:00 y Bills–Bears 02:20
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-15-partidos-noche-domingo-sol" className="text-gold underline">
-            Partidos de la noche 22:05 y 22:25: Rams–Cowboys y Raiders–Broncos
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-15-estadounidenses-en-madrid-sol" className="text-gold underline">
-            Estadounidenses en Madrid: punto de encuentro 19 y 20 dic
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-15-hoy-y-manana-sol" className="text-gold underline">
-            Hoy y mañana: plan de partido sáb 19 y dom 20 dic
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-15-saturday-night-double-sol" hrefLang="en" className="text-gold underline">
-            Saturday night (English)
-          </Link>
-        </p>
-      </DateBound>
       {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}
       <DateBound throughYmd="2026-12-27">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
@@ -487,21 +454,6 @@ export default function EsWhatsOnPage() {
             Domingo 13: Atlético–Valencia y Real Madrid–Osasuna en Sol
           </Link>
           {" · "}
-          <a
-            href={GBP_MAPS_CID_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-event="directions"
-            className="text-gold underline"
-          >
-            Cómo llegar
-          </a>
-        </p>
-      </DateBound>
-      {/* LaLiga J17 dom 20 dic: Rayo–Málaga 14:00 (Vallecas, punto de encuentro tras partido) + Getafe–Levante 18:30 Coliseum (getafecf.com, read 2026-12-06). */}
-      <DateBound throughYmd="2026-12-20">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga, domingo 20 de diciembre:</strong> Getafe–Levante a las 18:30 (Coliseum), en directo en nuestras pantallas en O&apos;Connell St, Espoz y Mina 7. Sin reservas, acceso por orden de llegada.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"

@@ -308,39 +308,6 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* NFL Week 15: nfl.com by-week/week-15 (read 11 Dec 2026) — Sat 19 22:00Z (23:00), Sun 20 18:00Z (19:00), 21:05Z (22:05), 21:25Z (22:25) Madrid. TNF Fri 02:15, SNF Mon 02:20 and MNF Tue 02:15 not announced (kick-off <60 min before close). Article 11 Dec 2026. Sat-night pair (Seahawks–Eagles 23:00, Bears–Bills Sun 02:20; Sat close 03:30, last kick-off 02:30) added 15 Dec 2026 (nfl.com re-read 15 Dec). */}
-      <DateBound throughYmd="2026-12-20">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL Week 15, Sunday 20 December:</strong> eight games at 19:00 incl. Ravens at Steelers, 22:05 Jets at Cardinals, 22:25 Cowboys at Rams and Broncos at Raiders (Madrid time). Plus Saturday 19 at 23:00: Seahawks at Eagles. Open Sunday 16:00–03:00, live on our screens.{" "}
-          <Link href="/news/nfl-week-15-sunday-plan-sol" className="text-gold underline">
-            NFL Week 15: Sunday plan near Sol
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-15-domingo-sol" hrefLang="es" className="text-gold underline">
-            NFL semana 15 (Español)
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-15-saturday-night-double-sol" className="text-gold underline">
-            Saturday night: Seahawks–Eagles 23:00, Bears–Bills 02:20
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-15-late-games-sunday-sol" className="text-gold underline">
-            Sunday late games 22:05 &amp; 22:25: Cowboys–Rams, Broncos–Raiders
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-15-americans-in-madrid-sol" className="text-gold underline">
-            Americans in Madrid: Sat 19 &amp; Sun 20 Dec meeting point
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-15-tonight-weekend-plan-sol" className="text-gold underline">
-            Tonight &amp; tomorrow: Sat 19 &amp; Sun 20 Dec game-day plan
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-15-noche-del-sabado-sol" hrefLang="es" className="text-gold underline">
-            Sábado noche (Español)
-          </Link>
-        </p>
-      </DateBound>
       {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}
       <DateBound throughYmd="2026-12-27">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
@@ -488,20 +455,6 @@ export default function WhatsOnPage() {
             Sunday 13: Atlético–Valencia and Real Madrid–Osasuna near Sol (Español)
           </Link>
           {" · "}
-          <a
-            href={GBP_MAPS_CID_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-event="directions"
-            className="text-gold underline"
-          >
-            Open directions
-          </a>
-        </p>
-      </DateBound>
-      <DateBound throughYmd="2026-12-20">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">LaLiga, Sunday 20 December:</strong> Getafe v Levante at 18:30 (Coliseum), live on our screens at O&apos;Connell St, Espoz y Mina 7. First come, first served.{" "}
           <a
             href={GBP_MAPS_CID_URL}
             target="_blank"
