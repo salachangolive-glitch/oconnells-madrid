@@ -324,6 +324,10 @@ export default function WhatsOnPage() {
             Sunday 27 Dec: 19:00 games to 49ers–Chiefs 22:25
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-16-saturday-night-sol" className="text-gold underline">
+            Saturday night Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-navidad-en-madrid-sol" hrefLang="es" className="text-gold underline">
             NFL semana 16 (Español)
           </Link>
@@ -335,6 +339,10 @@ export default function WhatsOnPage() {
           <strong className="text-cream">NFL Week 17, New Year&apos;s Sunday 3 January:</strong> seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05 Raiders at Cardinals, 22:25 Lions at Bears (Madrid time). Fans&apos; meeting point less than a minute from Sol, open 16:00–03:00, live on our screens.{" "}
           <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-gold underline">
             NFL Week 17: New Year&apos;s Sunday near Sol
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-17-lions-bears-late-games-sol" className="text-gold underline">
+            Late window: Raiders–Cardinals 22:05 &amp; Lions–Bears 22:25
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-gold underline">
@@ -386,6 +394,10 @@ export default function WhatsOnPage() {
             Movistar Arena to Sol by Metro line 2
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-after-the-game-sol" className="text-gold underline">
+            After the game near Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol" hrefLang="es" className="text-gold underline">
             Organiza el martes 29 (Español)
           </Link>
@@ -401,6 +413,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-olympiacos-sol-to-arena-metro" className="text-gold underline">
             Sol to Movistar Arena by Metro line 2
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-pre-game-sol-thursday" className="text-gold underline">
+            Pre-game plan &amp; what time to arrive (Thu 7 Jan)
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" hrefLang="es" className="text-gold underline">

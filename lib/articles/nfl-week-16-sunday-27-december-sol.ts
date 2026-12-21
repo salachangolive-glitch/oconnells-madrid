@@ -71,6 +71,7 @@ export const NFL_WEEK16_SUNDAY_27_DEC: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More on NFL Week 16",
       links: [
+        { href: "/news/nfl-week-16-saturday-night-sol", label: "Saturday night Sat 26 Dec: Bengals–Colts 22:30 & Commanders–Vikings 02:00" },
         { href: "/news/nfl-week-16-christmas-in-madrid-sol", label: "NFL Week 16: Christmas in Madrid" },
         { href: "/news/nfl-week-16-post-christmas-weekend-sol", label: "NFL Week 16 post-Christmas weekend (Sat 26 & Sun 27 Dec)" },
         { href: "/news/nfl-christmas-day-friday-25-december-sol", label: "NFL Christmas Day: Friday 25 December near Sol" },
@@ -126,6 +127,7 @@ export const NFL_WEEK16_SUNDAY_27_DEC: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 16",
       links: [
+        { href: "/es/noticias/nfl-semana-16-sabado-noche-sol", label: "Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00" },
         { href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", label: "NFL semana 16: Navidad en Madrid" },
         { href: "/es/noticias/nfl-semana-16-finde-tras-navidad-sol", label: "Fin de semana tras Navidad (sáb 26 y dom 27 dic)" },
         { href: "/es/noticias/nfl-dia-navidad-viernes-25-diciembre-sol", label: "NFL día de Navidad: viernes 25 de diciembre en Sol" },

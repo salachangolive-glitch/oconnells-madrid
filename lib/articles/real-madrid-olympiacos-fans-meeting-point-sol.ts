@@ -76,6 +76,7 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-olympiacos-pre-game-sol-thursday", label: "Pre-game plan & what time to arrive (Thu 7 Jan)" },
         { href: "/news/real-madrid-olympiacos-sol-to-arena-metro", label: "From Sol to Movistar Arena (Metro L2): Real Madrid v Olympiacos, Thu 7 Jan" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
@@ -139,6 +140,7 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-olympiacos-previa-jueves-sol", label: "Previa y a qué hora llegar (jue 7 ene)" },
         { href: "/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro", label: "De Sol al Movistar Arena (Metro L2): Real Madrid–Olympiacos, jue 7 ene" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },

@@ -89,6 +89,7 @@ export const NFL_WEEK16_CHRISTMAS_MADRID: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-16-saturday-night-sol", label: "Saturday night Sat 26 Dec: Bengals–Colts 22:30 & Commanders–Vikings 02:00" },
         { href: "/news/nfl-week-16-sunday-27-december-sol", label: "NFL Week 16 Sunday 27 Dec near Sol: 19:00 games to 49ers–Chiefs 22:25" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/news/nfl-week-15-sunday-plan-sol", label: "NFL Week 15: Sunday plan near Sol" },
@@ -161,6 +162,7 @@ export const NFL_WEEK16_CHRISTMAS_MADRID: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-16-sabado-noche-sol", label: "Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00" },
         { href: "/es/noticias/nfl-semana-16-domingo-27-diciembre-sol", label: "NFL semana 16 domingo 27 dic en Sol: de las 19:00 a 49ers–Chiefs 22:25" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/noticias/nfl-semana-15-domingo-sol", label: "NFL semana 15: el plan del domingo en Sol" },

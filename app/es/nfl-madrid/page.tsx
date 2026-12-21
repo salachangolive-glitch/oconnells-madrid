@@ -185,6 +185,10 @@ export default function NflMadridPageEs() {
             <Link href="/es/noticias/nfl-semana-16-domingo-27-diciembre-sol" className="text-cream underline">
               Domingo 27 dic: de las 19:00 a 49ers–Chiefs 22:25
             </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-16-sabado-noche-sol" className="text-cream underline">
+              Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
+            </Link>
           </p>
         ) : null}
         {madridTodayYmd(agendaBuildNow()) <= "2027-01-03" ? (
@@ -194,6 +198,10 @@ export default function NflMadridPageEs() {
             Cardinals–Raiders y 22:25 Bears–Lions — en directo en nuestras pantallas.{" "}
             <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-cream underline">
               NFL semana 17: domingo de Año Nuevo en Sol
+            </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-17-lions-bears-noche-sol" className="text-cream underline">
+              Franja nocturna: Raiders–Cardinals 22:05 y Lions–Bears 22:25
             </Link>
           </p>
         ) : null}
