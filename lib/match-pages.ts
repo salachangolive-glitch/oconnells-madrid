@@ -139,6 +139,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/de/real-madrid-lask-treffpunkt-sol", null, "2027-01-19T21:00:00+01:00"),
   ...pair("/news/six-nations-2027-ireland-madrid-sol", "/es/noticias/seis-naciones-2027-irlanda-madrid-sol", "2027-03-13T21:10:00+01:00"),
   ...pair("/news/st-patricks-day-2027-wednesday-sol", "/es/noticias/san-patricio-2027-miercoles-sol", "2027-03-17T18:00:00+01:00"),
+  ...pair("/news/virtus-bologna-real-madrid-tuesday-night-sol", "/es/noticias/virtus-bologna-real-madrid-martes-noche-sol", "2026-12-22T20:30:00+01:00"),
   // Visiting-fans match guides (lib/fan-campaign-three-bars.ts eventDay + kickoff).
   ...pair("/news/psv-fans-three-bars-sol", "/news/psv-fans-drie-bars-sol", "2026-11-24T21:00:00+01:00"),
   ...pair("/news/viking-fans-three-bars-sol", "/news/viking-fans-tre-barer-sol", "2026-11-25T21:00:00+01:00"),

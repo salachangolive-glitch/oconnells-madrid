@@ -251,6 +251,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/seis-naciones-2027-irlanda-madrid-sol": "2027-03-13",
   "/news/st-patricks-day-2027-wednesday-sol": "2027-03-17",
   "/es/noticias/san-patricio-2027-miercoles-sol": "2027-03-17",
+  "/news/virtus-bologna-real-madrid-tuesday-night-sol": "2026-12-22",
+  "/es/noticias/virtus-bologna-real-madrid-martes-noche-sol": "2026-12-22",
   "/news/scotland-argentina-rugby-sunday-sol": "2026-11-29",
   "/es/noticias/escocia-argentina-rugby-domingo-sol": "2026-11-29",
   "/es/noticias/atletico-viking-miercoles-sol": "2026-11-25",

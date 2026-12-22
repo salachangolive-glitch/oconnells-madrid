@@ -403,6 +403,19 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Virtus Bolonia–Real Madrid, Euroliga J19: E2026 partido 185, localDate 2026-12-22T20:30:00, confirmedDate/confirmedHour true, UNIPOL HALL Bolonia (comprobado 22 dic 2026 08:00). */}
+      <DateBound throughYmd="2026-12-22">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, martes 22 de diciembre de 2026:</strong> Virtus Bolonia–Real Madrid a las 20:30 (Unipol Hall, Bolonia). Punto de encuentro junto a Sol desde las 18:00 — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/virtus-bologna-real-madrid-martes-noche-sol" className="text-gold underline">
+            Virtus–Real Madrid: martes por la noche en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/virtus-bologna-real-madrid-tuesday-night-sol" hrefLang="en" className="text-gold underline">
+            Virtus v Real Madrid (English)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid–Olympiacos, Euroliga J21: E2026 partido 210, 2027-01-07 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (comprobado 17 dic 2026 10:33). Artículo 17 dic 2026 (T-21), afición visitante del Olympiacos. */}
       <DateBound throughYmd="2027-01-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
