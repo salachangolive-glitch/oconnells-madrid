@@ -324,6 +324,10 @@ export default function WhatsOnPage() {
             Sunday 27 Dec: 19:00 games to 49ers–Chiefs 22:25
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-16-us-fans-madrid-time-zones-sol" className="text-gold underline">
+            US fans in Madrid: Week 16 ET/PT to Madrid time guide
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-16-saturday-night-sol" className="text-gold underline">
             Saturday night Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
           </Link>
@@ -392,6 +396,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-dubai-arena-to-sol-metro" className="text-gold underline">
             Movistar Arena to Sol by Metro line 2
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-pre-game-arrival-times-sol" className="text-gold underline">
+            Pre-game plan &amp; what time to arrive (Tue 29 Dec)
           </Link>
           {" · "}
           <Link href="/news/real-madrid-dubai-after-the-game-sol" className="text-gold underline">

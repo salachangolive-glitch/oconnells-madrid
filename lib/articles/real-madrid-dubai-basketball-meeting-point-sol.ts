@@ -86,6 +86,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-dubai-pre-game-arrival-times-sol", label: "Pre-game plan & what time to arrive (Tue 29 Dec)" },
         { href: "/news/real-madrid-dubai-after-the-game-sol", label: "After the game: continuing the night near Sol" },
         { href: "/news/real-madrid-dubai-arena-to-sol-metro", label: "From Movistar Arena to Sol (Metro L2): Real Madrid v Dubai, Tue 29 Dec" },
         { href: "/news/real-madrid-dubai-basketball-christmas-week-sol", label: "Christmas week: watch Real Madrid v Dubai near Sol" },
@@ -149,6 +150,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-dubai-previa-hora-llegada-sol", label: "Previa y a qué hora llegar (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-despues-del-partido-sol", label: "Después del partido: continuar la noche junto a Sol" },
         { href: "/es/noticias/real-madrid-dubai-movistar-arena-a-sol-metro", label: "De Movistar Arena a Sol (Metro L2): Real Madrid–Dubai, mar 29 dic" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-semana-navidad-sol", label: "Semana de Navidad: el Real Madrid–Dubai en Sol" },

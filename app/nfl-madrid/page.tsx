@@ -185,6 +185,10 @@ export default function NflMadridPage() {
               Sunday 27 Dec: 19:00 games to 49ers–Chiefs 22:25
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-16-us-fans-madrid-time-zones-sol" className="text-cream underline">
+              US fans in Madrid: Week 16 ET/PT to Madrid time guide
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-16-saturday-night-sol" className="text-cream underline">
               Saturday night Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
             </Link>

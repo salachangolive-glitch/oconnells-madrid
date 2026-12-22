@@ -186,6 +186,10 @@ export default function NflMadridPageEs() {
               Domingo 27 dic: de las 19:00 a 49ers–Chiefs 22:25
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-16-horarios-eeuu-madrid-sol" className="text-cream underline">
+              Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-16-sabado-noche-sol" className="text-cream underline">
               Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
             </Link>

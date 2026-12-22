@@ -77,6 +77,8 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/real-madrid-olympiacos-sol-to-arena-metro", "/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro", "2027-01-07T20:45:00+01:00"),
   ...pair("/news/nfl-week-16-saturday-night-sol", "/es/noticias/nfl-semana-16-sabado-noche-sol", "2026-12-27T02:00:00+01:00"),
   ...pair("/news/real-madrid-dubai-after-the-game-sol", "/es/noticias/real-madrid-dubai-despues-del-partido-sol", "2026-12-29T21:00:00+01:00"),
+  ...pair("/news/nfl-week-16-us-fans-madrid-time-zones-sol", "/es/noticias/nfl-semana-16-horarios-eeuu-madrid-sol", "2026-12-28T02:20:00+01:00"),
+  ...pair("/news/real-madrid-dubai-pre-game-arrival-times-sol", "/es/noticias/real-madrid-dubai-previa-hora-llegada-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/nfl-week-17-lions-bears-late-games-sol", "/es/noticias/nfl-semana-17-lions-bears-noche-sol", "2027-01-03T22:25:00+01:00"),
   ...pair("/news/real-madrid-olympiacos-pre-game-sol-thursday", "/es/noticias/real-madrid-olympiacos-previa-jueves-sol", "2027-01-07T20:45:00+01:00"),
   ...pair("/news/nfl-week-16-post-christmas-weekend-sol", "/es/noticias/nfl-semana-16-finde-tras-navidad-sol", "2026-12-27T22:25:00+01:00"),
