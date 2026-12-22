@@ -9,7 +9,7 @@ import { ADDRESS, HOURS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 export const metadata = buildMetadata({
   title: "Estudiantes Erasmus Madrid: noche universitaria junto a Sol",
   description:
-    "Estudiantes Erasmus Madrid y de intercambio: noche universitaria el jueves 10 de diciembre junto a la Puerta del Sol, en O'Connell St, Espoz y Mina 7.",
+    "Estudiantes Erasmus e internacionales en Madrid: cada jueves desde las 18:00 junto a la Puerta del Sol, en O'Connell St, Espoz y Mina 7. Chupitos a 1 €.",
   path: "/es/erasmus",
   locale: "es",
 });
@@ -17,13 +17,13 @@ export const metadata = buildMetadata({
 export default function EsErasmusPage() {
   return (
     <PageShell locale="es" altLangHref="/erasmus">
-      {/* Convocatoria universitaria jueves 10 dic 2026 (P0 dueño vía DG, 9 dic). WebPage schema. */}
+      {/* Evergreen: cada jueves (DG 22 dic 2026). WebPage schema. */}
       <JsonLd
         data={hubWebPageJsonLd({
           path: "/es/erasmus",
           name: "Estudiantes Erasmus Madrid: noche universitaria junto a Sol | O'Connell St",
           description:
-            "Estudiantes Erasmus Madrid y de intercambio: noche universitaria el jueves 10 de diciembre junto a la Puerta del Sol, en O'Connell St, Espoz y Mina 7.",
+            "Estudiantes Erasmus e internacionales en Madrid: cada jueves desde las 18:00 junto a la Puerta del Sol, en O'Connell St, Espoz y Mina 7. Chupitos a 1 €.",
           locale: "es",
         })}
       />
@@ -32,12 +32,12 @@ export default function EsErasmusPage() {
         title="Erasmus en Madrid: los jueves, junto a Sol"
         lead="Estudiantes Erasmus, visitantes y gente de todas partes acaban en este pub irlandés, a un paso de la Puerta del Sol. El jueves es la noche en que el ambiente internacional llena la barra."
       />
-      {/* Convocatoria universitaria jueves 10 dic 2026 (P0 dueño vía DG, 9 dic; TAREAS.md 09/12). Solo promo fija: chupitos del jueves a 1 €. */}
-      <Section title="Jueves 10 de diciembre: noche universitaria junto a Sol">
+      {/* Evergreen: cada jueves (DG 22 dic 2026). Solo promo fija: chupitos del jueves a 1 €. */}
+      <Section title="Cada jueves: punto de encuentro internacional junto a Sol">
         <p>
-          Este jueves 10 de diciembre, {SITE_NAME} abre a las{" "}
+          Cada jueves, {SITE_NAME} abre a las{" "}
           {HOURS.monThu.open}. Si eres estudiante Erasmus en Madrid o estás de
-          intercambio, pásate por una noche universitaria junto a Sol y queda
+          intercambio, pásate por el punto de encuentro internacional y Erasmus junto a Sol y queda
           con otros estudiantes internacionales en este pub irlandés,{" "}
           {ADDRESS.full}.
         </p>
