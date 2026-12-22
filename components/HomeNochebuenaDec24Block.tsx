@@ -13,7 +13,6 @@ const COPY = {
     aria: "Christmas Eve 2026 at O'Connell St",
     alt: "Christmas Eve banner: 24 December from 6 pm at O'Connell's, Calle de Espoz y Mina 7 near Puerta del Sol",
     headline: "Christmas Eve at O'Connell's",
-    date: "Thursday 24 December · From 18:00",
     body: "O'Connell St is the only venue announced for Christmas Eve: Calle de Espoz y Mina 7, steps from Puerta del Sol.",
     detailsHref: "/news/christmas-eve-oconnells-sol",
     detailsLabel: "Christmas Eve details",
@@ -22,12 +21,29 @@ const COPY = {
     aria: "Nochebuena 2026 en O'Connell St",
     alt: "Cartel de Nochebuena: 24 de diciembre desde las 18:00 en O'Connell's, Calle de Espoz y Mina 7 junto a Puerta del Sol",
     headline: "Nochebuena en O'Connell's",
-    date: "Jueves 24 de diciembre · Desde las 18:00",
     body: "O'Connell St es el único local anunciado para Nochebuena: Calle de Espoz y Mina 7, a pocos pasos de Puerta del Sol.",
     detailsHref: "/es/noticias/nochebuena-oconnells-sol",
     detailsLabel: "Detalles de Nochebuena",
   },
 } as const;
+
+/** EN date at text-xs collapsed spaces on some mobile fonts; flex segments keep gaps visible. */
+function NochebuenaDateLine({ locale }: { locale: "en" | "es" }) {
+  const parts =
+    locale === "en"
+      ? (["Thursday 24 December", "·", "From 18:00"] as const)
+      : (["Jueves 24 de diciembre", "·", "Desde las 18:00"] as const);
+  return (
+    <p
+      className="mt-1 flex flex-wrap items-center justify-center gap-x-1.5 text-sm font-sans font-semibold tracking-normal text-cream sm:text-base"
+      data-home-nochebuena-date=""
+    >
+      <span>{parts[0]}</span>
+      <span aria-hidden="true">{parts[1]}</span>
+      <span>{parts[2]}</span>
+    </p>
+  );
+}
 
 export function HomeNochebuenaDec24Block({ locale }: { locale: "en" | "es" }) {
   const now = agendaBuildNow().getTime();
@@ -61,7 +77,7 @@ export function HomeNochebuenaDec24Block({ locale }: { locale: "en" | "es" }) {
             <h2 className="font-serif text-base font-bold leading-snug tracking-wide text-gold sm:text-lg">
               {c.headline}
             </h2>
-            <p className="mt-1 text-xs font-semibold text-cream sm:text-sm">{c.date}</p>
+            <NochebuenaDateLine locale={locale} />
             <p className="mt-1.5 text-xs leading-relaxed text-cream-muted sm:text-sm">{c.body}</p>
             <div className="mt-2.5 flex flex-wrap items-center justify-center gap-3 sm:mt-3">
               <DirectionsButton locale={locale} className="!px-4 !py-2 text-sm" />
