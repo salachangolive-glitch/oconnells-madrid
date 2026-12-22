@@ -209,6 +209,7 @@ export function FixtureStrip({
       </div>
       {!weekendHome ? (
         <>
+          <CompetitionLines locale={locale} competition="nfl" windowOnly={windowOnly} />
           <CompetitionLines locale={locale} competition="pl" windowOnly={windowOnly} />
           <CompetitionLines locale={locale} competition="ligue1" windowOnly={windowOnly} />
           <CompetitionLines locale={locale} competition="seriea" windowOnly={windowOnly} />

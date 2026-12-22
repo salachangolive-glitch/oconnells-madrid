@@ -38,6 +38,11 @@ const COMPETITIONS = {
     en: "Confirmed Serie A in the next 7 days, Madrid time:",
     es: "Serie A confirmada en los próximos 7 días, hora de Madrid:",
   },
+  nfl: {
+    name: "NFL",
+    en: "Confirmed NFL in the next 7 days, Madrid time:",
+    es: "NFL confirmada en los próximos 7 días, hora de Madrid:",
+  },
 } as const;
 
 export function CompetitionLines({
