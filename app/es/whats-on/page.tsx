@@ -450,6 +450,19 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Nochebuena 2026: único local anunciado O'Connell St Espoz y Mina 7, jue 24 dic desde 18:00 (P0 Nochebuena 22 dic 2026). */}
+      <DateBound throughYmd="2026-12-24">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Nochebuena, jueves 24 de diciembre de 2026:</strong> O&apos;Connell St en Calle de Espoz y Mina 7 junto a Puerta del Sol abre desde las 18:00 — el único local que anunciamos esa noche; Dubliners no abre por su cuenta.{" "}
+          <Link href="/es/noticias/nochebuena-oconnells-sol" className="text-gold underline">
+            Nochebuena en O&apos;Connell&apos;s
+          </Link>
+          {" · "}
+          <Link href="/news/christmas-eve-oconnells-sol" hrefLang="en" className="text-gold underline">
+            Christmas Eve (English)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid–Olympiacos, Euroliga J21: E2026 partido 210, 2027-01-07 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (comprobado 17 dic 2026 10:33). Artículo 17 dic 2026 (T-21), afición visitante del Olympiacos. */}
       <DateBound throughYmd="2027-01-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

@@ -1,17 +1,18 @@
 import type { MatchArticleData } from "@/components/MatchNewsArticle";
+import { NOCHEBUENA_HOME_FLYER_SRC } from "@/lib/nochebuena-dec24-home";
 
 /**
  * Christmas Eve (Nochebuena) 2026 at O'Connell St — single venue Espoz y Mina 7.
  * Thu 24 Dec 2026: doors from 18:00 (same Thursday window as site HOURS; no site-wide change).
  * Dubliners team joins O'Connell's team that night; Dubliners does not open separately.
- * P0 Ovidio 11 Dec 2026 23:20 Europe/Madrid.
+ * P0 Ovidio 11 Dec 2026 23:20; Nochebuena copy refresh 22 Dec 2026 ~19:30 Europe/Madrid.
  */
 export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
   paths: {
     en: "/news/christmas-eve-oconnells-sol",
     es: "/es/noticias/nochebuena-oconnells-sol",
   },
-  published: "2026-12-11T23:20:00+01:00",
+  published: "2026-12-22T19:30:00+01:00",
   startDate: "2026-12-24T18:00:00+01:00",
   sport: "Event",
   sportsEventName: "Christmas Eve at O'Connell St",
@@ -19,6 +20,8 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
   awayTeam: "Christmas Eve",
   venue: "O'Connell St",
   venueLocality: "Madrid",
+  interiorSrc: NOCHEBUENA_HOME_FLYER_SRC,
+  interiorPosition: "object-center",
   copy: {
     en: {
       title: "Christmas Eve at O'Connell's: open 24 December from 18:00 near Sol",
@@ -33,9 +36,9 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
         {
           title: "One venue for the night",
           list: [
-            "O'Connell St, Calle de Espoz y Mina 7, 28012 Madrid",
+            "Only announced venue for Christmas Eve: O'Connell St, Calle de Espoz y Mina 7, 28012 Madrid",
             "Thursday 24 December 2026, doors from 18:00 (Madrid time)",
-            "Dubliners and O'Connell's teams together at Espoz y Mina 7",
+            "Dubliners team at Espoz y Mina 7 that night; no separate Dubliners opening elsewhere",
           ],
           note: "Thursday-style hours (18:00–03:00) already apply on the site for weekdays; this page confirms we are open on the 24th from 18:00.",
         },
@@ -60,7 +63,7 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
         label: "Leer en español",
         lang: "es",
       },
-      alt: "Christmas Eve flyer: O'Connell's and Dubliners teams together at Espoz y Mina 7, open 24 December from 18:00",
+      alt: "Christmas Eve home banner over a pub photo: 24 December from 6 pm, O'Connell's, Calle de Espoz y Mina 7",
     },
     es: {
       title: "Nochebuena en O'Connell's: abrimos el 24 de diciembre desde las 18:00 en Sol",
@@ -75,9 +78,9 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
         {
           title: "Una sola sede",
           list: [
-            "O'Connell St, Calle de Espoz y Mina 7, 28012 Madrid",
+            "Único local anunciado para Nochebuena: O'Connell St, Calle de Espoz y Mina 7, 28012 Madrid",
             "Jueves 24 de diciembre de 2026, puertas desde las 18:00 (hora de Madrid)",
-            "Equipos de Dubliners y O'Connell's juntos en Espoz y Mina 7",
+            "Equipo de Dubliners en Espoz y Mina 7 esa noche; sin apertura aparte de Dubliners en otra dirección",
           ],
           note: "El horario de jueves (18:00–03:00) ya figura en la web para entre semana; esta página confirma que abrimos el día 24 desde las 18:00.",
         },
@@ -102,7 +105,7 @@ export const CHRISTMAS_EVE_OCONNELLS: MatchArticleData = {
         label: "Read in English",
         lang: "en",
       },
-      alt: "Cartel Nochebuena: equipos de O'Connell's y Dubliners juntos en Espoz y Mina 7, abierto el 24 de diciembre desde las 18:00",
+      alt: "Banner de portada Nochebuena sobre foto del pub: 24 de diciembre desde las 18:00, O'Connell's, Calle de Espoz y Mina 7",
     },
   },
 };
