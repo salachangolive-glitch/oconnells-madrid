@@ -35,6 +35,15 @@ export default function EsWhatsOnPage() {
       </p>
 
       <PostMatchBanner locale="es" />
+      <DateBound throughYmd="2026-12-24">
+        <p className="mb-6 rounded-md border border-gold/30 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base">
+          <strong className="text-gold">Nochebuena en O&apos;Connell&apos;s — Jueves 24 de diciembre desde las 18:00:</strong>{" "}
+          O&apos;Connell St (Calle de Espoz y Mina 7, a pocos pasos de Puerta del Sol) es el único establecimiento abierto para Nochebuena.{" "}
+          <Link href="/es/noticias/nochebuena-oconnells-sol" className="text-gold underline">
+            Detalles de Nochebuena
+          </Link>
+        </p>
+      </DateBound>
       {/* Nations Championship sáb 21 nov: bloque destacado, se oculta solo después del 21 nov (Madrid). */}
       <RugbyHomeBanner locale="es" />
       <RugbyFinalsWeekendBanner locale="es" />

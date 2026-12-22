@@ -34,6 +34,15 @@ export default function WhatsOnPage() {
       </p>
 
       <PostMatchBanner locale="en" />
+      <DateBound throughYmd="2026-12-24">
+        <p className="mb-6 rounded-md border border-gold/30 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base">
+          <strong className="text-gold">Christmas Eve at O&apos;Connell&apos;s — Thursday 24 December from 18:00:</strong>{" "}
+          O&apos;Connell St (Calle de Espoz y Mina 7, steps from Puerta del Sol) is the only venue open for Christmas Eve.{" "}
+          <Link href="/news/christmas-eve-oconnells-sol" className="text-gold underline">
+            Christmas Eve details
+          </Link>
+        </p>
+      </DateBound>
       {/* Nations Championship Sat 21 Nov: featured block, auto-hides after 21 Nov (Madrid). */}
       <RugbyHomeBanner locale="en" />
       <RugbyFinalsWeekendBanner locale="en" />
