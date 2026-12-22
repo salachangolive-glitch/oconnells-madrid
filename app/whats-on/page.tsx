@@ -459,6 +459,19 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Christmas Eve 2026: only O'Connell St Espoz y Mina 7 announced, Thu 24 Dec from 18:00 (P0 Nochebuena 22 Dec 2026). */}
+      <DateBound throughYmd="2026-12-24">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Christmas Eve, Thursday 24 December 2026:</strong> O&apos;Connell St at Calle de Espoz y Mina 7 near Puerta del Sol opens from 18:00 — the only venue we announce that night; Dubliners does not open separately.{" "}
+          <Link href="/news/christmas-eve-oconnells-sol" className="text-gold underline">
+            Christmas Eve at O&apos;Connell&apos;s
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nochebuena-oconnells-sol" hrefLang="es" className="text-gold underline">
+            Nochebuena (Español)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid v Olympiacos, EuroLeague R21: E2026 game 210, localDate 2027-01-07T20:45:00, confirmedDate/confirmedHour true, MOVISTAR ARENA (re-checked 17 Dec 2026 10:33). Article 17 Dec 2026 (T-21), visiting Olympiacos fans. */}
       <DateBound throughYmd="2027-01-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
