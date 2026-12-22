@@ -86,6 +86,8 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/weekend-matches-18-21-december-sol", "/es/noticias/partidos-finde-18-21-diciembre-sol", "2026-12-21T21:00:00+01:00"),
   ...pair("/news/nfl-christmas-day-friday-25-december-sol", "/es/noticias/nfl-dia-navidad-viernes-25-diciembre-sol", "2026-12-25T22:30:00+01:00"),
   ...pair("/news/premier-league-boxing-day-saturday-26-december-sol", "/es/noticias/premier-league-boxing-day-sabado-26-diciembre-sol", "2026-12-26T21:00:00+01:00"),
+  ...pair("/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol", "/es/noticias/premier-league-jornada-18-martes-miercoles-29-30-diciembre-sol", "2026-12-30T21:15:00+01:00"),
+  ...pair("/news/copa-del-rey-octavos-january-2027-sol", "/es/noticias/copa-del-rey-octavos-enero-2027-sol", "2027-01-07T21:00:00+01:00"),
   ...pair("/news/real-madrid-valencia-basket-before-game-sol-to-arena", "/es/noticias/real-madrid-valencia-basket-antes-del-partido-sol-al-pabellon", "2026-12-17T20:45:00+01:00"),
   ...pair("/news/real-madrid-valencia-basket-after-game-arena-to-sol", "/es/noticias/real-madrid-valencia-basket-despues-partido-pabellon-a-sol", "2026-12-17T20:45:00+01:00"),
   ...pair("/news/real-madrid-dubai-tip-off-time-madrid-dubai-sol", "/es/noticias/real-madrid-dubai-hora-madrid-y-dubai-sol", "2026-12-29T21:00:00+01:00"),

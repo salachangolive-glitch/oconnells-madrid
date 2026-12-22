@@ -403,6 +403,32 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Premier MW18 Tue 29 & Wed 30 Dec 2026: ESPN eng.1 scoreboard 20261229–20261230 (read 22 Dec 2026 09:30). Deactivate after last kick-off night → through Wed 30 Dec. */}
+      <DateBound throughYmd="2026-12-30">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Premier League matchweek 18:</strong> Tuesday 29 and Wednesday 30 December — ten evening games at 20:30 and 21:15 Madrid time, live on our screens from 18:00 at Espoz y Mina 7.{" "}
+          <Link href="/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol" className="text-gold underline">
+            Premier MW18: Tue 29 &amp; Wed 30 Dec near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/premier-league-jornada-18-martes-miercoles-29-30-diciembre-sol" hrefLang="es" className="text-gold underline">
+            Premier jornada 18 (Español)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Copa del Rey octavos 5–7 Jan 2027: rfef.es octavos announcement (read 22 Dec 2026). Through Thu 7 Jan; Antequera 16:30 mié 6 omitted (before doors). */}
+      <DateBound throughYmd="2027-01-07">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Copa del Rey round of 16:</strong> single-leg ties 5–7 January 2027 — meeting point near Sol, published hours, live on our screens at RFEF kick-off times.{" "}
+          <Link href="/news/copa-del-rey-octavos-january-2027-sol" className="text-gold underline">
+            Copa octavos: 5–7 Jan near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/copa-del-rey-octavos-enero-2027-sol" hrefLang="es" className="text-gold underline">
+            Copa octavos (Español)
+          </Link>
+        </p>
+      </DateBound>
       {/* Virtus Bologna v Real Madrid, EuroLeague R19: E2026 game 185, localDate 2026-12-22T20:30:00, confirmedDate/confirmedHour true, UNIPOL HALL Bologna (re-checked 22 Dec 2026 08:00). */}
       <DateBound throughYmd="2026-12-22">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

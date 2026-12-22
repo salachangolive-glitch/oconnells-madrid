@@ -403,6 +403,32 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Premier jornada 18 mar 29 y mié 30 dic 2026: ESPN eng.1 scoreboard 20261229–20261230 (lectura 22 dic 2026 09:30). Desactivar tras la noche del mié 30 → throughYmd 2026-12-30. */}
+      <DateBound throughYmd="2026-12-30">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Premier League jornada 18:</strong> martes 29 y miércoles 30 de diciembre — diez partidos de tarde-noche a las 20:30 y 21:15 hora de Madrid, en directo en nuestras pantallas desde las 18:00 en Espoz y Mina 7.{" "}
+          <Link href="/es/noticias/premier-league-jornada-18-martes-miercoles-29-30-diciembre-sol" className="text-gold underline">
+            Premier jornada 18: mar 29 y mié 30 dic en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol" hrefLang="en" className="text-gold underline">
+            Premier MW18 (English)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Copa del Rey octavos 5–7 ene 2027: rfef.es octavos (lectura 22 dic 2026). Hasta jue 7 ene; Antequera 16:30 mié 6 fuera (antes de apertura). */}
+      <DateBound throughYmd="2027-01-07">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Copa del Rey octavos de final:</strong> eliminatorias 5–7 de enero de 2027 — punto de encuentro junto a Sol, horario publicado, en directo en nuestras pantallas a la hora RFEF.{" "}
+          <Link href="/es/noticias/copa-del-rey-octavos-enero-2027-sol" className="text-gold underline">
+            Copa octavos: 5–7 ene junto a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/copa-del-rey-octavos-january-2027-sol" hrefLang="en" className="text-gold underline">
+            Copa round of 16 (English)
+          </Link>
+        </p>
+      </DateBound>
       {/* Virtus Bolonia–Real Madrid, Euroliga J19: E2026 partido 185, localDate 2026-12-22T20:30:00, confirmedDate/confirmedHour true, UNIPOL HALL Bolonia (comprobado 22 dic 2026 08:00). */}
       <DateBound throughYmd="2026-12-22">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
