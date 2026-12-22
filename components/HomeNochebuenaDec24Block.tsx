@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { agendaBuildNow } from "@/lib/fixtures";
 import { DirectionsButton } from "@/components/HowToGetHere";
 import {
@@ -7,26 +8,37 @@ import {
   nochebuenaHomeActive,
 } from "@/lib/nochebuena-dec24-home";
 
-/** Home cover EN+ES: English notice only (Ovidio 12 Dec 2026). Mandatory phrases appear once across flyer + HTML. */
-const HEADLINE = "Christmas Eve at O'Connell's";
-const TEAM_LINE = "The Dubliners team will join us at O'Connell's.";
-const VENUE_LINE = "One venue: O'Connell St, Calle de Espoz y Mina 7, by Puerta del Sol.";
-const FLYER_ALT =
-  "Compact Christmas Eve banner: Dubliners staff with O'Connell St at Espoz y Mina 7 near Puerta del Sol";
-const SECTION_ARIA = "Christmas Eve 2026 notice at O'Connell St";
+const COPY = {
+  en: {
+    aria: "Christmas Eve 2026 at O'Connell St",
+    alt: "Christmas Eve banner: 24 December from 6 pm at O'Connell's, Calle de Espoz y Mina 7 near Puerta del Sol",
+    headline: "Christmas Eve at O'Connell's · Thursday 24 December from 18:00",
+    body: "O'Connell St is the only venue open for Christmas Eve: Thursday 24 December from 18:00 at Calle de Espoz y Mina 7, steps from Puerta del Sol.",
+    detailsHref: "/news/christmas-eve-oconnells-sol",
+    detailsLabel: "Christmas Eve details",
+  },
+  es: {
+    aria: "Nochebuena 2026 en O'Connell St",
+    alt: "Cartel de Nochebuena: 24 de diciembre desde las 18:00 en O'Connell's, Calle de Espoz y Mina 7 junto a Puerta del Sol",
+    headline: "Nochebuena en O'Connell's · Jueves 24 de diciembre desde las 18:00",
+    body: "O'Connell St es el único establecimiento abierto para Nochebuena: jueves 24 de diciembre desde las 18:00 en Calle de Espoz y Mina 7, a pocos pasos de Puerta del Sol.",
+    detailsHref: "/es/noticias/nochebuena-oconnells-sol",
+    detailsLabel: "Detalles de Nochebuena",
+  },
+} as const;
 
 export function HomeNochebuenaDec24Block({ locale }: { locale: "en" | "es" }) {
-  void locale;
   const now = agendaBuildNow().getTime();
   if (!nochebuenaHomeActive(now)) return null;
   if (now >= NOCHEBUENA_HOME_HIDE_MS) return null;
+  const c = COPY[locale];
 
   return (
     <>
       <section
         className="w-full border-b border-gold/30 bg-[#140a10]"
         data-home-nochebuena-2026="1"
-        aria-label={SECTION_ARIA}
+        aria-label={c.aria}
         suppressHydrationWarning
       >
         <div className="mx-auto w-full max-w-3xl px-4 py-2.5 sm:px-6 sm:py-3">
@@ -35,23 +47,29 @@ export function HomeNochebuenaDec24Block({ locale }: { locale: "en" | "es" }) {
               src={NOCHEBUENA_HOME_FLYER_SRC}
               width={1080}
               height={576}
-              alt={FLYER_ALT}
+              alt={c.alt}
               decoding="async"
               fetchPriority="high"
-              className="block w-full rounded-md border border-gold/25 shadow-md"
+              className="block h-auto w-full rounded-md border border-gold/25 shadow-md"
               data-home-nochebuena-flyer
             />
           </div>
           <div className="mx-auto mt-2.5 max-w-md text-center sm:mt-3">
             <h2 className="font-serif text-base font-bold leading-snug tracking-wide text-gold sm:text-lg">
-              {HEADLINE}
+              {c.headline}
             </h2>
             <p className="mt-1.5 text-xs leading-relaxed text-cream-muted sm:text-sm">
-              {TEAM_LINE} {VENUE_LINE}
+              {c.body}
             </p>
-            <p className="mt-2.5 sm:mt-3">
-              <DirectionsButton locale="en" className="!px-4 !py-2 text-sm" />
-            </p>
+            <div className="mt-2.5 flex flex-wrap items-center justify-center gap-3 sm:mt-3">
+              <DirectionsButton locale={locale} className="!px-4 !py-2 text-sm" />
+              <Link
+                href={c.detailsHref}
+                className="text-xs font-medium text-gold underline underline-offset-4 hover:text-cream sm:text-sm"
+              >
+                {c.detailsLabel}
+              </Link>
+            </div>
           </div>
         </div>
       </section>
