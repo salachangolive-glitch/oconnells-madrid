@@ -446,19 +446,6 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* Virtus Bolonia–Real Madrid, Euroliga J19: E2026 partido 185, localDate 2026-12-22T20:30:00, confirmedDate/confirmedHour true, UNIPOL HALL Bolonia (comprobado 22 dic 2026 08:00). */}
-      <DateBound throughYmd="2026-12-22">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Euroliga, martes 22 de diciembre de 2026:</strong> Virtus Bolonia–Real Madrid a las 20:30 (Unipol Hall, Bolonia). Punto de encuentro junto a Sol desde las 18:00 — en directo en nuestras pantallas.{" "}
-          <Link href="/es/noticias/virtus-bologna-real-madrid-martes-noche-sol" className="text-gold underline">
-            Virtus–Real Madrid: martes por la noche en Sol
-          </Link>
-          {" · "}
-          <Link href="/news/virtus-bologna-real-madrid-tuesday-night-sol" hrefLang="en" className="text-gold underline">
-            Virtus v Real Madrid (English)
-          </Link>
-        </p>
-      </DateBound>
       {/* Nochebuena 2026: único local anunciado O'Connell St Espoz y Mina 7, jue 24 dic desde 18:00 (P0 Nochebuena 22 dic 2026). */}
       <DateBound throughYmd="2026-12-24">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">

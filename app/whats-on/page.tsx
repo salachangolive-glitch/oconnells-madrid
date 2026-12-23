@@ -446,19 +446,6 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* Virtus Bologna v Real Madrid, EuroLeague R19: E2026 game 185, localDate 2026-12-22T20:30:00, confirmedDate/confirmedHour true, UNIPOL HALL Bologna (re-checked 22 Dec 2026 08:00). */}
-      <DateBound throughYmd="2026-12-22">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">EuroLeague, Tuesday 22 December 2026:</strong> Virtus Bologna v Real Madrid at 20:30 (Unipol Hall, Bologna). Fans&apos; meeting point near Sol from 18:00 — live on our screens.{" "}
-          <Link href="/news/virtus-bologna-real-madrid-tuesday-night-sol" className="text-gold underline">
-            Virtus v Real Madrid: Tuesday night near Sol
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/virtus-bologna-real-madrid-martes-noche-sol" hrefLang="es" className="text-gold underline">
-            Virtus–Real Madrid (Español)
-          </Link>
-        </p>
-      </DateBound>
       {/* Christmas Eve 2026: only O'Connell St Espoz y Mina 7 announced, Thu 24 Dec from 18:00 (P0 Nochebuena 22 Dec 2026). */}
       <DateBound throughYmd="2026-12-24">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
