@@ -337,6 +337,10 @@ export default function EsWhatsOnPage() {
             Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol" className="text-gold underline">
+            Punto de encuentro Navidad vie 25 dic: Packers–Bears 19:00 y Bills–Broncos 22:30
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
             Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
           </Link>

@@ -79,6 +79,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/real-madrid-dubai-after-the-game-sol", "/es/noticias/real-madrid-dubai-despues-del-partido-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/nfl-week-16-us-fans-madrid-time-zones-sol", "/es/noticias/nfl-semana-16-horarios-eeuu-madrid-sol", "2026-12-28T02:20:00+01:00"),
   ...pair("/news/real-madrid-dubai-pre-game-arrival-times-sol", "/es/noticias/real-madrid-dubai-previa-hora-llegada-sol", "2026-12-29T21:00:00+01:00"),
+  ...pair("/news/nfl-christmas-day-packers-bears-bills-broncos-meeting-point-sol", "/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol", "2026-12-25T22:30:00+01:00"),
   ...pair("/news/nfl-week-16-49ers-chiefs-late-window-sol", "/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol", "2026-12-27T22:25:00+01:00"),
   ...pair("/news/real-madrid-dubai-watch-without-ticket-sol", "/es/noticias/real-madrid-dubai-ver-sin-entrada-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/nfl-week-17-early-sunday-games-19h-sol", "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", "2027-01-03T19:00:00+01:00"),

@@ -156,6 +156,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/nfl-semana-16-horarios-eeuu-madrid-sol": "2026-12-28",
   "/news/real-madrid-dubai-pre-game-arrival-times-sol": "2026-12-29",
   "/es/noticias/real-madrid-dubai-previa-hora-llegada-sol": "2026-12-29",
+  "/news/nfl-christmas-day-packers-bears-bills-broncos-meeting-point-sol": "2026-12-25",
+  "/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol": "2026-12-25",
   "/news/nfl-week-16-49ers-chiefs-late-window-sol": "2026-12-27",
   "/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol": "2026-12-27",
   "/news/real-madrid-dubai-watch-without-ticket-sol": "2026-12-29",
