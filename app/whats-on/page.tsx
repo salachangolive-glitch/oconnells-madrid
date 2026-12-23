@@ -337,6 +337,10 @@ export default function WhatsOnPage() {
             US fans in Madrid: Week 16 ET/PT to Madrid time guide
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-gold underline">
+            Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-16-saturday-night-sol" className="text-gold underline">
             Saturday night Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
           </Link>
@@ -352,6 +356,10 @@ export default function WhatsOnPage() {
           <strong className="text-cream">NFL Week 17, New Year&apos;s Sunday 3 January:</strong> seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05 Raiders at Cardinals, 22:25 Lions at Bears (Madrid time). Fans&apos; meeting point less than a minute from Sol, open 16:00–03:00, live on our screens.{" "}
           <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-gold underline">
             NFL Week 17: New Year&apos;s Sunday near Sol
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-17-early-sunday-games-19h-sol" className="text-gold underline">
+            Early window 19:00: seven confirmed games
           </Link>
           {" · "}
           <Link href="/news/nfl-week-17-lions-bears-late-games-sol" className="text-gold underline">
@@ -409,6 +417,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-dubai-pre-game-arrival-times-sol" className="text-gold underline">
             Pre-game plan &amp; what time to arrive (Tue 29 Dec)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-watch-without-ticket-sol" className="text-gold underline">
+            Watch live near Sol without a ticket
           </Link>
           {" · "}
           <Link href="/news/real-madrid-dubai-after-the-game-sol" className="text-gold underline">
@@ -473,6 +485,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-olympiacos-pre-game-sol-thursday" className="text-gold underline">
             Pre-game plan &amp; what time to arrive (Thu 7 Jan)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-after-the-game-sol" className="text-gold underline">
+            After the game near Sol (Metro L2)
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" hrefLang="es" className="text-gold underline">

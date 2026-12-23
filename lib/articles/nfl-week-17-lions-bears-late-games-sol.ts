@@ -65,6 +65,7 @@ export const NFL_WEEK17_LIONS_BEARS_LATE: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 17 near Sol",
       links: [
+        { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): seven confirmed Week 17 games" },
         { href: "/news/nfl-week-17-new-year-sunday-sol", label: "NFL Week 17 New Year's Sunday: full 3 Jan schedule" },
         { href: "/nfl-madrid", label: "NFL in Madrid hub" },
         { href: "/whats-on", label: "What's On" },
@@ -117,6 +118,7 @@ export const NFL_WEEK17_LIONS_BEARS_LATE: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 17 en Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los siete partidos confirmados de la semana 17" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "NFL semana 17 domingo de Año Nuevo: horarios completos" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/whats-on", label: "What's On" },

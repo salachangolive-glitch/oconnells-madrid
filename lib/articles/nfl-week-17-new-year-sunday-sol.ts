@@ -71,6 +71,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): seven confirmed Week 17 games" },
         { href: "/news/nfl-week-17-lions-bears-late-games-sol", label: "Late window: Raiders–Cardinals 22:05 & Lions–Bears 22:25" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/news/nfl-week-16-christmas-in-madrid-sol", label: "NFL Week 16: Christmas in Madrid, Sat 26 and Sun 27 Dec" },
@@ -124,6 +125,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los siete partidos confirmados de la semana 17" },
         { href: "/es/noticias/nfl-semana-17-lions-bears-noche-sol", label: "Franja nocturna: Raiders–Cardinals 22:05 y Lions–Bears 22:25" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", label: "NFL semana 16: Navidad en Madrid, sáb 26 y dom 27 dic" },

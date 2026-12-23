@@ -61,6 +61,7 @@ export const RM_OLYMPIACOS_PRE_GAME_THURSDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More on Real Madrid v Olympiacos",
       links: [
+        { href: "/news/real-madrid-olympiacos-after-the-game-sol", label: "After the game near Sol: Movistar Arena to Sol on Metro line 2" },
         { href: "/news/real-madrid-olympiacos-fans-meeting-point-sol", label: "Olympiacos fans in Madrid: meeting point near Sol" },
         { href: "/news/real-madrid-olympiacos-sol-to-arena-metro", label: "Sol to Movistar Arena by Metro line 2" },
         { href: "/whats-on", label: "What's On" },
@@ -112,6 +113,7 @@ export const RM_OLYMPIACOS_PRE_GAME_THURSDAY: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre el Real Madrid–Olympiacos",
       links: [
+        { href: "/es/noticias/real-madrid-olympiacos-despues-del-partido-sol", label: "Después del partido junto a Sol: del Movistar Arena en Metro línea 2" },
         { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Afición del Olympiacos en Madrid: punto de encuentro en Sol" },
         { href: "/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro", label: "De Sol al Movistar Arena en Metro línea 2" },
         { href: "/es/whats-on", label: "What's On" },

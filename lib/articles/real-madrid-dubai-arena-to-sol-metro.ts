@@ -61,6 +61,7 @@ export const RM_DUBAI_ARENA_TO_SOL_METRO: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More on Real Madrid v Dubai",
       links: [
+        { href: "/news/real-madrid-dubai-watch-without-ticket-sol", label: "Watch live near Sol without an arena ticket (Tue 29 Dec, 21:00)" },
         { href: "/news/real-madrid-dubai-pre-game-arrival-times-sol", label: "Pre-game plan & what time to arrive (Tue 29 Dec)" },
         { href: "/news/real-madrid-dubai-after-the-game-sol", label: "After the game: continuing the night near Sol" },
         { href: "/news/real-madrid-dubai-basketball-fans-meeting-point-sol", label: "Fans' meeting point near Sol" },
@@ -114,6 +115,7 @@ export const RM_DUBAI_ARENA_TO_SOL_METRO: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre el Real Madrid–Dubai",
       links: [
+        { href: "/es/noticias/real-madrid-dubai-ver-sin-entrada-sol", label: "Ver el partido en directo junto a Sol sin entrada (mar 29 dic, 21:00)" },
         { href: "/es/noticias/real-madrid-dubai-previa-hora-llegada-sol", label: "Previa y a qué hora llegar (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-despues-del-partido-sol", label: "Después del partido: continuar la noche junto a Sol" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Punto de encuentro junto a Sol" },

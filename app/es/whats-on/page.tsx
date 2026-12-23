@@ -337,6 +337,10 @@ export default function EsWhatsOnPage() {
             Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
+            Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-sabado-noche-sol" className="text-gold underline">
             Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
           </Link>
@@ -352,6 +356,10 @@ export default function EsWhatsOnPage() {
           <strong className="text-cream">NFL semana 17, domingo de Año Nuevo 3 de enero:</strong> siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05 Cardinals–Raiders y 22:25 Bears–Lions (hora de Madrid). Punto de encuentro a menos de un minuto de Sol, abierto de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-gold underline">
             NFL semana 17: domingo de Año Nuevo en Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-17-partidos-domingo-19h-sol" className="text-gold underline">
+            Franja de las 19:00: siete partidos confirmados
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-17-lions-bears-noche-sol" className="text-gold underline">
@@ -409,6 +417,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-dubai-previa-hora-llegada-sol" className="text-gold underline">
             Previa y a qué hora llegar (mar 29 dic)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-ver-sin-entrada-sol" className="text-gold underline">
+            Ver en directo sin entrada junto a Sol
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-dubai-despues-del-partido-sol" className="text-gold underline">
@@ -473,6 +485,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-previa-jueves-sol" className="text-gold underline">
             Previa y a qué hora llegar (jue 7 ene)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-despues-del-partido-sol" className="text-gold underline">
+            Después del partido junto a Sol (Metro L2)
           </Link>
           {" · "}
           <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">

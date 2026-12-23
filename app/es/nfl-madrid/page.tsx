@@ -190,6 +190,10 @@ export default function NflMadridPageEs() {
               Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-cream underline">
+              Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-16-sabado-noche-sol" className="text-cream underline">
               Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
             </Link>
@@ -202,6 +206,10 @@ export default function NflMadridPageEs() {
             Cardinals–Raiders y 22:25 Bears–Lions — en directo en nuestras pantallas.{" "}
             <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-cream underline">
               NFL semana 17: domingo de Año Nuevo en Sol
+            </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-17-partidos-domingo-19h-sol" className="text-cream underline">
+              Franja de las 19:00: siete partidos confirmados
             </Link>
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-lions-bears-noche-sol" className="text-cream underline">

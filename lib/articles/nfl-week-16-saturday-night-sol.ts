@@ -61,6 +61,7 @@ export const NFL_WEEK16_SATURDAY_NIGHT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 16 near Sol",
       links: [
+        { href: "/news/nfl-week-16-49ers-chiefs-late-window-sol", label: "Sun 27 Dec late window: Titans–Raiders 22:05 & 49ers–Chiefs 22:25" },
         { href: "/news/nfl-week-16-us-fans-madrid-time-zones-sol", label: "US fans in Madrid: Week 16 ET/PT to Madrid time guide" },
         { href: "/news/nfl-week-16-sunday-27-december-sol", label: "Sunday 27 Dec: 19:00 games to 49ers–Chiefs 22:25" },
         { href: "/news/nfl-week-16-post-christmas-weekend-sol", label: "Post-Christmas NFL weekend: Sat 26 & Sun 27 Dec" },
@@ -113,6 +114,7 @@ export const NFL_WEEK16_SATURDAY_NIGHT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 16 en Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol", label: "Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25" },
         { href: "/es/noticias/nfl-semana-16-horarios-eeuu-madrid-sol", label: "Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16" },
         { href: "/es/noticias/nfl-semana-16-domingo-27-diciembre-sol", label: "Domingo 27 dic: de las 19:00 a 49ers–Chiefs 22:25" },
         { href: "/es/noticias/nfl-semana-16-finde-tras-navidad-sol", label: "Fin de semana tras Navidad: sáb 26 y dom 27 dic" },

@@ -189,6 +189,10 @@ export default function NflMadridPage() {
               US fans in Madrid: Week 16 ET/PT to Madrid time guide
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-cream underline">
+              Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-16-saturday-night-sol" className="text-cream underline">
               Saturday night Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
             </Link>
@@ -201,6 +205,10 @@ export default function NflMadridPage() {
             Raiders at Cardinals, 22:25 Lions at Bears — live on our screens.{" "}
             <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-cream underline">
               NFL Week 17: New Year&apos;s Sunday near Sol
+            </Link>
+            {" · "}
+            <Link href="/news/nfl-week-17-early-sunday-games-19h-sol" className="text-cream underline">
+              Early window 19:00: seven confirmed games
             </Link>
             {" · "}
             <Link href="/news/nfl-week-17-lions-bears-late-games-sol" className="text-cream underline">
