@@ -68,6 +68,7 @@ function buildJsonLd(locale: AtletiFenerLocale) {
           },
           homeTeam: { "@type": "SportsTeam", name: d.homeTeam },
           awayTeam: { "@type": "SportsTeam", name: d.awayTeam },
+          organizer: org,
         },
       },
     ],
