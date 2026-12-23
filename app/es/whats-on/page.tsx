@@ -619,6 +619,21 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      <div data-date-bound-wrap="">
+        <DateBound throughYmd="2027-01-27">
+          <p className="mb-6 text-sm text-cream-muted sm:text-base">
+            UEFA Champions League (mié 27 ene 2027, 21:00): Atlético de Madrid–Fenerbahçe SK —{" "}
+            <Link href="/news/atletico-madrid-fenerbahce-fans-meeting-point-sol" className="text-gold underline">
+              guía punto de encuentro en Sol (EN)
+            </Link>
+            {" · "}
+            <Link href="/tr/atletico-madrid-fenerbahce-bulusma-noktasi-sol" className="text-gold underline">
+              Türkçe rehber (TR)
+            </Link>
+            .
+          </p>
+        </DateBound>
+      </div>
       <p className="mb-6 text-sm text-cream-muted sm:text-base">
         Cómo funciona la etiqueta Confirmado en esta lista — solo hora de Madrid;
         pregunta en la barra:{" "}

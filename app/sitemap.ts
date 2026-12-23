@@ -18,8 +18,20 @@ function homeAlternates(base: string, path: string) {
   };
 }
 
-/** News pages: sitemap carries en/es/x-default alternates (hreflang). */
+/** News & TR pages: sitemap carries reciprocal alternates (hreflang). */
 function newsAlternates(base: string, path: string) {
+  const group = Object.values(HREFLANG_GROUPS).find(
+    (g) => g.tr && (g.en === path || g.tr === path),
+  );
+  if (group?.tr) {
+    return {
+      languages: {
+        en: `${base}${group.en}`,
+        tr: `${base}${group.tr}`,
+        "x-default": `${base}${group.en}`,
+      },
+    };
+  }
   const isNews = path.startsWith("/news/") || path.startsWith("/es/noticias/");
   if (!isNews) return undefined;
   const en = path.startsWith("/es/")

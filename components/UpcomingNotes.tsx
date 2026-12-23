@@ -84,13 +84,17 @@ const NOTES: { day: string; en?: [string, string]; es?: [string, string] }[] = [
   { day: "2026-12-28", en: ["/news/nfl-week-16-christmas-in-madrid-sol", "NFL Week 16 Monday night near Sol: Giants at Lions, 02:15 Madrid Tue 29 Dec"], es: ["/es/noticias/nfl-semana-16-navidad-en-madrid-sol", "NFL semana 16, lunes por la noche en Sol: Giants–Lions, 02:15 Madrid mar 29 dic"] },
   { day: "2027-01-03", en: ["/news/nfl-week-17-new-year-sunday-sol", "NFL Week 17 New Year's Sunday near Sol · Sun 3 Jan 2027"], es: ["/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", "NFL semana 17, domingo de Año Nuevo en Sol · dom 3 ene 2027"] },
   { day: "2026-12-31", en: ["/news/new-years-eve-sol-practical-guide", "New Year's Eve near Sol: practical guide · Thu 31 Dec"], es: ["/es/noticias/nochevieja-sol-guia-practica", "Nochevieja junto a Sol: guía práctica · jue 31 dic"] },
+  { day: "2027-01-27", en: ["/news/atletico-madrid-fenerbahce-fans-meeting-point-sol", "Atlético de Madrid v Fenerbahçe · Wed 27 Jan 2027 (21:00)"], es: ["/news/atletico-madrid-fenerbahce-fans-meeting-point-sol", "Atlético de Madrid–Fenerbahçe · mié 27 ene 2027 (21:00) (EN/TR)"] },
 ];
 
 export function UpcomingNotes({ locale = "en" }: { locale?: "en" | "es" }) {
   const today = madridTodayYmd(agendaBuildNow());
   const items = NOTES.filter((n) => n.day >= today)
-    .map((n) => (locale === "es" ? n.es : n.en))
-    .filter((x): x is [string, string] => Boolean(x));
+    .map((n) => {
+      const pair = locale === "es" ? n.es : n.en;
+      return pair ? { day: n.day, href: pair[0], label: pair[1] } : null;
+    })
+    .filter((x): x is { day: string; href: string; label: string } => Boolean(x));
   if (!items.length) return null;
   return (
     <section className="mb-12 max-w-2xl">
@@ -98,9 +102,9 @@ export function UpcomingNotes({ locale = "en" }: { locale?: "en" | "es" }) {
         {locale === "es" ? "Próximas notas de partido" : "Upcoming match notes"}
       </h2>
       <div className="pub-rule my-3" />
-      <ul className="space-y-1 text-sm sm:text-base">
-        {items.map(([href, label]) => (
-          <li key={href}>
+      <ul className="space-y-1 text-sm sm:text-base" data-date-bound-wrap="">
+        {items.map(({ day, href, label }) => (
+          <li key={href} data-date-bound="" data-through-ymd={day}>
             <Link href={href} className="text-gold underline">
               {label}
             </Link>

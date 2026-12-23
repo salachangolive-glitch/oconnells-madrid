@@ -91,6 +91,13 @@ export default function EsErasmusPage() {
             Cómo llegar
           </Link>
         </p>
+        <p>
+          ¿Llegas en el segundo cuatrimestre? Consulta nuestra{" "}
+          <Link href="/es/noticias/guia-bienvenida-erasmus-enero-2027-madrid-sol" className="text-gold underline">
+            guía de bienvenida Erasmus enero 2027 en Madrid centro
+          </Link>
+          .
+        </p>
         {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
         <p>
           Si estás en Madrid en Nochevieja, nuestra{" "}

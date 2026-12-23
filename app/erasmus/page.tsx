@@ -99,6 +99,13 @@ export default function ErasmusPage() {
           </Link>{" "}
           explains how to plan the night around the chimes.
         </p>
+        <p>
+          Arriving for the spring semester? Read our{" "}
+          <Link href="/news/erasmus-madrid-january-2027-welcome-guide-sol" className="text-gold underline">
+            Erasmus Madrid January 2027 welcome guide near Sol
+          </Link>
+          .
+        </p>
       </Section>
     </PageShell>
   );

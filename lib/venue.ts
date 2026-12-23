@@ -290,6 +290,8 @@ export const EN_PATHS = [
   "/news/barca-fans-madrid-basketball-clasico-sol",
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol",
   "/news/new-years-eve-sol-practical-guide",
+  "/news/atletico-madrid-fenerbahce-fans-meeting-point-sol",
+  "/news/erasmus-madrid-january-2027-welcome-guide-sol",
   "/news/where-to-watch-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol",
   "/news/before-after-bernabeu-nfl-sol",
@@ -449,6 +451,7 @@ export const ES_PATHS = [
   "/es/noticias/aficion-valencia-basket-jueves-movistar-sol",
   "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol",
   "/es/noticias/nochevieja-sol-guia-practica",
+  "/es/noticias/guia-bienvenida-erasmus-enero-2027-madrid-sol",
   "/es/noticias/donde-ver-nfl-madrid-sol",
   "/es/noticias/punto-encuentro-nfl-sol",
   "/es/noticias/antes-despues-bernabeu-nfl-sol",
@@ -479,7 +482,9 @@ export const DE_PATHS = [
 
 export const CA_PATHS = ["/ca/getafe-inter-escaldes-punt-trobada-sol"] as const;
 
-export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS, ...CA_PATHS] as const;
+export const TR_PATHS = ["/tr/atletico-madrid-fenerbahce-bulusma-noktasi-sol"] as const;
+
+export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS, ...CA_PATHS, ...TR_PATHS] as const;
 
 /** EN path → ES mirror (undefined = no ES page). */
 export const HREFLANG_PAIRS: Record<string, string | undefined> = {
@@ -629,6 +634,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
   "/news/real-madrid-barcelona-basketball-tonight-timeline-sol":
     "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol",
   "/news/new-years-eve-sol-practical-guide": "/es/noticias/nochevieja-sol-guia-practica",
+  "/news/erasmus-madrid-january-2027-welcome-guide-sol": "/es/noticias/guia-bienvenida-erasmus-enero-2027-madrid-sol",
   "/news/where-to-watch-nfl-madrid-sol": "/es/noticias/donde-ver-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol": "/es/noticias/punto-encuentro-nfl-sol",
   "/news/before-after-bernabeu-nfl-sol": "/es/noticias/antes-despues-bernabeu-nfl-sol",
@@ -652,7 +658,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
  */
 export const HREFLANG_GROUPS: Record<
   string,
-  { en: string; es?: string; de?: string; ca?: string; nl?: string; no?: string; lt?: string }
+  { en: string; es?: string; de?: string; ca?: string; nl?: string; no?: string; lt?: string; tr?: string }
 > = {
   /** Home EN/ES + German index /de (27 Oct 2026). */
   "/": {
@@ -696,6 +702,10 @@ export const HREFLANG_GROUPS: Record<
     en: "/ca/getafe-inter-escaldes-punt-trobada-sol",
     es: "/es/noticias/getafe-inter-escaldes-jueves-sol",
     ca: "/ca/getafe-inter-escaldes-punt-trobada-sol",
+  },
+  "/news/atletico-madrid-fenerbahce-fans-meeting-point-sol": {
+    en: "/news/atletico-madrid-fenerbahce-fans-meeting-point-sol",
+    tr: "/tr/atletico-madrid-fenerbahce-bulusma-noktasi-sol",
   },
 };
 

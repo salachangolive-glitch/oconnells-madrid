@@ -663,6 +663,21 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      <div data-date-bound-wrap="">
+        <DateBound throughYmd="2027-01-27">
+          <p className="mb-6 text-sm text-cream-muted sm:text-base">
+            UEFA Champions League (Wed 27 Jan 2027, 21:00): Atlético de Madrid v Fenerbahçe SK —{" "}
+            <Link href="/news/atletico-madrid-fenerbahce-fans-meeting-point-sol" className="text-gold underline">
+              meeting point guide near Sol (EN)
+            </Link>
+            {" · "}
+            <Link href="/tr/atletico-madrid-fenerbahce-bulusma-noktasi-sol" className="text-gold underline">
+              Türkçe buluşma noktası rehberi (TR)
+            </Link>
+            .
+          </p>
+        </DateBound>
+      </div>
       <p className="mb-6 text-sm text-cream-muted sm:text-base">
         How the Confirmed label works on this list — Madrid time only, ask which
         game at the bar:{" "}

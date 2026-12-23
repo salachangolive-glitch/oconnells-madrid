@@ -13,7 +13,7 @@ type BuildMetaOpts = {
   title: string;
   description: string;
   path: string;
-  locale?: "en" | "es" | "de";
+  locale?: "en" | "es" | "de" | "tr";
   /** When set, rel=canonical points here (self path if omitted). Used to consolidate overlapping hubs without 404. */
   canonicalPath?: string;
   /** When true, page stays reachable (200) but is omitted from index (e.g. pending channel). */
@@ -38,7 +38,7 @@ function resolveEnKey(path: string): string | undefined {
     return group?.[0];
   }
   const groupByPath = Object.entries(HREFLANG_GROUPS).find(([, g]) =>
-    [g.en, g.es, g.de, g.ca, g.nl, g.no, g.lt].filter(Boolean).includes(path),
+    [g.en, g.es, g.de, g.ca, g.nl, g.no, g.lt, g.tr].filter(Boolean).includes(path),
   );
   if (groupByPath) return groupByPath[0];
   return path;
@@ -60,6 +60,7 @@ function buildLanguages(path: string): Record<string, string> | undefined {
     if (group.no) languages.no = absoluteUrl(group.no);
     if (group.lt) languages.lt = absoluteUrl(group.lt);
     if (group.ca) languages.ca = absoluteUrl(group.ca);
+    if (group.tr) languages.tr = absoluteUrl(group.tr);
     return languages;
   }
 
@@ -97,7 +98,13 @@ export function buildMetadata({
   const languages = buildLanguages(path);
 
   const ogLocale =
-    locale === "es" ? "es_ES" : locale === "de" ? "de_DE" : "en_GB";
+    locale === "es"
+      ? "es_ES"
+      : locale === "de"
+        ? "de_DE"
+        : locale === "tr"
+          ? "tr_TR"
+          : "en_GB";
 
   return {
     title: { absolute: fullTitle },
