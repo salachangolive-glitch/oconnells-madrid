@@ -10,6 +10,7 @@ import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
 import { DateBound } from "@/components/DateBound";
+import { NflBearsPackersVideoFlyer } from "@/components/NflBearsPackersVideoFlyer";
 import { RECURRING } from "@/lib/fixtures";
 import { ADDRESS, GBP_MAPS_CID_URL, MAPS_URL, SITE_NAME } from "@/lib/venue";
 import { sat28Nov14NoticeActive } from "@/lib/hours-exceptions";
@@ -38,16 +39,8 @@ export default function WhatsOnPage() {
       <div data-date-bound-wrap="">
         <DateBound throughYmd="2026-12-25">
           <section className="mb-6 rounded-md border border-gold/40 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base" data-nfl-christmas-bears-packers="1">
-            <div className="mx-auto mb-3 w-full max-w-[260px] sm:max-w-xs">
-              <img
-                src="/images/nfl-navidad-2026/oconnells-bears-packers-25dic.webp"
-                width={1080}
-                height={1350}
-                alt="NFL Christmas Day at O'Connell St: Chicago Bears vs Green Bay Packers, Friday 25 December 2026, 19:00 CET"
-                loading="lazy"
-                decoding="async"
-                className="block h-auto w-full rounded-md border border-gold/25 shadow-md"
-              />
+            <div className="mx-auto mb-3 w-full max-w-2xl">
+              <NflBearsPackersVideoFlyer locale="en" />
             </div>
             <p>
               <strong className="text-gold">Chicago Bears vs Green Bay Packers</strong>

@@ -20,6 +20,7 @@ export const NFL_CHRISTMAS_DAY_MEETING_POINT_SOL: MatchArticleData = {
   startDate: "2026-12-25T19:00:00+01:00",
   sport: "American football",
   sportsEventName: "NFL Week 16 Christmas Day: Chicago Bears vs Green Bay Packers",
+  videoFlyer: true,
   upcomingNotice: {
     throughYmd: "2026-12-25",
     en: {

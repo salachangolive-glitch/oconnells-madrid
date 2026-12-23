@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { DateBound } from "@/components/DateBound";
 import { MAPS_URL } from "@/lib/venue";
+import { NflBearsPackersVideoFlyer } from "@/components/NflBearsPackersVideoFlyer";
 
 /** Owner order 23 Dec 2026 21:05: NFL Christmas Day poster on the home cover, under the Nochebuena flyer. Auto-hides after 25 Dec 2026 (Madrid). */
-export const NFL_BEARS_PACKERS_POSTER_SRC = "/images/nfl-navidad-2026/oconnells-bears-packers-25dic.webp";
 
 const COPY = {
   en: {
@@ -41,18 +41,8 @@ export function HomeNflBearsPackersDec25Block({ locale }: { locale: "en" | "es" 
           aria-label={c.aria}
         >
           <div className="mx-auto w-full max-w-3xl px-4 py-3 sm:px-6 sm:py-4">
-            <div className="mx-auto w-full max-w-[280px] sm:max-w-sm">
-              <Link href={c.article} aria-label={c.articleLabel}>
-                <img
-                  src={NFL_BEARS_PACKERS_POSTER_SRC}
-                  width={1080}
-                  height={1350}
-                  alt={c.alt}
-                  decoding="async"
-                  className="block h-auto w-full rounded-md border border-gold/30 shadow-lg"
-                  data-home-nfl-bears-packers-poster
-                />
-              </Link>
+            <div className="mx-auto w-full max-w-2xl">
+              <NflBearsPackersVideoFlyer locale={locale} homePoster />
             </div>
             <div className="mx-auto mt-2.5 max-w-md text-center sm:mt-3">
               <h2 className="font-serif text-base font-bold leading-snug tracking-wide text-gold sm:text-lg">

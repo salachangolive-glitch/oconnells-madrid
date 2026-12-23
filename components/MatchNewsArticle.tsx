@@ -10,6 +10,7 @@ import { PageHero, Section } from "@/components/Prose";
 import { absoluteUrl } from "@/lib/seo";
 import { ADDRESS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 import { DateBound } from "@/components/DateBound";
+import { NflBearsPackersVideoFlyer } from "@/components/NflBearsPackersVideoFlyer";
 
 /**
  * Generic EN/ES match article (DG 2 Nov 2026): NewsArticle + Event (screening
@@ -76,6 +77,8 @@ export type MatchArticleData = {
   showSat28NovNotice?: boolean;
   copy: Record<MatchLocale, MatchCopy>;
   /** Upcoming-game notice above the hero, auto-hidden after throughYmd (Madrid). Page stays published. */
+  /** Owner 23 Dec 2026 21:38: show the official Bears vs Packers videoflyer under the hero. */
+  videoFlyer?: boolean;
   upcomingNotice?: { throughYmd: string } & Record<MatchLocale, { badge: string; text: string }>;
 };
 
@@ -205,6 +208,11 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
         </div>
       ) : null}
       <PageHero eyebrow={c.eyebrow} title={c.h1} lead={c.lead} />
+      {data.videoFlyer ? (
+        <div className="mx-auto mb-8 w-full max-w-2xl" data-article-videoflyer="">
+          <NflBearsPackersVideoFlyer locale={locale} />
+        </div>
+      ) : null}
       {data.showSat28NovNotice ? (
         <Saturday28NovOpeningNotice locale={locale} />
       ) : null}
