@@ -89,3 +89,55 @@ a {
 [data-fx-on="es"]::after {
   content: "En juego";
 }
+
+/* Optional pub music toggle (owner via DG, 23 Dec 2026). Off by default; audio loads only on tap.
+   --pub-music-bottom is set by the component so it stays above the sticky CTA, the cookie banner and video controls. */
+.pub-music-toggle {
+  position: fixed;
+  right: max(12px, env(safe-area-inset-right, 0px));
+  bottom: var(--pub-music-bottom, calc(4.75rem + env(safe-area-inset-bottom, 0px)));
+  z-index: 45; /* above page content, below sticky CTA (50) and cookie banner (60) */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 36px;
+  padding: 0.35rem 0.75rem 0.35rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid #d4af37;
+  background: #0b281c;
+  color: #f6efdc;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  opacity: 0.94;
+  transition: bottom 0.15s ease, opacity 0.15s ease;
+}
+.pub-music-toggle:hover,
+.pub-music-toggle:focus-visible {
+  opacity: 1;
+  background: #0f3324;
+}
+.pub-music-toggle:focus-visible {
+  outline: 2px solid #e8c66a;
+  outline-offset: 2px;
+}
+.pub-music-toggle__icon {
+  color: #e8c66a;
+  flex: 0 0 auto;
+}
+.pub-music-toggle.is-playing {
+  background: #0f3324;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.35), 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 900px) {
+  .pub-music-toggle {
+    right: 18px;
+    font-size: 0.82rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pub-music-toggle { transition: none; }
+}

@@ -5,6 +5,7 @@ import { CookieBanner } from "./CookieBanner";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 import { StickyCta } from "./StickyCta";
+import { PubMusicToggle } from "./PubMusicToggle";
 
 type Locale = "en" | "es" | "de";
 
@@ -37,6 +38,7 @@ export function PageShell({
       </main>
       <SiteFooter locale={locale} />
       <StickyCta locale={locale} />
+      <PubMusicToggle locale={locale} />
       {ga4Enabled() ? <CookieBanner locale={locale === "de" ? "en" : locale} /> : null}
     </>
   );

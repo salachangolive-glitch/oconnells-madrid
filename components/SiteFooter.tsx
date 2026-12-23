@@ -147,6 +147,11 @@ export function SiteFooter({ locale = "en" }: { locale?: Locale }) {
           </p>
         </div>
       </div>
+      <p className="mx-auto mt-8 max-w-5xl text-xs text-cream/45" data-music-credit="">
+        {isEs
+          ? "Música: «Galway» de Kevin MacLeod (incompetech.com), CC BY 4.0."
+          : 'Music: "Galway" by Kevin MacLeod (incompetech.com), CC BY 4.0.'}
+      </p>
     </footer>
   );
 }
