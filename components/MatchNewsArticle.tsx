@@ -9,6 +9,7 @@ import { PastEventNotice } from "@/components/PastEventNotice";
 import { PageHero, Section } from "@/components/Prose";
 import { absoluteUrl } from "@/lib/seo";
 import { ADDRESS, MAPS_URL, SITE_NAME } from "@/lib/venue";
+import { DateBound } from "@/components/DateBound";
 
 /**
  * Generic EN/ES match article (DG 2 Nov 2026): NewsArticle + Event (screening
@@ -74,6 +75,8 @@ export type MatchArticleData = {
   /** Owner 25 Nov 2026 — Sat 28 opens 14:00 notice on rugby Finals Weekend guides. */
   showSat28NovNotice?: boolean;
   copy: Record<MatchLocale, MatchCopy>;
+  /** Upcoming-game notice above the hero, auto-hidden after throughYmd (Madrid). Page stays published. */
+  upcomingNotice?: { throughYmd: string } & Record<MatchLocale, { badge: string; text: string }>;
 };
 
 const PUB = {
@@ -187,6 +190,20 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
   return (
     <PageShell locale={locale} altLangHref={c.other.href}>
       <JsonLd data={jsonLd(data, locale)} />
+      {data.upcomingNotice ? (
+        <div data-date-bound-wrap="">
+          <DateBound throughYmd={data.upcomingNotice.throughYmd}>
+            <div className="mb-6 rounded-lg border border-gold/50 bg-pub-burgundy-deep/90 p-4 sm:mb-8 sm:p-5" data-upcoming-notice="">
+              <p className="text-xs font-semibold tracking-wider text-gold uppercase">
+                {data.upcomingNotice[locale].badge}
+              </p>
+              <p className="mt-1.5 text-sm leading-relaxed text-cream sm:text-base">
+                {data.upcomingNotice[locale].text}
+              </p>
+            </div>
+          </DateBound>
+        </div>
+      ) : null}
       <PageHero eyebrow={c.eyebrow} title={c.h1} lead={c.lead} />
       {data.showSat28NovNotice ? (
         <Saturday28NovOpeningNotice locale={locale} />

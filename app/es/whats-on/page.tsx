@@ -11,7 +11,7 @@ import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
 import { DateBound } from "@/components/DateBound";
 import { RECURRING } from "@/lib/fixtures";
-import { ADDRESS, GBP_MAPS_CID_URL, SITE_NAME } from "@/lib/venue";
+import { ADDRESS, GBP_MAPS_CID_URL, MAPS_URL, SITE_NAME } from "@/lib/venue";
 import { sat28Nov14NoticeActive } from "@/lib/hours-exceptions";
 
 export const metadata = buildMetadata({
@@ -35,6 +35,48 @@ export default function EsWhatsOnPage() {
       </p>
 
       <PostMatchBanner locale="es" />
+      {/* Orden del dueño 23 dic 2026 21:04: NFL día de Navidad destacado — Chicago Bears vs Green Bay Packers, viernes 25 de diciembre de 2026, 19:00 CET. Se oculta solo tras el 25 dic 2026 (Madrid). */}
+      <div data-date-bound-wrap="">
+        <DateBound throughYmd="2026-12-25">
+          <section className="mb-6 rounded-md border border-gold/40 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base" data-nfl-christmas-bears-packers="1">
+            <div className="mx-auto mb-3 w-full max-w-[260px] sm:max-w-xs">
+              <img
+                src="/images/nfl-navidad-2026/oconnells-bears-packers-25dic.webp"
+                width={1080}
+                height={1350}
+                alt="NFL día de Navidad en O'Connell St: Chicago Bears vs Green Bay Packers, viernes 25 de diciembre de 2026, 19:00 CET"
+                loading="lazy"
+                decoding="async"
+                className="block h-auto w-full rounded-md border border-gold/25 shadow-md"
+              />
+            </div>
+            <p>
+              <strong className="text-gold">Chicago Bears vs Green Bay Packers</strong>
+              {" "}— NFL semana 16, día de Navidad, Soldier Field · viernes 25 de diciembre de 2026, 19:00 CET.
+            </p>
+            <p className="mt-2">
+              Segundo partido del día de Navidad: Buffalo Bills vs Denver Broncos, viernes 25 de diciembre de 2026, 22:30 CET.
+            </p>
+            <p className="mt-2">
+              Punto de encuentro en O&apos;Connell St, Calle de Espoz y Mina 7, a menos de un minuto de Sol. Horario del viernes: 16:00–03:30.{" "}
+              <Link href="/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol" className="text-gold underline">
+                Chicago Bears vs Green Bay Packers: punto de encuentro de Navidad junto a Sol
+              </Link>
+            </p>
+            <p className="mt-3">
+              <a
+                href={MAPS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-event="directions"
+                className="inline-flex items-center rounded-md bg-pub-green px-4 py-2 font-semibold text-cream hover:bg-pub-green-light"
+              >
+                Cómo llegar
+              </a>
+            </p>
+          </section>
+        </DateBound>
+      </div>
       <DateBound throughYmd="2026-12-24">
         <p className="mb-6 rounded-md border border-gold/30 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base">
           <strong className="text-gold">Nochebuena en O&apos;Connell&apos;s — Jueves 24 de diciembre desde las 18:00:</strong>{" "}

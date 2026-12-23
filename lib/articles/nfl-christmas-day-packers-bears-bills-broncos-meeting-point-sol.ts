@@ -19,26 +19,37 @@ export const NFL_CHRISTMAS_DAY_MEETING_POINT_SOL: MatchArticleData = {
   published: "2026-12-23T17:10:00+01:00",
   startDate: "2026-12-25T19:00:00+01:00",
   sport: "American football",
-  sportsEventName: "NFL Week 16 Christmas Day: Green Bay Packers at Chicago Bears",
+  sportsEventName: "NFL Week 16 Christmas Day: Chicago Bears vs Green Bay Packers",
+  upcomingNotice: {
+    throughYmd: "2026-12-25",
+    en: {
+      badge: "Upcoming game",
+      text: "Chicago Bears vs Green Bay Packers (NFL Week 16, Soldier Field) — Friday 25 December 2026, 19:00 CET. Fans' meeting point at O'Connell St, Calle de Espoz y Mina 7, less than a minute from Sol.",
+    },
+    es: {
+      badge: "Próximo partido",
+      text: "Chicago Bears vs Green Bay Packers (NFL semana 16, Soldier Field) — viernes 25 de diciembre de 2026, 19:00 CET. Punto de encuentro en O'Connell St, Calle de Espoz y Mina 7, a menos de un minuto de Sol.",
+    },
+  },
   homeTeam: "Chicago Bears",
   awayTeam: "Green Bay Packers",
   venue: "Soldier Field",
   venueLocality: "Chicago",
   copy: {
     en: {
-      title: "NFL Christmas Day meeting point near Sol: Packers–Bears & Bills–Broncos",
+      title: "Chicago Bears vs Green Bay Packers: NFL Christmas Day near Sol",
       description:
-        "NFL Christmas Day fans' meeting point at O'Connell St, less than a minute from Sol: Packers at Bears (19:00) and Bills at Broncos (22:30) live on Fri 25 Dec 2026.",
+        "Chicago Bears vs Green Bay Packers (Soldier Field), Friday 25 December 2026, 19:00 CET: fans' meeting point at O'Connell St, less than a minute from Sol.",
       eyebrow: "NFL · Week 16 · Christmas Day · Friday 25 December 2026 · 19:00 & 22:30 Madrid",
-      h1: "Packers at Bears (19:00) & Bills at Broncos (22:30): Christmas Day NFL meeting point near Sol",
+      h1: "Chicago Bears vs Green Bay Packers: Christmas Day NFL meeting point near Sol",
       lead:
-        "Spending Christmas Day in central Madrid and looking for live NFL? On Friday 25 December 2026, Green Bay Packers at Chicago Bears kicks off at 19:00 and Buffalo Bills at Denver Broncos follows at 22:30 (Madrid time). O'Connell St at Calle de Espoz y Mina 7, less than a minute from Sol, is the fans' meeting point for both games live on our screens, open from 16:00 to 03:30.",
+        "Spending Christmas Day in central Madrid and looking for live NFL? Chicago Bears vs Green Bay Packers (NFL Week 16, Soldier Field) kicks off on Friday 25 December 2026 at 19:00 CET, and Buffalo Bills vs Denver Broncos follows at 22:30 CET (Madrid time). O'Connell St at Calle de Espoz y Mina 7, less than a minute from Sol, is the fans' meeting point for both games live on our screens, open from 16:00 to 03:30.",
       screeningName: "NFL Christmas Day doubleheader: Packers at Bears & Bills at Broncos live at O'Connell St",
       sections: [
         {
           title: "Christmas Day doubleheader in Madrid time (Friday 25 December)",
           list: [
-            "19:00 Madrid (1:00 PM ET / 10:00 AM PT) — Green Bay Packers at Chicago Bears",
+            "19:00 CET Madrid (1:00 PM ET / 12:00 PM CT) — Chicago Bears vs Green Bay Packers, Soldier Field",
             "22:30 Madrid (4:30 PM ET / 1:30 PM PT) — Buffalo Bills at Denver Broncos",
           ],
           note: "Verified NFL Week 16 Christmas Day kick-off times from nfl.com, converted to Madrid time (CET).",
@@ -46,7 +57,7 @@ export const NFL_CHRISTMAS_DAY_MEETING_POINT_SOL: MatchArticleData = {
         {
           title: "When to arrive for one game or the full doubleheader",
           paras: [
-            "Doors open at 16:00 on Friday 25 December. If you are coming for Green Bay Packers at Chicago Bears, arriving between 18:15 and 18:40 gives you time to settle in before the 19:00 kick-off.",
+            "Doors open at 16:00 on Friday 25 December 2026. If you are coming for Chicago Bears vs Green Bay Packers at 19:00 CET, arriving between 18:15 and 18:40 gives you time to settle in before the 19:00 kick-off.",
             "Staying for Buffalo Bills at Denver Broncos at 22:30 — or joining after Christmas dinner in central Madrid — works smoothly: the second game kicks off right after the early window wraps up, and Friday closing at 03:30 leaves ample margin for the final whistle.",
           ],
         },
@@ -79,19 +90,19 @@ export const NFL_CHRISTMAS_DAY_MEETING_POINT_SOL: MatchArticleData = {
       alt: "O'Connell St Irish pub less than a minute from Puerta del Sol showing NFL Christmas Day games live",
     },
     es: {
-      title: "Punto de encuentro NFL Navidad en Sol: Packers–Bears y Bills–Broncos",
+      title: "Chicago Bears vs Green Bay Packers: NFL de Navidad junto a Sol",
       description:
-        "Punto de encuentro de la NFL el día de Navidad en O'Connell St, a menos de un minuto de Sol: Packers–Bears (19:00) y Bills–Broncos (22:30) en directo el vie 25 dic 2026.",
+        "Chicago Bears vs Green Bay Packers (Soldier Field), viernes 25 de diciembre de 2026, 19:00 CET: punto de encuentro en O'Connell St, a menos de un minuto de Sol.",
       eyebrow: "NFL · Semana 16 · Día de Navidad · Viernes 25 de diciembre de 2026 · 19:00 y 22:30 Madrid",
-      h1: "Packers–Bears (19:00) y Bills–Broncos (22:30): punto de encuentro NFL en Navidad junto a Sol",
+      h1: "Chicago Bears vs Green Bay Packers: punto de encuentro NFL en Navidad junto a Sol",
       lead:
-        "¿Pasas el día de Navidad en el centro de Madrid y buscas NFL en directo? El viernes 25 de diciembre de 2026 arrancan Green Bay Packers en Chicago Bears a las 19:00 y Buffalo Bills en Denver Broncos a las 22:30 (hora de Madrid). O'Connell St, en Calle de Espoz y Mina 7, a menos de un minuto de Sol, es el punto de encuentro para ver ambos partidos en directo en nuestras pantallas, abierto de 16:00 a 03:30.",
+        "¿Pasas el día de Navidad en el centro de Madrid y buscas NFL en directo? Chicago Bears vs Green Bay Packers (NFL semana 16, Soldier Field) arranca el viernes 25 de diciembre de 2026 a las 19:00 CET, y Buffalo Bills vs Denver Broncos sigue a las 22:30 CET (hora de Madrid). O'Connell St, en Calle de Espoz y Mina 7, a menos de un minuto de Sol, es el punto de encuentro para ver ambos partidos en directo en nuestras pantallas, abierto de 16:00 a 03:30.",
       screeningName: "Doble sesión NFL de Navidad: Packers–Bears y Bills–Broncos en directo en O'Connell St",
       sections: [
         {
           title: "Doble sesión del día de Navidad en hora de Madrid (viernes 25 de diciembre)",
           list: [
-            "19:00 Madrid (13:00 ET / 10:00 PT) — Green Bay Packers en Chicago Bears",
+            "19:00 CET Madrid (13:00 ET / 12:00 CT) — Chicago Bears vs Green Bay Packers, Soldier Field",
             "22:30 Madrid (16:30 ET / 13:30 PT) — Buffalo Bills en Denver Broncos",
           ],
           note: "Horarios verificados de la semana 16 de la NFL en nfl.com, convertidos a hora de Madrid (CET).",
@@ -99,7 +110,7 @@ export const NFL_CHRISTMAS_DAY_MEETING_POINT_SOL: MatchArticleData = {
         {
           title: "A qué hora llegar para un partido o para la doble sesión completa",
           paras: [
-            "El viernes 25 de diciembre abrimos desde las 16:00. Si vienes para Green Bay Packers en Chicago Bears, llegar entre las 18:15 y las 18:40 te permite acomodarte antes del saque de las 19:00.",
+            "El viernes 25 de diciembre de 2026 abrimos desde las 16:00. Si vienes para Chicago Bears vs Green Bay Packers a las 19:00 CET, llegar entre las 18:15 y las 18:40 te permite acomodarte antes del saque de las 19:00.",
             "Para enlazar con Buffalo Bills en Denver Broncos a las 22:30 —o sumarte después de cenar por el centro— el encaje es directo: el segundo encuentro empieza justo al cerrar el primero y el cierre del viernes a las 03:30 da margen completo hasta el final.",
           ],
         },
