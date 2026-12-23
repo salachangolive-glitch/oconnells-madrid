@@ -103,34 +103,34 @@ a {
   min-height: 36px;
   padding: 0.35rem 0.75rem 0.35rem 0.6rem;
   border-radius: 999px;
-  border: 1px solid #d4af37;
-  background: #0b281c;
-  color: #f6efdc;
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  background: #9B1C2E;
+  color: #FFFFFF;
   font-size: 0.78rem;
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.01em;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.35);
   opacity: 0.94;
   transition: bottom 0.15s ease, opacity 0.15s ease;
 }
 .pub-music-toggle:hover,
 .pub-music-toggle:focus-visible {
   opacity: 1;
-  background: #0f3324;
+  background: #B32438;
 }
 .pub-music-toggle:focus-visible {
   outline: 2px solid #e8c66a;
   outline-offset: 2px;
 }
 .pub-music-toggle__icon {
-  color: #e8c66a;
+  color: #FFFFFF;
   flex: 0 0 auto;
 }
 .pub-music-toggle.is-playing {
-  background: #0f3324;
-  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.35), 0 4px 14px rgba(0, 0, 0, 0.35);
+  background: #7F1625;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 @media (min-width: 900px) {
   .pub-music-toggle {
