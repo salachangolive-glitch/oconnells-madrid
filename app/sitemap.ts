@@ -160,6 +160,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol": "2026-12-25",
   "/news/nfl-christmas-day-arrival-metro-sol": "2026-12-25",
   "/es/noticias/nfl-navidad-como-llegar-hora-sol": "2026-12-25",
+  "/news/nfl-christmas-night-bills-broncos-rams-seahawks-sol": "2026-12-25",
+  "/es/noticias/nfl-noche-navidad-bills-broncos-rams-seahawks-sol": "2026-12-25",
   "/news/real-madrid-dubai-sol-hotels-evening-plan": "2026-12-29",
   "/es/noticias/real-madrid-dubai-plan-noche-centro-sol": "2026-12-29",
   "/news/real-madrid-anadolu-efes-fans-meeting-point-sol": "2027-01-14",

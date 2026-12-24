@@ -380,6 +380,10 @@ export default function WhatsOnPage() {
             Christmas Day Fri 25 Dec: arrival times &amp; how to get here from Sol
           </Link>
           {" · "}
+          <Link href="/news/nfl-christmas-night-bills-broncos-rams-seahawks-sol" className="text-gold underline">
+            Christmas night Fri 25 Dec: Bills–Broncos 22:30 &amp; Rams–Seahawks 02:15
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-gold underline">
             Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
           </Link>

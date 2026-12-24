@@ -380,6 +380,10 @@ export default function EsWhatsOnPage() {
             Navidad vie 25 dic: a qué hora llegar y cómo llegar desde Sol
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-noche-navidad-bills-broncos-rams-seahawks-sol" className="text-gold underline">
+            Noche de Navidad vie 25 dic: Bills–Broncos 22:30 y Rams–Seahawks 02:15
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
             Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
           </Link>
