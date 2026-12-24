@@ -78,6 +78,7 @@ export const RM_DUBAI_SOL_HOTELS_EVENING_PLAN: MatchArticleData = {
         { href: "/news/real-madrid-dubai-arena-to-sol-metro", label: "Movistar Arena to Sol by Metro line 2" },
         { href: "/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol", label: "Plan ahead: organise Tuesday 29 Dec near Sol" },
         { href: "/news/real-madrid-dubai-basketball-fans-meeting-point-sol", label: "Real Madrid v Dubai: fans' meeting point near Sol" },
+        { href: "/news/real-madrid-olympiacos-fans-meeting-point-sol", label: "Olympiacos fans in Madrid: meeting point near Sol (Thu 7 Jan)" },
         { href: "/whats-on", label: "What's On" },
       ],
       other: {
@@ -143,6 +144,7 @@ export const RM_DUBAI_SOL_HOTELS_EVENING_PLAN: MatchArticleData = {
         { href: "/es/noticias/real-madrid-dubai-movistar-arena-a-sol-metro", label: "De Movistar Arena a Sol en Metro línea 2" },
         { href: "/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol", label: "Organiza el plan del martes 29 dic en Sol" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Real Madrid–Dubai: punto de encuentro en Sol" },
+        { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Afición del Olympiacos en Madrid: punto de encuentro en Sol (jue 7 ene)" },
         { href: "/es/whats-on", label: "Agenda" },
       ],
       other: {

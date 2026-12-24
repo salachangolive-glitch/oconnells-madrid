@@ -11,6 +11,10 @@ import type { MatchArticleData } from "@/components/MatchNewsArticle";
  * Visiting fans probable but not confirmed: no organised groups, no confirmed gathering implied.
  * No reservations / first-come wording (DG 9 Dec 2026). T-21 article.
  * Routine «OC RM–Olympiacos punto de encuentro», 17 Dec 2026 pass.
+ * 24 Dec 2026 reinforcement pass: Metro line 2 step by step (Sol → Sevilla → Banco de España
+ * → Retiro → Príncipe de Vergara → Goya, direction Las Rosas; stations checked on
+ * madridmetro.org line 2) and Thursday evening plan. Date/hour re-checked on the EuroLeague feed
+ * E2026_210 on 24 Dec 2026: unchanged (2027-01-07T20:45:00, confirmed).
  */
 export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
   paths: {
@@ -54,15 +58,31 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
           ],
         },
         {
+          title: "Evening plan for Thursday 7 January",
+          list: [
+            "From 18:00 — O'Connell St opens at Espoz y Mina 7. Nothing is scheduled before opening time.",
+            "18:00–19:30 — meet friends near Sol, have a drink and warm up for the game. If you are travelling from Greece, remember that Madrid is one hour behind Athens.",
+            "Around 19:45–20:00 — if you have a ticket, leave Sol on Metro line 2 towards Goya, with margin before tip-off.",
+            "20:45 Madrid time (21:45 in Athens) — tip-off at Movistar Arena, and live on our screens for anyone staying in the centre.",
+            "After the game — line 2 back from Goya to Sol; on Thursday we stay open until 03:00.",
+          ],
+        },
+        {
           title: "Watching the game with us",
           paras: [
             "No ticket for the arena? The game is live on our screens at O'Connell St from tip-off, in an Irish pub where match talk in English is part of the evening. Real Madrid and Olympiacos supporters are equally welcome.",
           ],
         },
         {
-          title: "Getting to the Movistar Arena",
+          title: "Getting to the Movistar Arena by Metro",
           paras: [
             "From Sol, Metro line 2 runs directly to Goya, with no change; the arena is on Avenida de Felipe II, next to Goya. Leave with some margin before the 20:45 tip-off.",
+          ],
+          list: [
+            "At Sol station, take line 2 towards Las Rosas.",
+            "Stay on the train through Sevilla, Banco de España, Retiro and Príncipe de Vergara, and get off at Goya.",
+            "From Goya, walk a couple of minutes to Movistar Arena on Avenida de Felipe II.",
+            "For the way back, line 2 from Goya towards Cuatro Caminos returns directly to Sol.",
           ],
         },
         {
@@ -119,15 +139,31 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
           ],
         },
         {
+          title: "Plan de la tarde del jueves 7 de enero",
+          list: [
+            "Desde las 18:00 — O'Connell St abre en Espoz y Mina 7. No hay nada previsto antes de la apertura.",
+            "18:00–19:30 — queda con tus amigos junto a Sol, toma algo y calienta el partido. Si vienes desde Grecia, recuerda que en Madrid es una hora menos que en Atenas.",
+            "Hacia las 19:45–20:00 — si tienes entrada, sal de Sol en la línea 2 de Metro hacia Goya, con margen antes del salto inicial.",
+            "20:45 hora de Madrid (21:45 en Atenas) — salto inicial en el Movistar Arena, y en directo en nuestras pantallas para quien se quede en el centro.",
+            "Después del partido — línea 2 de vuelta de Goya a Sol; los jueves abrimos hasta las 03:00.",
+          ],
+        },
+        {
           title: "Ver el partido con nosotros",
           paras: [
             "¿Sin entrada para el pabellón? El partido va en directo en nuestras pantallas de O'Connell St desde el salto inicial, en un pub irlandés donde la charla de partido también en inglés forma parte de la noche. Aficionados del Real Madrid y del Olympiacos, todos bienvenidos.",
           ],
         },
         {
-          title: "Cómo ir al Movistar Arena",
+          title: "Cómo ir al Movistar Arena en Metro",
           paras: [
             "Desde Sol, la línea 2 de Metro llega directa a Goya, sin transbordo; el pabellón está en la Avenida de Felipe II, junto a Goya. Sal con algo de margen antes de las 20:45.",
+          ],
+          list: [
+            "En la estación de Sol, coge la línea 2 dirección Las Rosas.",
+            "Sigue en el tren por Sevilla, Banco de España, Retiro y Príncipe de Vergara, y bájate en Goya.",
+            "Desde Goya, un par de minutos a pie hasta el Movistar Arena, en la Avenida de Felipe II.",
+            "Para volver, la línea 2 desde Goya dirección Cuatro Caminos te deja directamente en Sol.",
           ],
         },
         {
