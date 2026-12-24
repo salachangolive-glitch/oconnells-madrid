@@ -376,6 +376,10 @@ export default function EsWhatsOnPage() {
             Punto de encuentro Navidad vie 25 dic: Packers–Bears 19:00 y Bills–Broncos 22:30
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-navidad-como-llegar-hora-sol" className="text-gold underline">
+            Navidad vie 25 dic: a qué hora llegar y cómo llegar desde Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
             Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
           </Link>
@@ -466,6 +470,10 @@ export default function EsWhatsOnPage() {
             Después del partido junto a Sol
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-plan-noche-centro-sol" className="text-gold underline">
+            Plan de noche desde hoteles junto a Sol (mar 29 dic)
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol" hrefLang="en" className="text-gold underline">
             Plan ahead (English)
           </Link>
@@ -507,6 +515,19 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/christmas-eve-oconnells-sol" hrefLang="en" className="text-gold underline">
             Christmas Eve (English)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid–Anadolu Efes, Euroliga J23: E2026 partido 224, jue 14 ene 2027 20:45 Madrid, hora confirmada, Movistar Arena (Radar 24 dic 2026). Artículo 24 dic 2026 (T-21), afición visitante del Anadolu Efes. */}
+      <DateBound throughYmd="2027-01-14">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, jueves 14 de enero de 2027:</strong> Real Madrid–Anadolu Efes a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol" className="text-gold underline">
+            Afición del Anadolu Efes en Madrid: punto de encuentro en Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-anadolu-efes-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Anadolu Efes fans (English)
           </Link>
         </p>
       </DateBound>

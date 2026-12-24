@@ -193,6 +193,10 @@ export default function NflMadridPage() {
               Christmas Day Fri 25 Dec meeting point: Packers–Bears 19:00 &amp; Bills–Broncos 22:30
             </Link>
             {" · "}
+            <Link href="/news/nfl-christmas-day-arrival-metro-sol" className="text-cream underline">
+              Christmas Day Fri 25 Dec: arrival times &amp; how to get here from Sol
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-cream underline">
               Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
             </Link>

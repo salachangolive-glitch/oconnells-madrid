@@ -194,6 +194,10 @@ export default function NflMadridPageEs() {
               Punto de encuentro Navidad vie 25 dic: Packers–Bears 19:00 y Bills–Broncos 22:30
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-navidad-como-llegar-hora-sol" className="text-cream underline">
+              Navidad vie 25 dic: a qué hora llegar y cómo llegar desde Sol
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-cream underline">
               Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
             </Link>
