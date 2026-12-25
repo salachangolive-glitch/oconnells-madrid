@@ -17,6 +17,11 @@ export const PREMIER_BOXING_DAY_SATURDAY_26: MatchArticleData = {
   awayTeam: "Premier League",
   venue: "O'Connell St",
   venueLocality: "Madrid",
+  heroImage: {
+    src: "/images/boxing-day-2026-web.webp",
+    width: 1600,
+    height: 900,
+  },
   copy: {
     en: {
       title: "Premier League Boxing Day Saturday 26 December near Sol",
