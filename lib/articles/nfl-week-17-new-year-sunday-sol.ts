@@ -71,6 +71,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-17-saturday-night-full-schedule-sol", label: "NFL Week 17 full confirmed schedule & Sat 2 Jan night near Sol" },
         { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): seven confirmed Week 17 games" },
         { href: "/news/nfl-week-17-lions-bears-late-games-sol", label: "Late window: Raiders–Cardinals 22:05 & Lions–Bears 22:25" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
@@ -125,6 +126,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene en Sol" },
         { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los siete partidos confirmados de la semana 17" },
         { href: "/es/noticias/nfl-semana-17-lions-bears-noche-sol", label: "Franja nocturna: Raiders–Cardinals 22:05 y Lions–Bears 22:25" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },

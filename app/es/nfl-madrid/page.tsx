@@ -202,6 +202,10 @@ export default function NflMadridPageEs() {
               Noche de Navidad vie 25 dic: Bills–Broncos 22:30 y Rams–Seahawks 02:15
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-navidad-hoy-partidos-sol" className="text-cream underline">
+              Hoy día de Navidad en directo vie 25 dic (16:00–03:30)
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-cream underline">
               Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
             </Link>
@@ -222,6 +226,10 @@ export default function NflMadridPageEs() {
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-partidos-domingo-19h-sol" className="text-cream underline">
               Franja de las 19:00: siete partidos confirmados
+            </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-17-sabado-noche-horarios-sol" className="text-cream underline">
+              Horarios confirmados y noche del sáb 2 ene
             </Link>
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-lions-bears-noche-sol" className="text-cream underline">

@@ -375,6 +375,10 @@ export default function WhatsOnPage() {
             Christmas night Fri 25 Dec: Bills–Broncos 22:30 &amp; Rams–Seahawks 02:15
           </Link>
           {" · "}
+          <Link href="/news/nfl-christmas-day-tonight-game-day-sol" className="text-gold underline">
+            Christmas Day live today Fri 25 Dec (16:00–03:30)
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-gold underline">
             Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
           </Link>
@@ -398,6 +402,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-17-early-sunday-games-19h-sol" className="text-gold underline">
             Early window 19:00: seven confirmed games
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-17-saturday-night-full-schedule-sol" className="text-gold underline">
+            Full confirmed schedule &amp; Sat 2 Jan night
           </Link>
           {" · "}
           <Link href="/news/nfl-week-17-lions-bears-late-games-sol" className="text-gold underline">
@@ -467,6 +475,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-dubai-sol-hotels-evening-plan" className="text-gold underline">
             Evening plan from hotels near Sol (Tue 29 Dec)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-visiting-fans-sol-guide" className="text-gold underline">
+            Visiting Dubai Basketball fans guide (Tue 29 Dec)
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol" hrefLang="es" className="text-gold underline">
@@ -550,6 +562,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-olympiacos-after-the-game-sol" className="text-gold underline">
             After the game near Sol (Metro L2)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-watch-live-sol-without-ticket" className="text-gold underline">
+            Watch live near Sol without a ticket
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
