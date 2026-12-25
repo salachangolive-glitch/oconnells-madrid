@@ -69,15 +69,6 @@ export default function WhatsOnPage() {
           </section>
         </DateBound>
       </div>
-      <DateBound throughYmd="2026-12-24">
-        <p className="mb-6 rounded-md border border-gold/30 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base">
-          <strong className="text-gold">Christmas Eve at O&apos;Connell&apos;s — Thursday 24 December from 18:00:</strong>{" "}
-          O&apos;Connell St (Calle de Espoz y Mina 7, steps from Puerta del Sol) is the only venue open for Christmas Eve.{" "}
-          <Link href="/news/christmas-eve-oconnells-sol" className="text-gold underline">
-            Christmas Eve details
-          </Link>
-        </p>
-      </DateBound>
       {/* Nations Championship Sat 21 Nov: featured block, auto-hides after 21 Nov (Madrid). */}
       <RugbyHomeBanner locale="en" />
       <RugbyFinalsWeekendBanner locale="en" />
@@ -506,19 +497,6 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/copa-del-rey-octavos-enero-2027-sol" hrefLang="es" className="text-gold underline">
             Copa octavos (Español)
-          </Link>
-        </p>
-      </DateBound>
-      {/* Christmas Eve 2026: only O'Connell St Espoz y Mina 7 announced, Thu 24 Dec from 18:00 (P0 Nochebuena 22 Dec 2026). */}
-      <DateBound throughYmd="2026-12-24">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Christmas Eve, Thursday 24 December 2026:</strong> O&apos;Connell St at Calle de Espoz y Mina 7 near Puerta del Sol opens from 18:00 — the only venue we announce that night; Dubliners does not open separately.{" "}
-          <Link href="/news/christmas-eve-oconnells-sol" className="text-gold underline">
-            Christmas Eve at O&apos;Connell&apos;s
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nochebuena-oconnells-sol" hrefLang="es" className="text-gold underline">
-            Nochebuena (Español)
           </Link>
         </p>
       </DateBound>

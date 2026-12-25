@@ -70,15 +70,6 @@ export default function EsWhatsOnPage() {
           </section>
         </DateBound>
       </div>
-      <DateBound throughYmd="2026-12-24">
-        <p className="mb-6 rounded-md border border-gold/30 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base">
-          <strong className="text-gold">Nochebuena en O&apos;Connell&apos;s — Jueves 24 de diciembre desde las 18:00:</strong>{" "}
-          O&apos;Connell St (Calle de Espoz y Mina 7, a pocos pasos de Puerta del Sol) es el único establecimiento abierto para Nochebuena.{" "}
-          <Link href="/es/noticias/nochebuena-oconnells-sol" className="text-gold underline">
-            Detalles de Nochebuena
-          </Link>
-        </p>
-      </DateBound>
       {/* Nations Championship sáb 21 nov: bloque destacado, se oculta solo después del 21 nov (Madrid). */}
       <RugbyHomeBanner locale="es" />
       <RugbyFinalsWeekendBanner locale="es" />
@@ -506,19 +497,6 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/news/copa-del-rey-octavos-january-2027-sol" hrefLang="en" className="text-gold underline">
             Copa round of 16 (English)
-          </Link>
-        </p>
-      </DateBound>
-      {/* Nochebuena 2026: único local anunciado O'Connell St Espoz y Mina 7, jue 24 dic desde 18:00 (P0 Nochebuena 22 dic 2026). */}
-      <DateBound throughYmd="2026-12-24">
-        <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Nochebuena, jueves 24 de diciembre de 2026:</strong> O&apos;Connell St en Calle de Espoz y Mina 7 junto a Puerta del Sol abre desde las 18:00 — el único local que anunciamos esa noche; Dubliners no abre por su cuenta.{" "}
-          <Link href="/es/noticias/nochebuena-oconnells-sol" className="text-gold underline">
-            Nochebuena en O&apos;Connell&apos;s
-          </Link>
-          {" · "}
-          <Link href="/news/christmas-eve-oconnells-sol" hrefLang="en" className="text-gold underline">
-            Christmas Eve (English)
           </Link>
         </p>
       </DateBound>
