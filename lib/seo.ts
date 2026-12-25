@@ -20,10 +20,15 @@ type BuildMetaOpts = {
   noindex?: boolean;
 };
 
+/** Locale index paths served with a trailing slash (matches sitemap hreflang). */
+const TRAILING_SLASH_PATHS = new Set(["/", "/es", "/de"]);
+
 export function absoluteUrl(path: string): string {
-  const base = getSiteUrl();
-  if (path === "/") return base.endsWith("/") ? base : `${base}/`;
-  return `${base}${path.startsWith("/") ? path : `/${path}`}`;
+  const base = getSiteUrl().replace(/\/$/, "");
+  const normalized = path.startsWith("/") ? path : `/${path}`;
+  if (normalized === "/") return `${base}/`;
+  if (normalized === "/es" || normalized === "/de") return `${base}${normalized}/`;
+  return `${base}${normalized}`;
 }
 
 /** Resolve en path key for a given page path (en, /es/…, or /de/…). */
