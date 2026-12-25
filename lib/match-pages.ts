@@ -83,6 +83,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/nfl-christmas-day-arrival-metro-sol", "/es/noticias/nfl-navidad-como-llegar-hora-sol", "2026-12-26T02:15:00+01:00"),
   ...pair("/news/nfl-christmas-night-bills-broncos-rams-seahawks-sol", "/es/noticias/nfl-noche-navidad-bills-broncos-rams-seahawks-sol", "2026-12-26T02:15:00+01:00"),
   ...pair("/news/nfl-christmas-day-tonight-game-day-sol", "/es/noticias/nfl-navidad-hoy-partidos-sol", "2026-12-26T02:15:00+01:00"),
+  ...pair("/news/nfl-week-16-saturday-arrival-plan-sol", "/es/noticias/nfl-semana-16-sabado-llegada-plan-sol", "2026-12-27T02:00:00+01:00"),
   ...pair("/news/real-madrid-dubai-visiting-fans-sol-guide", "/es/noticias/real-madrid-dubai-aficionados-visitantes-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/nfl-week-17-saturday-night-full-schedule-sol", "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", "2027-01-05T02:15:00+01:00"),
   ...pair("/news/real-madrid-olympiacos-watch-live-sol-without-ticket", "/es/noticias/real-madrid-olympiacos-ver-en-directo-sol", "2027-01-07T20:45:00+01:00"),

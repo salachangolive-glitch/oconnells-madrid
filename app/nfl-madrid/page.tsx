@@ -201,6 +201,10 @@ export default function NflMadridPage() {
               Christmas night Fri 25 Dec: Bills–Broncos 22:30 &amp; Rams–Seahawks 02:15
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-16-saturday-arrival-plan-sol" className="text-cream underline">
+              Sat 26 Dec NFL near Sol: arrival times & evening plan (Bengals–Colts 22:30, Commanders–Vikings 02:00)
+            </Link>
+            {" · "}
             <Link href="/news/nfl-christmas-day-tonight-game-day-sol" className="text-cream underline">
               Christmas Day live today Fri 25 Dec (16:00–03:30)
             </Link>

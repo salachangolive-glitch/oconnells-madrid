@@ -202,6 +202,10 @@ export default function NflMadridPageEs() {
               Noche de Navidad vie 25 dic: Bills–Broncos 22:30 y Rams–Seahawks 02:15
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-16-sabado-llegada-plan-sol" className="text-cream underline">
+              NFL sáb 26 dic junto a Sol: llegada y plan de noche (Bengals–Colts 22:30, Commanders–Vikings 02:00)
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-navidad-hoy-partidos-sol" className="text-cream underline">
               Hoy día de Navidad en directo vie 25 dic (16:00–03:30)
             </Link>

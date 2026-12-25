@@ -164,6 +164,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/nfl-noche-navidad-bills-broncos-rams-seahawks-sol": "2026-12-25",
   "/news/nfl-christmas-day-tonight-game-day-sol": "2026-12-25",
   "/es/noticias/nfl-navidad-hoy-partidos-sol": "2026-12-25",
+  "/news/nfl-week-16-saturday-arrival-plan-sol": "2026-12-26",
+  "/es/noticias/nfl-semana-16-sabado-llegada-plan-sol": "2026-12-26",
   "/news/real-madrid-dubai-visiting-fans-sol-guide": "2026-12-29",
   "/es/noticias/real-madrid-dubai-aficionados-visitantes-sol": "2026-12-29",
   "/news/nfl-week-17-saturday-night-full-schedule-sol": "2027-01-04",
