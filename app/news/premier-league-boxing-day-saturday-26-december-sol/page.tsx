@@ -8,6 +8,9 @@ export const metadata = buildMetadata({
   title: c.title,
   description: c.description,
   path: PREMIER_BOXING_DAY_SATURDAY_26.paths.en,
+  ogImage: "/images/boxing-day-2026-web.webp",
+  ogImageWidth: 1600,
+  ogImageHeight: 900,
 });
 
 export default function Page() {

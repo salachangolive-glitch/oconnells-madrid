@@ -18,6 +18,10 @@ type BuildMetaOpts = {
   canonicalPath?: string;
   /** When true, page stays reachable (200) but is omitted from index (e.g. pending channel). */
   noindex?: boolean;
+  /** Open Graph / Twitter image path. Defaults to `/og.jpg` for every other page. */
+  ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
 };
 
 export function absoluteUrl(path: string): string {
@@ -80,6 +84,9 @@ export function buildMetadata({
   locale = "en",
   canonicalPath,
   noindex,
+  ogImage,
+  ogImageWidth,
+  ogImageHeight,
 }: BuildMetaOpts): Metadata {
   const canonical = absoluteUrl(canonicalPath ?? path);
   const o = SEO_SHORT[path];
@@ -106,6 +113,10 @@ export function buildMetadata({
           ? "tr_TR"
           : "en_GB";
 
+  const ogImageUrl = ogImage ?? "/og.jpg";
+  const ogW = ogImage ? (ogImageWidth ?? 1600) : 1200;
+  const ogH = ogImage ? (ogImageHeight ?? 900) : 630;
+
   return {
     title: { absolute: fullTitle },
     description,
@@ -122,9 +133,9 @@ export function buildMetadata({
       type: "website",
       images: [
         {
-          url: "/og.jpg",
-          width: 1200,
-          height: 630,
+          url: ogImageUrl,
+          width: ogW,
+          height: ogH,
           alt: "O'Connell St Irish Pub Madrid",
         },
       ],
@@ -133,7 +144,7 @@ export function buildMetadata({
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: ["/og.jpg"],
+      images: [ogImageUrl],
     },
     ...(played
       ? { other: { "oc-match-played": MATCH_PAGE_LAST_KICKOFF[path] } }

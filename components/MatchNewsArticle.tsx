@@ -79,6 +79,8 @@ export type MatchArticleData = {
   /** Upcoming-game notice above the hero, auto-hidden after throughYmd (Madrid). Page stays published. */
   /** Owner 23 Dec 2026 21:38: show the official Bears vs Packers videoflyer under the hero. */
   videoFlyer?: boolean;
+  /** Still flyer under the hero (same slot as videoFlyer). Do not crop flyer text. */
+  heroImage?: { src: string; width: number; height: number };
   upcomingNotice?: { throughYmd: string } & Record<MatchLocale, { badge: string; text: string }>;
 };
 
@@ -109,7 +111,7 @@ function jsonLd(d: MatchArticleData, l: MatchLocale) {
     mainEntityOfPage: url,
     datePublished: d.published,
     dateModified: d.published,
-    image: [absoluteUrl("/og.jpg")],
+    image: [absoluteUrl(d.heroImage?.src ?? "/og.jpg")],
     author: org,
     publisher: org,
   };
@@ -212,6 +214,18 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
         <div className="mx-auto mb-8 w-full max-w-2xl" data-article-videoflyer="">
           <NflBearsPackersVideoFlyer locale={locale} />
         </div>
+      ) : null}
+      {data.heroImage ? (
+        <figure className="mx-auto mb-8 w-full max-w-2xl" data-article-hero-image="">
+          <img
+            src={data.heroImage.src}
+            width={data.heroImage.width}
+            height={data.heroImage.height}
+            decoding="async"
+            alt={c.alt}
+            className="h-auto w-full rounded object-contain"
+          />
+        </figure>
       ) : null}
       {data.showSat28NovNotice ? (
         <Saturday28NovOpeningNotice locale={locale} />
