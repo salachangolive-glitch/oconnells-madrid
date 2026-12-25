@@ -391,7 +391,7 @@ export default function EsWhatsOnPage() {
       {/* NFL semana 17 (domingo de Año Nuevo 3 ene 2027): nfl.com by-week/week-17 verificado 18 dic 2026, ET+6. Siete partidos 19:00, Cardinals-Raiders 22:05, Bears-Lions 22:25. Abierto 16:00-03:00. Sin partidos TBD ni madrugadas 02:15/02:20. */}
       <DateBound throughYmd="2027-01-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL semana 17, domingo de Año Nuevo 3 de enero:</strong> siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05 Cardinals–Raiders y 22:25 Bears–Lions (hora de Madrid). Punto de encuentro a menos de un minuto de Sol, abierto de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
+          <strong className="text-cream">NFL semana 17, domingo de Año Nuevo 3 de enero:</strong> siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05 Cardinals–Raiders y 22:25 Bears–Lions y 49ers–Eagles (hora de Madrid). Punto de encuentro a menos de un minuto de Sol, abierto de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-gold underline">
             NFL semana 17: domingo de Año Nuevo en Sol
           </Link>
@@ -511,6 +511,25 @@ export default function EsWhatsOnPage() {
           <Link href="/news/real-madrid-anadolu-efes-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">
             Anadolu Efes fans (English)
           </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid–LASK, UEFA Champions League fase liga J7: partido UEFA 2049661, mar 19 ene 2027 20:00Z = 21:00 CET (recomprobado 25 dic 2026). Ya está en lib/fixtures.ts; fuera de la ventana de la lista de What's On hasta primeros de enero, por eso se anota aquí. */}
+      <DateBound throughYmd="2027-01-19">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Champions League, martes 19 de enero de 2027:</strong> Real Madrid–LASK a las 21:00 (Bernabéu). Punto de encuentro de la afición del LASK junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/news/lask-fans-madrid-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Afición del LASK en Madrid (English)
+          </Link>
+          {" · "}
+          <Link href="/de/real-madrid-lask-treffpunkt-sol" hrefLang="de" className="text-gold underline">
+            LASK-Fans (Deutsch)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid–Maccabi Tel Aviv, Euroliga J24: E2026 partido 236, jue 21 ene 2027 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (api-live.euroleague.net, leído 25 dic 2026). Añadido a lib/fixtures.ts el mismo día. */}
+      <DateBound throughYmd="2027-01-21">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Euroliga, jueves 21 de enero de 2027:</strong> Real Madrid–Maccabi Tel Aviv a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.
         </p>
       </DateBound>
       {/* Real Madrid–Olympiacos, Euroliga J21: E2026 partido 210, 2027-01-07 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (comprobado 17 dic 2026 10:33). Artículo 17 dic 2026 (T-21), afición visitante del Olympiacos. */}

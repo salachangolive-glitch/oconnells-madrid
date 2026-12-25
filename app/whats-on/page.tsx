@@ -391,7 +391,7 @@ export default function WhatsOnPage() {
       {/* NFL Week 17 (New Year's Sunday 3 Jan 2027): nfl.com by-week/week-17 re-verified 18 Dec 2026, ET+6. 7 games 19:00, Raiders at Cardinals 22:05, Lions at Bears 22:25. Open 16:00-03:00. TBD games and 02:15/02:20 closing slots excluded. */}
       <DateBound throughYmd="2027-01-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL Week 17, New Year&apos;s Sunday 3 January:</strong> seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05 Raiders at Cardinals, 22:25 Lions at Bears (Madrid time). Fans&apos; meeting point less than a minute from Sol, open 16:00–03:00, live on our screens.{" "}
+          <strong className="text-cream">NFL Week 17, New Year&apos;s Sunday 3 January:</strong> seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05 Raiders at Cardinals, 22:25 Lions at Bears and Eagles at 49ers (Madrid time). Fans&apos; meeting point less than a minute from Sol, open 16:00–03:00, live on our screens.{" "}
           <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-gold underline">
             NFL Week 17: New Year&apos;s Sunday near Sol
           </Link>
@@ -511,6 +511,25 @@ export default function WhatsOnPage() {
           <Link href="/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
             Anadolu Efes fans (Español)
           </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid v LASK, UEFA Champions League league phase MD7: UEFA match 2049661, Tue 19 Jan 2027 20:00Z = 21:00 CET (re-checked 25 Dec 2026). Already in lib/fixtures.ts; outside the What's On list window until early January, so noted here. */}
+      <DateBound throughYmd="2027-01-19">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Champions League, Tuesday 19 January 2027:</strong> Real Madrid v LASK at 21:00 (Bernabéu). LASK fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/lask-fans-madrid-meeting-point-sol" className="text-gold underline">
+            LASK fans in Madrid: meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/de/real-madrid-lask-treffpunkt-sol" hrefLang="de" className="text-gold underline">
+            LASK-Fans (Deutsch)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid v Maccabi Tel Aviv, EuroLeague R24: E2026 game 236, Thu 21 Jan 2027 20:45 Madrid, confirmedDate/confirmedHour true, Movistar Arena (api-live.euroleague.net, read 25 Dec 2026). Added to lib/fixtures.ts the same day. */}
+      <DateBound throughYmd="2027-01-21">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">EuroLeague, Thursday 21 January 2027:</strong> Real Madrid v Maccabi Tel Aviv at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.
         </p>
       </DateBound>
       {/* Real Madrid v Olympiacos, EuroLeague R21: E2026 game 210, localDate 2027-01-07T20:45:00, confirmedDate/confirmedHour true, MOVISTAR ARENA (re-checked 17 Dec 2026 10:33). Article 17 Dec 2026 (T-21), visiting Olympiacos fans. */}
