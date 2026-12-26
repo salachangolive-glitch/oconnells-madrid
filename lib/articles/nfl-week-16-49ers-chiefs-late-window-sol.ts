@@ -62,6 +62,7 @@ export const NFL_WEEK16_LATE_WINDOW_49ERS_CHIEFS: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 16 near Sol",
       links: [
+        { href: "/news/nfl-week-16-sunday-arrival-plan-sol", label: "Sun 27 Dec arrival times & evening plan near Sol (19:00 to 49ers–Chiefs 22:25)" },
         { href: "/news/nfl-week-16-saturday-arrival-plan-sol", label: "Sat 26 Dec NFL near Sol: arrival times & evening plan (Bengals–Colts 22:30, Commanders–Vikings 02:00)" },
         { href: "/news/nfl-christmas-day-tonight-game-day-sol", label: "Christmas Day Fri 25 Dec live today near Sol (16:00–03:30)" },
         { href: "/news/nfl-christmas-night-bills-broncos-rams-seahawks-sol", label: "Christmas night Fri 25 Dec: Bills–Broncos 22:30 & Rams–Seahawks 02:15" },
@@ -119,6 +120,7 @@ export const NFL_WEEK16_LATE_WINDOW_49ERS_CHIEFS: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 16 en Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-16-domingo-llegada-plan-sol", label: "Domingo 27 dic: a qué hora llegar y plan de tarde-noche junto a Sol" },
         { href: "/es/noticias/nfl-semana-16-sabado-llegada-plan-sol", label: "NFL sáb 26 dic junto a Sol: llegada y plan de noche (Bengals–Colts 22:30, Commanders–Vikings 02:00)" },
         { href: "/es/noticias/nfl-navidad-hoy-partidos-sol", label: "NFL hoy día de Navidad vie 25 dic en directo junto a Sol (16:00–03:30)" },
         { href: "/es/noticias/nfl-noche-navidad-bills-broncos-rams-seahawks-sol", label: "Noche de Navidad vie 25 dic: Bills–Broncos 22:30 y Rams–Seahawks 02:15" },

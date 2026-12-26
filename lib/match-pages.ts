@@ -85,6 +85,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/nfl-christmas-day-tonight-game-day-sol", "/es/noticias/nfl-navidad-hoy-partidos-sol", "2026-12-26T02:15:00+01:00"),
   ...pair("/news/nfl-week-16-saturday-arrival-plan-sol", "/es/noticias/nfl-semana-16-sabado-llegada-plan-sol", "2026-12-27T02:00:00+01:00"),
   ...pair("/news/nfl-week-16-saturday-tonight-live-sol", "/es/noticias/nfl-semana-16-sabado-hoy-directo-sol", "2026-12-27T02:00:00+01:00"),
+  ...pair("/news/nfl-week-16-sunday-arrival-plan-sol", "/es/noticias/nfl-semana-16-domingo-llegada-plan-sol", "2026-12-27T22:25:00+01:00"),
   ...pair("/news/real-madrid-dubai-three-days-matchday-checklist-sol", "/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol", "/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol", "2027-01-02T21:00:00+01:00"),
   ...pair("/news/nfl-week-17-eagles-49ers-late-sunday-sol", "/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol", "2027-01-05T02:15:00+01:00"),

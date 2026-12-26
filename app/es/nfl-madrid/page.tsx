@@ -210,6 +210,10 @@ export default function NflMadridPageEs() {
               NFL hoy en directo sáb 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-16-domingo-llegada-plan-sol" className="text-cream underline">
+              NFL dom 27 dic junto a Sol: llegada y plan (19:00 a 49ers–Chiefs 22:25)
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-navidad-hoy-partidos-sol" className="text-cream underline">
               Hoy día de Navidad en directo vie 25 dic (16:00–03:30)
             </Link>

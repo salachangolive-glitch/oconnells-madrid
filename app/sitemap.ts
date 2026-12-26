@@ -181,6 +181,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/es/noticias/nfl-semana-16-sabado-llegada-plan-sol": "2026-12-26",
   "/news/nfl-week-16-saturday-tonight-live-sol": "2026-12-26",
   "/es/noticias/nfl-semana-16-sabado-hoy-directo-sol": "2026-12-26",
+  "/news/nfl-week-16-sunday-arrival-plan-sol": "2026-12-27",
+  "/es/noticias/nfl-semana-16-domingo-llegada-plan-sol": "2026-12-27",
   "/news/real-madrid-dubai-three-days-matchday-checklist-sol": "2026-12-29",
   "/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol": "2026-12-29",
   "/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol": "2027-01-02",

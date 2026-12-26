@@ -336,6 +336,10 @@ export default function EsWhatsOnPage() {
             NFL hoy en directo sáb 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-16-domingo-llegada-plan-sol" className="text-gold underline">
+            NFL dom 27 dic junto a Sol: llegada y plan (19:00 a 49ers–Chiefs 22:25)
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
             Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
           </Link>

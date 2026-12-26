@@ -64,6 +64,7 @@ export const NFL_WEEK16_SATURDAY_TONIGHT_LIVE_SOL: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-16-sunday-arrival-plan-sol", label: "Sun 27 Dec arrival times & evening plan near Sol (19:00 to 49ers–Chiefs 22:25)" },
         { href: "/news/nfl-week-16-saturday-arrival-plan-sol", label: "Sat 26 Dec NFL near Sol: arrival times & night plan" },
         { href: "/news/nfl-week-16-saturday-night-sol", label: "Saturday night Sat 26 Dec: Bengals–Colts & Commanders–Vikings" },
         { href: "/news/nfl-week-16-sunday-27-december-sol", label: "Sunday 27 Dec NFL: 19:00 slate & 49ers–Chiefs 22:25" },
@@ -121,6 +122,7 @@ export const NFL_WEEK16_SATURDAY_TONIGHT_LIVE_SOL: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-16-domingo-llegada-plan-sol", label: "Domingo 27 dic: a qué hora llegar y plan de tarde-noche junto a Sol" },
         { href: "/es/noticias/nfl-semana-16-sabado-llegada-plan-sol", label: "NFL sáb 26 dic junto a Sol: llegada y plan de noche" },
         { href: "/es/noticias/nfl-semana-16-sabado-noche-sol", label: "Sábado noche 26 dic: Bengals–Colts y Commanders–Vikings" },
         { href: "/es/noticias/nfl-semana-16-domingo-27-diciembre-sol", label: "Domingo 27 dic NFL: 19:00 y 49ers–Chiefs 22:25" },

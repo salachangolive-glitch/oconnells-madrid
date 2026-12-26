@@ -209,6 +209,10 @@ export default function NflMadridPage() {
               NFL live tonight Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-16-sunday-arrival-plan-sol" className="text-cream underline">
+              Sun 27 Dec NFL near Sol: arrival times &amp; evening plan (19:00 to 49ers–Chiefs 22:25)
+            </Link>
+            {" · "}
             <Link href="/news/nfl-christmas-day-tonight-game-day-sol" className="text-cream underline">
               Christmas Day live today Fri 25 Dec (16:00–03:30)
             </Link>
