@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
-import { HomeBoxingDayDec26Block } from "@/components/HomeBoxingDayDec26Block";
+import { HomeNocheviejaDec31Block } from "@/components/HomeNocheviejaDec31Block";
 import { HomeFuryJoshuaDec11Block } from "@/components/HomeFuryJoshuaDec11Block";
 import { HomeSpotlightDec1017Block } from "@/components/HomeSpotlightDec1017Block";
 import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
@@ -41,7 +41,7 @@ export default function EsHomePage() {
       altLangHref="/"
       cover={
         <>
-          <HomeBoxingDayDec26Block locale="es" />
+          <HomeNocheviejaDec31Block locale="es" />
           <HomeFuryJoshuaDec11Block locale="es" />
           <HomeSpotlightDec1017Block locale="es" />
           <VenueHero
@@ -249,14 +249,6 @@ export default function EsHomePage() {
           >
             Copas junto a Sol y después de la cena de empresa →
           </Link>
-        </p>
-        {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
-        <p className="mt-2 text-sm text-cream-muted sm:text-base">
-          ¿Pasas la Nochevieja junto a Sol? Nuestra{" "}
-          <Link href="/es/noticias/nochevieja-sol-guia-practica" className="text-gold underline">
-            guía práctica de Nochevieja junto a Sol
-          </Link>{" "}
-          repasa qué tener en cuenta antes y después de las campanadas y cómo llegar a Espoz y Mina 7.
         </p>
       </section>
 

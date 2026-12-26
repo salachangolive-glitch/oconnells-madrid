@@ -6,6 +6,8 @@ import { PageHero, Section } from "@/components/Prose";
 import { NOCHEVIEJA_SOL_2026 } from "@/lib/articles/nochevieja-sol-guia-2026";
 import { guideArticleJsonLd } from "@/lib/jsonld";
 import { MAPS_URL } from "@/lib/venue";
+import { DateBound } from "@/components/DateBound";
+import { NOCHEVIEJA_POSTER, NOCHEVIEJA_POSTER_ALT } from "@/components/HomeNocheviejaDec31Block";
 
 /**
  * New Year's Eve 2026 near Sol — practical logistics guide, ES primary + EN twin.
@@ -26,6 +28,21 @@ export function NocheviejaSolGuide({ locale }: { locale: "es" | "en" }) {
         })}
       />
       <PageHero eyebrow={c.eyebrow} title={c.h1} lead={c.lead} />
+      <div data-date-bound-wrap="">
+        <DateBound throughYmd="2026-12-31">
+          <figure className="mb-8 max-w-3xl">
+            <img
+              src={NOCHEVIEJA_POSTER}
+              width={1600}
+              height={900}
+              decoding="async"
+              alt={NOCHEVIEJA_POSTER_ALT[locale]}
+              className="block h-auto w-full rounded-lg border border-gold/30 object-contain"
+              style={{ aspectRatio: "16 / 9" }}
+            />
+          </figure>
+        </DateBound>
+      </div>
       <p className="mb-8">
         <DirectionsButton locale={locale} />
       </p>
@@ -36,6 +53,10 @@ export function NocheviejaSolGuide({ locale }: { locale: "es" | "en" }) {
         <p>
           <a href={urls.ayuntamiento} target="_blank" rel="noopener noreferrer" className="text-gold underline">
             {c.check.linkAyto}
+          </a>
+          {" · "}
+          <a href={urls.crtm} target="_blank" rel="noopener noreferrer" className="text-gold underline">
+            {locale === "es" ? "Información del CRTM" : "CRTM transport information (Spanish)"}
           </a>
           {" · "}
           <a href={urls.metro} target="_blank" rel="noopener noreferrer" className="text-gold underline">

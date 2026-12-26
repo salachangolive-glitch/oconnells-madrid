@@ -55,21 +55,22 @@ export const NOCHEVIEJA_SOL_2026 = {
   urls: {
     ayuntamiento: "https://www.madrid.es",
     metro: "https://www.metromadrid.es",
+    crtm: "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/22122026-la-comunidad-de-madrid-refuerza-hasta-un-200-el-servicio-de-metro-y-20-lineas-de-autobuses-durante-la-navidad/?lang=es",
   },
   copy: {
     es: {
       title: "Nochevieja junto a Sol: guía práctica",
       description:
         "Nochevieja junto a Sol: antes y después de las campanadas, a pie hasta Espoz y Mina 7 y alternativas de metro cercanas. Punto de encuentro tras las uvas.",
-      eyebrow: "Guía práctica · Nochevieja 2026 · jueves 31 de diciembre",
+      eyebrow: "Guía práctica · Nochevieja 2026 · jueves 31 de diciembre de 2026",
       h1: "Nochevieja junto a Sol: antes y después de las campanadas",
       lead:
         "La Puerta del Sol es el centro de la noche, pero lo que de verdad marca la diferencia es cómo planificas la salida. Esta guía reúne lo práctico: qué tener en cuenta antes de las uvas, cómo moverte después y un punto de encuentro en una calle lateral, a pocos pasos de la plaza: O'Connell St, Calle de Espoz y Mina 7.",
       check: {
         title: "Antes de nada: consulta al Ayuntamiento y a Metro",
         paras: [
-          "El plan de la Puerta del Sol para Nochevieja lo define el Ayuntamiento de Madrid, y Metro de Madrid puede modificar el servicio o limitar accesos en la zona. Esta guía no da por hechos accesos, cortes ni cierres de estaciones para esta noche.",
-          "Puede haber cortes y restricciones en la zona de Sol. Antes de salir de casa, mira la información publicada en las webs del Ayuntamiento de Madrid y de Metro de Madrid. Actualizaremos esta página cuando el Ayuntamiento publique el dispositivo de este año.",
+          "La estación de Sol cerrará durante las celebraciones del 30 y 31 de diciembre de 2026. Valora Sevilla (L2) y sigue la señalización y las indicaciones de Policía; los accesos a pie pueden cambiar.",
+          "Puede haber otros cortes y restricciones en la zona de Sol. Antes de salir de casa, mira la información publicada por el Consorcio Regional de Transportes de Madrid (CRTM), el Ayuntamiento de Madrid y Metro de Madrid.",
         ],
         linkAyto: "Web del Ayuntamiento de Madrid",
         linkMetro: "Web de Metro de Madrid",
@@ -81,7 +82,7 @@ export const NOCHEVIEJA_SOL_2026 = {
           "Llevad las doce uvas ya preparadas, ropa de abrigo, calzado cómodo y el móvil con batería.",
           "Elegid de antemano vuestra ruta de vuelta y una estación de metro alternativa a Sol (más abajo tenéis cinco).",
           "Salid con margen: el centro se llena y los accesos pueden cambiar sobre la marcha. Si hay indicaciones sobre el terreno, seguidlas.",
-          "O'Connell St abre en Nochevieja. El horario de esa noche todavía no está confirmado, así que no lo deis por supuesto: escribidnos antes si queréis contar con nosotros en el plan.",
+          "O'Connell St abre el jueves 31 de diciembre de 2026 y permanece abierto hasta la madrugada.",
         ],
       },
       after: {
@@ -90,7 +91,7 @@ export const NOCHEVIEJA_SOL_2026 = {
           "No hace falta salir en el primer minuto: tras las uvas mucha gente se mueve a la vez. Felicitaos, esperad a que se despeje un poco y salid en grupo pequeño.",
           "Evitad pararos en las bocas de metro y en los cruces de la plaza: suelen atascarse antes.",
           "Alejaos de la plaza por calles laterales en vez de por la salida más directa.",
-          "Si la estación de Sol tiene el servicio limitado o los accesos cerrados, no esperéis allí: caminad hasta otra estación cercana (ver más abajo).",
+          "Como la estación de Sol cerrará durante las celebraciones, no esperéis allí: valorad Sevilla (L2) u otra estación cercana (ver más abajo), siguiendo la señalización.",
           "Para reagruparos, quedad en una calle lateral y no en medio de la plaza. A pocos pasos está O'Connell St, en Espoz y Mina 7: fachada roja con el rótulo dorado.",
         ],
       },
@@ -111,7 +112,7 @@ export const NOCHEVIEJA_SOL_2026 = {
       metro: {
         title: "Alternativas de metro cerca de Sol",
         intro:
-          "Si la estación de Sol (líneas 1, 2 y 3, y Cercanías) está limitada o saturada, estas estaciones reales están a unos 450–650 metros en línea recta de Espoz y Mina 7. Las distancias son aproximadas.",
+          "Durante el cierre de la estación de Sol (líneas 1, 2 y 3, y Cercanías) los días 30 y 31 de diciembre, estas estaciones son alternativas a unos 450–650 metros en línea recta de Espoz y Mina 7. Las distancias son aproximadas.",
         stations: [
           { name: "Sevilla", lines: "Línea 2", note: "Bajo la Calle de Alcalá, junto a la Calle de Sevilla. Una parada desde Sol. Unos 450 m." },
           { name: "Tirso de Molina", lines: "Línea 1", note: "En la plaza del mismo nombre. Una parada desde Sol. Unos 450 m." },
@@ -125,8 +126,8 @@ export const NOCHEVIEJA_SOL_2026 = {
       know: {
         title: "Qué sabemos y qué no",
         paras: [
-          "Sabemos que O'Connell St abre en Nochevieja. El horario de esa noche todavía no está confirmado: los horarios generales que aparecen en la web no se aplican a esa noche. Publicaremos los detalles aquí cuando estén confirmados.",
-          "Tampoco damos por hechas las medidas del Ayuntamiento ni el servicio de Metro de 2026: esta guía se actualizará cuando se publique el dispositivo de este año.",
+          "O'Connell St abre el jueves 31 de diciembre de 2026 y permanece abierto hasta la madrugada. Los horarios generales que aparecen en la web no se aplican a esa noche.",
+          "El CRTM ha anunciado el cierre de la estación de Sol durante las celebraciones del 30 y 31 de diciembre. Los recorridos a pie pueden cambiar según los cortes; sigue las indicaciones sobre el terreno.",
         ],
       },
       find: "Dónde estamos",
@@ -143,15 +144,15 @@ export const NOCHEVIEJA_SOL_2026 = {
       title: "New Year's Eve near Sol: a practical guide",
       description:
         "New Year's Eve near Sol: before and after the chimes, the walk to Espoz y Mina 7 and nearby Metro alternatives. A meeting point once the grapes are done.",
-      eyebrow: "Practical guide · New Year's Eve 2026 · Thursday 31 December",
+      eyebrow: "Practical guide · New Year's Eve 2026 · Thursday 31 December 2026",
       h1: "New Year's Eve near Sol: before and after the chimes",
       lead:
         "Puerta del Sol is the centre of the night, but what really makes the difference is how you plan your exit. This guide covers the practical side: what to sort before the grapes, how to move afterwards, and a meeting point on a side street a few steps from the square: O'Connell St, Calle de Espoz y Mina 7.",
       check: {
         title: "First: check the city council and Metro",
         paras: [
-          "The Puerta del Sol plan for New Year's Eve is set by the Madrid city council (Ayuntamiento de Madrid), and Metro de Madrid may change service or limit access around the area. This guide does not assume any access rules, street cuts or station closures for this year.",
-          "There may be cuts and restrictions around Sol. Before you head out, check the information published on the Ayuntamiento de Madrid and Metro de Madrid websites. We will update this page once the Ayuntamiento publishes this year's plan.",
+          "Sol station will close during the celebrations on 30 and 31 December 2026. Consider Sevilla (L2) and follow the signs and police instructions; pedestrian access may change.",
+          "There may be other cuts and restrictions around Sol. Before you head out, check the information published by the Madrid Regional Transport Consortium (CRTM), the Ayuntamiento de Madrid and Metro de Madrid.",
         ],
         linkAyto: "Ayuntamiento de Madrid website",
         linkMetro: "Metro de Madrid website",
@@ -163,7 +164,7 @@ export const NOCHEVIEJA_SOL_2026 = {
           "Bring your twelve grapes ready to eat, warm clothes, comfortable shoes and a charged phone.",
           "Pick your way home in advance, plus a Metro station other than Sol (five are listed below).",
           "Leave with margin: the centre fills up and access can change on the day. If there are signs or instructions on the ground, follow them.",
-          "O'Connell St is open on New Year's Eve. The opening time for that night is not confirmed yet, so don't assume it: message us first if you want to include us in your plan.",
+          "O'Connell St is open on Thursday 31 December 2026 until late.",
         ],
       },
       after: {
@@ -172,7 +173,7 @@ export const NOCHEVIEJA_SOL_2026 = {
           "You don't need to leave in the first minute: after the grapes, a lot of people move at once. Hug your people, let it thin out a little, and leave in a small group.",
           "Don't stop at Metro entrances or crossings around the square: they tend to clog up first.",
           "Move away from the square along side streets rather than the most direct exit.",
-          "If Sol station has limited service or closed entrances, don't wait there: walk to another nearby station (see below).",
+          "As Sol station will close during the celebrations, don't wait there: consider Sevilla (L2) or another nearby station (see below), and follow the signs.",
           "To regroup, pick a side street rather than the middle of the square. O'Connell St is a few steps away at Espoz y Mina 7: red facade, gold lettering.",
         ],
       },
@@ -193,7 +194,7 @@ export const NOCHEVIEJA_SOL_2026 = {
       metro: {
         title: "Metro alternatives near Sol",
         intro:
-          "If Sol station (lines 1, 2 and 3, and Cercanías) is limited or overcrowded, these real stations are roughly 450–650 metres in a straight line from Espoz y Mina 7. Distances are approximate.",
+          "While Sol station (lines 1, 2 and 3, and Cercanías) is closed on 30 and 31 December, these alternative stations are roughly 450–650 metres in a straight line from Espoz y Mina 7. Distances are approximate.",
         stations: [
           { name: "Sevilla", lines: "Line 2", note: "Under Calle de Alcalá, at Calle de Sevilla. One stop from Sol. About 450 m." },
           { name: "Tirso de Molina", lines: "Line 1", note: "On the square of the same name. One stop from Sol. About 450 m." },
@@ -207,8 +208,8 @@ export const NOCHEVIEJA_SOL_2026 = {
       know: {
         title: "What we know and what we don't",
         paras: [
-          "We know O'Connell St is open on New Year's Eve. The opening time for that night is not confirmed yet: the general hours shown elsewhere on this site do not apply to that night. We will publish the details here once they are confirmed.",
-          "We also don't assume the city council's measures or Metro service for 2026: this guide will be updated when this year's plan is published.",
+          "O'Connell St is open on Thursday 31 December 2026 until late. The general hours shown elsewhere on this site do not apply to that night.",
+          "CRTM has announced that Sol station will close during the celebrations on 30 and 31 December. Walking routes may change with street cuts; follow the instructions on the ground.",
         ],
       },
       find: "Find us",

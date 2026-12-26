@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
-import { HomeBoxingDayDec26Block } from "@/components/HomeBoxingDayDec26Block";
+import { HomeNocheviejaDec31Block } from "@/components/HomeNocheviejaDec31Block";
 import { HomeFuryJoshuaDec11Block } from "@/components/HomeFuryJoshuaDec11Block";
 import { HomeSpotlightDec1017Block } from "@/components/HomeSpotlightDec1017Block";
 import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
@@ -40,7 +40,7 @@ export default function HomePage() {
       altLangHref="/es"
       cover={
         <>
-          <HomeBoxingDayDec26Block locale="en" />
+          <HomeNocheviejaDec31Block locale="en" />
           <HomeFuryJoshuaDec11Block locale="en" />
           <HomeSpotlightDec1017Block locale="en" />
           <VenueHero variant="hero" />
@@ -244,14 +244,6 @@ export default function HomePage() {
           <Link href="/drinks-sol" className="text-sm text-gold hover:text-cream">
             Drinks next to Sol, and after the office Christmas dinner →
           </Link>
-        </p>
-        {/* Nochevieja 2026: enlazado de la guía (DG 9 dic 2026). Sin horario de Nochevieja. */}
-        <p className="mt-2 text-sm text-cream-muted sm:text-base">
-          Spending New Year&apos;s Eve near Sol? Our{" "}
-          <Link href="/news/new-years-eve-sol-practical-guide" className="text-gold underline">
-            practical guide to New Year&apos;s Eve near Sol
-          </Link>{" "}
-          covers the time before and after the chimes and getting to Espoz y Mina 7.
         </p>
       </section>
 
