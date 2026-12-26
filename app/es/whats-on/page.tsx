@@ -332,6 +332,10 @@ export default function EsWhatsOnPage() {
             NFL sáb 26 dic junto a Sol: llegada y plan de noche (Bengals–Colts 22:30, Commanders–Vikings 02:00)
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-16-sabado-hoy-directo-sol" className="text-gold underline">
+            NFL hoy en directo sáb 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
             Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
           </Link>
@@ -359,6 +363,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/nfl-semana-17-sabado-noche-horarios-sol" className="text-gold underline">
             Horarios confirmados y noche del sáb 2 ene
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol" className="text-gold underline">
+            Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-17-lions-bears-noche-sol" className="text-gold underline">
@@ -434,6 +442,10 @@ export default function EsWhatsOnPage() {
             Guía para aficionados visitantes de Dubai Basketball (mar 29 dic)
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol" className="text-gold underline">
+            A 3 días: guía práctica del martes 29 dic junto a Sol
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-plan-ahead-tuesday-29-december-sol" hrefLang="en" className="text-gold underline">
             Plan ahead (English)
           </Link>
@@ -465,12 +477,29 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Real Madrid–Laguna Tenerife, Liga Endesa ACB J16: sáb 2 ene 2027 21:00 Madrid, Movistar Arena (Radar 24 dic 2026). Artículo 26 dic 2026 (T-7). */}
+      <DateBound throughYmd="2027-01-02">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Liga Endesa ACB, sábado 2 de enero de 2027:</strong> Real Madrid–Laguna Tenerife a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 16:00, antes y después del partido — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol" className="text-gold underline">
+            Real Madrid–Laguna Tenerife: punto de encuentro junto a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol" hrefLang="en" className="text-gold underline">
+            Real Madrid v Laguna Tenerife (English)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid–Anadolu Efes, Euroliga J23: E2026 partido 224, jue 14 ene 2027 20:45 Madrid, hora confirmada, Movistar Arena (Radar 24 dic 2026). Artículo 24 dic 2026 (T-21), afición visitante del Anadolu Efes. */}
       <DateBound throughYmd="2027-01-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 14 de enero de 2027:</strong> Real Madrid–Anadolu Efes a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol" className="text-gold underline">
             Afición del Anadolu Efes en Madrid: punto de encuentro en Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-anadolu-efes-metro-sol-arena" className="text-gold underline">
+            De Sol al Movistar Arena en Metro línea 2
           </Link>
           {" · "}
           <Link href="/news/real-madrid-anadolu-efes-fans-meeting-point-sol" hrefLang="en" className="text-gold underline">

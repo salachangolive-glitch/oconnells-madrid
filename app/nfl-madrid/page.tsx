@@ -205,6 +205,10 @@ export default function NflMadridPage() {
               Sat 26 Dec NFL near Sol: arrival times & evening plan (Bengals–Colts 22:30, Commanders–Vikings 02:00)
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-16-saturday-tonight-live-sol" className="text-cream underline">
+              NFL live tonight Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
+            </Link>
+            {" · "}
             <Link href="/news/nfl-christmas-day-tonight-game-day-sol" className="text-cream underline">
               Christmas Day live today Fri 25 Dec (16:00–03:30)
             </Link>
@@ -233,6 +237,10 @@ export default function NflMadridPage() {
             {" · "}
             <Link href="/news/nfl-week-17-saturday-night-full-schedule-sol" className="text-cream underline">
               Full confirmed schedule &amp; Sat 2 Jan night
+            </Link>
+            {" · "}
+            <Link href="/news/nfl-week-17-eagles-49ers-late-sunday-sol" className="text-cream underline">
+              Sun 3 Jan night: Eagles–49ers 22:25 &amp; Broncos–Patriots 02:20
             </Link>
             {" · "}
             <Link href="/news/nfl-week-17-lions-bears-late-games-sol" className="text-cream underline">

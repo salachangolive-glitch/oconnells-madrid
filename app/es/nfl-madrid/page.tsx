@@ -206,6 +206,10 @@ export default function NflMadridPageEs() {
               NFL sáb 26 dic junto a Sol: llegada y plan de noche (Bengals–Colts 22:30, Commanders–Vikings 02:00)
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-16-sabado-hoy-directo-sol" className="text-cream underline">
+              NFL hoy en directo sáb 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-navidad-hoy-partidos-sol" className="text-cream underline">
               Hoy día de Navidad en directo vie 25 dic (16:00–03:30)
             </Link>
@@ -234,6 +238,10 @@ export default function NflMadridPageEs() {
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-sabado-noche-horarios-sol" className="text-cream underline">
               Horarios confirmados y noche del sáb 2 ene
+            </Link>
+            {" · "}
+            <Link href="/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol" className="text-cream underline">
+              Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20
             </Link>
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-lions-bears-noche-sol" className="text-cream underline">

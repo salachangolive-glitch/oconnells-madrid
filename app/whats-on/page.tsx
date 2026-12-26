@@ -332,6 +332,10 @@ export default function WhatsOnPage() {
             Sat 26 Dec NFL near Sol: arrival times & evening plan (Bengals–Colts 22:30, Commanders–Vikings 02:00)
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-16-saturday-tonight-live-sol" className="text-gold underline">
+            NFL live tonight Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-gold underline">
             Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
           </Link>
@@ -359,6 +363,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/nfl-week-17-saturday-night-full-schedule-sol" className="text-gold underline">
             Full confirmed schedule &amp; Sat 2 Jan night
+          </Link>
+          {" · "}
+          <Link href="/news/nfl-week-17-eagles-49ers-late-sunday-sol" className="text-gold underline">
+            Sun 3 Jan night: Eagles–49ers 22:25 &amp; Broncos–Patriots 02:20
           </Link>
           {" · "}
           <Link href="/news/nfl-week-17-lions-bears-late-games-sol" className="text-gold underline">
@@ -434,6 +442,10 @@ export default function WhatsOnPage() {
             Visiting Dubai Basketball fans guide (Tue 29 Dec)
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-three-days-matchday-checklist-sol" className="text-gold underline">
+            3 days out: Tuesday 29 Dec matchday checklist near Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-organizar-martes-29-diciembre-sol" hrefLang="es" className="text-gold underline">
             Organiza el martes 29 (Español)
           </Link>
@@ -465,12 +477,29 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Real Madrid v Laguna Tenerife, Liga Endesa ACB R16: Sat 2 Jan 2027 21:00 Madrid, Movistar Arena (Radar 24 Dec 2026). Article 26 Dec 2026 (T-7). */}
+      <DateBound throughYmd="2027-01-02">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Liga Endesa ACB, Saturday 2 January 2027:</strong> Real Madrid v Laguna Tenerife at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol" className="text-gold underline">
+            Real Madrid v Laguna Tenerife: fans&apos; meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
+            Real Madrid–Laguna Tenerife (Español)
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid v Anadolu Efes, EuroLeague R23: E2026 game 224, Thu 14 Jan 2027 20:45 Madrid, confirmedHour, Movistar Arena (Radar 24 Dec 2026). Article 24 Dec 2026 (T-21), visiting Anadolu Efes fans. */}
       <DateBound throughYmd="2027-01-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 14 January 2027:</strong> Real Madrid v Anadolu Efes at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
           <Link href="/news/real-madrid-anadolu-efes-fans-meeting-point-sol" className="text-gold underline">
             Anadolu Efes fans in Madrid: meeting point near Sol
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-anadolu-efes-sol-to-arena-metro" className="text-gold underline">
+            Sol to Movistar Arena by Metro line 2
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol" hrefLang="es" className="text-gold underline">

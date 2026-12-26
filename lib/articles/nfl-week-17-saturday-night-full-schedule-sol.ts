@@ -75,6 +75,7 @@ export const NFL_WEEK_17_SATURDAY_NIGHT_FULL_SCHEDULE_SOL: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 17 near Sol",
       links: [
+        { href: "/news/nfl-week-17-eagles-49ers-late-sunday-sol", label: "Sun 3 Jan night: Eagles–49ers 22:25 & Broncos–Patriots 02:20" },
         { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Sunday 3 Jan early window at 19:00 near Sol" },
         { href: "/news/nfl-week-17-lions-bears-late-games-sol", label: "Sunday 3 Jan late window: Lions–Bears & Raiders–Cardinals" },
         { href: "/news/nfl-week-17-new-year-sunday-sol", label: "NFL Week 17 New Year's Sunday overview near Sol" },
@@ -134,6 +135,7 @@ export const NFL_WEEK_17_SATURDAY_NIGHT_FULL_SCHEDULE_SOL: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 17 junto a Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol", label: "Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20" },
         { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Domingo 3 ene franja de las 19:00 junto a Sol" },
         { href: "/es/noticias/nfl-semana-17-lions-bears-tarde-sol", label: "Domingo 3 ene franja nocturna: Lions–Bears y Raiders–Cardinals" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "Resumen NFL semana 17 domingo de Año Nuevo en Sol" },

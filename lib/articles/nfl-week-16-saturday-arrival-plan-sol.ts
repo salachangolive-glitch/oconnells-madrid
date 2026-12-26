@@ -74,6 +74,7 @@ export const NFL_WEEK16_SATURDAY_ARRIVAL_PLAN_SOL: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 16 near Sol",
       links: [
+        { href: "/news/nfl-week-16-saturday-tonight-live-sol", label: "NFL live tonight Sat 26 Dec: Bengals–Colts 22:30 & Commanders–Vikings 02:00" },
         { href: "/news/nfl-week-16-saturday-night-sol", label: "Saturday night 26 Dec: Bengals–Colts 22:30 & Commanders–Vikings 02:00" },
         { href: "/news/nfl-christmas-day-tonight-game-day-sol", label: "Christmas Day Fri 25 Dec live today near Sol (16:00–03:30)" },
         { href: "/news/nfl-week-16-post-christmas-weekend-sol", label: "Post-Christmas NFL weekend (26–28 Dec) near Sol" },
@@ -138,6 +139,7 @@ export const NFL_WEEK16_SATURDAY_ARRIVAL_PLAN_SOL: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 16 en Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-16-sabado-hoy-directo-sol", label: "NFL hoy en directo sáb 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00" },
         { href: "/es/noticias/nfl-semana-16-sabado-noche-sol", label: "Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00" },
         { href: "/es/noticias/nfl-navidad-hoy-partidos-sol", label: "NFL hoy día de Navidad vie 25 dic en directo junto a Sol (16:00–03:30)" },
         { href: "/es/noticias/nfl-semana-16-fin-de-semana-navidad-sol", label: "Fin de semana post-Navidad NFL (26–28 dic) en Sol" },

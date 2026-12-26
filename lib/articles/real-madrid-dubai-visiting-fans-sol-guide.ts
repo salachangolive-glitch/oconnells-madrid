@@ -60,6 +60,7 @@ export const REAL_MADRID_DUBAI_VISITING_FANS_SOL_GUIDE: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More Real Madrid v Dubai Basketball guides",
       links: [
+        { href: "/news/real-madrid-dubai-three-days-matchday-checklist-sol", label: "3 days out: Tuesday 29 Dec matchday checklist near Sol" },
         { href: "/news/real-madrid-dubai-sol-hotels-evening-plan", label: "Evening plan from hotels near Sol (Tue 29 Dec)" },
         { href: "/news/real-madrid-dubai-basketball-fans-meeting-point-sol", label: "Fans' meeting point near Sol: Real Madrid v Dubai Basketball" },
         { href: "/news/real-madrid-dubai-watch-without-ticket-sol", label: "Watch Real Madrid v Dubai live near Sol without an arena ticket" },
@@ -115,6 +116,7 @@ export const REAL_MADRID_DUBAI_VISITING_FANS_SOL_GUIDE: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más guías del Real Madrid–Dubai Basketball",
       links: [
+        { href: "/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol", label: "A 3 días: guía práctica del martes 29 dic junto a Sol" },
         { href: "/es/noticias/real-madrid-dubai-plan-noche-centro-sol", label: "Plan de noche desde hoteles junto a Sol (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Punto de encuentro junto a Sol: Real Madrid–Dubai Basketball" },
         { href: "/es/noticias/real-madrid-dubai-ver-sin-entrada-sol", label: "Ver el Real Madrid–Dubai en directo junto a Sol sin entrada" },

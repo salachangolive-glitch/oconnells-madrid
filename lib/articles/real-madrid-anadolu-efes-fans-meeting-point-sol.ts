@@ -73,6 +73,7 @@ export const RM_ANADOLU_EFES_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-anadolu-efes-sol-to-arena-metro", label: "Sol to Movistar Arena by Metro line 2 (Thu 14 Jan)" },
         { href: "/news/real-madrid-olympiacos-fans-meeting-point-sol", label: "Olympiacos fans in Madrid: meeting point near Sol (Thu 7 Jan)" },
         { href: "/news/real-madrid-dubai-basketball-fans-meeting-point-sol", label: "Real Madrid v Dubai: fans' meeting point near Sol" },
         { href: "/whats-on", label: "What's On" },
@@ -137,6 +138,7 @@ export const RM_ANADOLU_EFES_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-anadolu-efes-metro-sol-arena", label: "De Sol al Movistar Arena en Metro línea 2 (jue 14 ene)" },
         { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Afición del Olympiacos en Madrid: punto de encuentro en Sol (jue 7 ene)" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Real Madrid–Dubai: punto de encuentro en Sol" },
         { href: "/es/whats-on", label: "Agenda" },
