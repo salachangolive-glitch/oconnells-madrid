@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ErasmusOrigin2027Links } from "@/components/ErasmusOrigin2027Links";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
@@ -107,6 +108,7 @@ export default function ErasmusPage() {
           .
         </p>
       </Section>
+      <ErasmusOrigin2027Links locale="en" />
     </PageShell>
   );
 }

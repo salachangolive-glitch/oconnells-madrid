@@ -25,6 +25,8 @@ function localeFor(file) {
   if (rel === "/de.html" || rel.startsWith("/de/")) return "de";
   if (rel.startsWith("/ca/")) return "ca";
   if (rel.startsWith("/tr/")) return "tr";
+  if (rel.startsWith("/it/")) return "it";
+  if (rel.startsWith("/fr/")) return "fr";
   return null;
 }
 

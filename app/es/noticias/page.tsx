@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ErasmusOrigin2027Links } from "@/components/ErasmusOrigin2027Links";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { NEWS_HUB_ES } from "@/lib/news-hub";
@@ -61,6 +62,7 @@ export default function EsNoticiasIndexPage() {
           muestra los próximos siete días con partidos confirmados.
         </p>
       </Section>
+      <ErasmusOrigin2027Links locale="es" />
     </PageShell>
   );
 }

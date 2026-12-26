@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ErasmusOrigin2027Links } from "@/components/ErasmusOrigin2027Links";
 import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { NEWS_HUB_EN } from "@/lib/news-hub";
@@ -46,6 +47,7 @@ export default function NewsIndexPage() {
           lists confirmed events for the next seven days.
         </p>
       </Section>
+      <ErasmusOrigin2027Links locale="en" />
     </PageShell>
   );
 }

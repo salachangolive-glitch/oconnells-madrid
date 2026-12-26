@@ -21,8 +21,21 @@ function homeAlternates(base: string, path: string) {
 /** News & TR pages: sitemap carries reciprocal alternates (hreflang). */
 function newsAlternates(base: string, path: string) {
   const group = Object.values(HREFLANG_GROUPS).find(
-    (g) => g.tr && (g.en === path || g.tr === path),
+    (g) =>
+      (g.tr && (g.en === path || g.tr === path)) ||
+      (g.it && g.fr && [g.en, g.it, g.fr, g.de].includes(path)),
   );
+  if (group?.it && group.fr) {
+    return {
+      languages: {
+        en: `${base}${group.en}`,
+        it: `${base}${group.it}`,
+        fr: `${base}${group.fr}`,
+        ...(group.de ? { de: `${base}${group.de}` } : {}),
+        "x-default": `${base}${group.en}`,
+      },
+    };
+  }
   if (group?.tr) {
     return {
       languages: {

@@ -13,7 +13,7 @@ type BuildMetaOpts = {
   title: string;
   description: string;
   path: string;
-  locale?: "en" | "es" | "de" | "tr";
+  locale?: "en" | "es" | "de" | "tr" | "it" | "fr";
   /** When set, rel=canonical points here (self path if omitted). Used to consolidate overlapping hubs without 404. */
   canonicalPath?: string;
   /** When true, page stays reachable (200) but is omitted from index (e.g. pending channel). */
@@ -42,7 +42,7 @@ function resolveEnKey(path: string): string | undefined {
     return group?.[0];
   }
   const groupByPath = Object.entries(HREFLANG_GROUPS).find(([, g]) =>
-    [g.en, g.es, g.de, g.ca, g.nl, g.no, g.lt, g.tr].filter(Boolean).includes(path),
+    [g.en, g.es, g.de, g.ca, g.nl, g.no, g.lt, g.tr, g.it, g.fr].filter(Boolean).includes(path),
   );
   if (groupByPath) return groupByPath[0];
   return path;
@@ -65,6 +65,8 @@ function buildLanguages(path: string): Record<string, string> | undefined {
     if (group.lt) languages.lt = absoluteUrl(group.lt);
     if (group.ca) languages.ca = absoluteUrl(group.ca);
     if (group.tr) languages.tr = absoluteUrl(group.tr);
+    if (group.it) languages.it = absoluteUrl(group.it);
+    if (group.fr) languages.fr = absoluteUrl(group.fr);
     return languages;
   }
 
@@ -111,7 +113,11 @@ export function buildMetadata({
         ? "de_DE"
         : locale === "tr"
           ? "tr_TR"
-          : "en_GB";
+          : locale === "it"
+            ? "it_IT"
+            : locale === "fr"
+              ? "fr_FR"
+              : "en_GB";
 
   const ogImageUrl = ogImage ?? "/og.jpg";
   const ogW = ogImage ? (ogImageWidth ?? 1600) : 1200;

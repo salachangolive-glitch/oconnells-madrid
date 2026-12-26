@@ -302,6 +302,10 @@ export const EN_PATHS = [
   "/news/new-years-eve-sol-practical-guide",
   "/news/atletico-madrid-fenerbahce-fans-meeting-point-sol",
   "/news/erasmus-madrid-january-2027-welcome-guide-sol",
+  "/news/us-study-abroad-madrid-spring-2027-sol",
+  "/news/nfl-playoffs-nba-madrid-us-students-january-2027-sol",
+  "/news/american-students-nightlife-meeting-point-puerta-del-sol-spring-2027",
+  "/news/uk-ireland-erasmus-madrid-spring-2027-sol",
   "/news/where-to-watch-nfl-madrid-sol",
   "/news/nfl-meeting-point-sol",
   "/news/before-after-bernabeu-nfl-sol",
@@ -498,13 +502,18 @@ export const DE_PATHS = [
   "/de/real-madrid-bayern-basketball-treffpunkt-sol",
   "/de/real-madrid-bayern-hin-und-zurueck-sol-goya",
   "/de/real-madrid-bayern-spieltag-zeitplan-sol",
+  "/de/erasmus-deutschland-oesterreich-madrid-januar-2027-sol",
 ] as const;
 
 export const CA_PATHS = ["/ca/getafe-inter-escaldes-punt-trobada-sol"] as const;
 
 export const TR_PATHS = ["/tr/atletico-madrid-fenerbahce-bulusma-noktasi-sol"] as const;
 
-export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS, ...CA_PATHS, ...TR_PATHS] as const;
+export const IT_PATHS = ["/it/erasmus-italia-madrid-gennaio-2027-sol"] as const;
+
+export const FR_PATHS = ["/fr/erasmus-france-madrid-janvier-2027-sol"] as const;
+
+export const ALL_CONTENT_PATHS = [...EN_PATHS, ...ES_PATHS, ...DE_PATHS, ...CA_PATHS, ...TR_PATHS, ...IT_PATHS, ...FR_PATHS] as const;
 
 /** EN path → ES mirror (undefined = no ES page). */
 export const HREFLANG_PAIRS: Record<string, string | undefined> = {
@@ -688,7 +697,7 @@ export const HREFLANG_PAIRS: Record<string, string | undefined> = {
  */
 export const HREFLANG_GROUPS: Record<
   string,
-  { en: string; es?: string; de?: string; ca?: string; nl?: string; no?: string; lt?: string; tr?: string }
+  { en: string; es?: string; de?: string; ca?: string; nl?: string; no?: string; lt?: string; tr?: string; it?: string; fr?: string }
 > = {
   /** Home EN/ES + German index /de (27 Oct 2026). */
   "/": {
@@ -736,6 +745,13 @@ export const HREFLANG_GROUPS: Record<
   "/news/atletico-madrid-fenerbahce-fans-meeting-point-sol": {
     en: "/news/atletico-madrid-fenerbahce-fans-meeting-point-sol",
     tr: "/tr/atletico-madrid-fenerbahce-bulusma-noktasi-sol",
+  },
+  /** Erasmus / Study Abroad enero 2027 por mercado de origen (26 dic 2026): en (US) + it + fr + de. */
+  "/news/us-study-abroad-madrid-spring-2027-sol": {
+    en: "/news/us-study-abroad-madrid-spring-2027-sol",
+    it: "/it/erasmus-italia-madrid-gennaio-2027-sol",
+    fr: "/fr/erasmus-france-madrid-janvier-2027-sol",
+    de: "/de/erasmus-deutschland-oesterreich-madrid-januar-2027-sol",
   },
 };
 
