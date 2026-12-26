@@ -10,7 +10,6 @@ import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
 import { DateBound } from "@/components/DateBound";
-import { NflBearsPackersVideoFlyer } from "@/components/NflBearsPackersVideoFlyer";
 import { RECURRING } from "@/lib/fixtures";
 import { ADDRESS, GBP_MAPS_CID_URL, MAPS_URL, SITE_NAME } from "@/lib/venue";
 import { sat28Nov14NoticeActive } from "@/lib/hours-exceptions";
@@ -36,40 +35,6 @@ export default function EsWhatsOnPage() {
       </p>
 
       <PostMatchBanner locale="es" />
-      {/* Orden del dueño 23 dic 2026 21:04: NFL día de Navidad destacado — Chicago Bears vs Green Bay Packers, viernes 25 de diciembre de 2026, 19:00 CET. Se oculta solo tras el 25 dic 2026 (Madrid). */}
-      <div data-date-bound-wrap="">
-        <DateBound throughYmd="2026-12-25">
-          <section className="mb-6 rounded-md border border-gold/40 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base" data-nfl-christmas-bears-packers="1">
-            <div className="mx-auto mb-3 w-full max-w-2xl">
-              <NflBearsPackersVideoFlyer locale="es" />
-            </div>
-            <p>
-              <strong className="text-gold">Chicago Bears vs Green Bay Packers</strong>
-              {" "}— NFL semana 16, día de Navidad, Soldier Field · viernes 25 de diciembre de 2026, 19:00 CET.
-            </p>
-            <p className="mt-2">
-              Segundo partido del día de Navidad: Buffalo Bills vs Denver Broncos, viernes 25 de diciembre de 2026, 22:30 CET.
-            </p>
-            <p className="mt-2">
-              Punto de encuentro en O&apos;Connell St, Calle de Espoz y Mina 7, a menos de un minuto de Sol. Horario del viernes: 16:00–03:30.{" "}
-              <Link href="/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol" className="text-gold underline">
-                Chicago Bears vs Green Bay Packers: punto de encuentro de Navidad junto a Sol
-              </Link>
-            </p>
-            <p className="mt-3">
-              <a
-                href={MAPS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-event="directions"
-                className="inline-flex items-center rounded-md bg-pub-green px-4 py-2 font-semibold text-cream hover:bg-pub-green-light"
-              >
-                Cómo llegar
-              </a>
-            </p>
-          </section>
-        </DateBound>
-      </div>
       {/* Nations Championship sáb 21 nov: bloque destacado, se oculta solo después del 21 nov (Madrid). */}
       <RugbyHomeBanner locale="es" />
       <RugbyFinalsWeekendBanner locale="es" />
@@ -363,24 +328,8 @@ export default function EsWhatsOnPage() {
             Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16
           </Link>
           {" · "}
-          <Link href="/es/noticias/nfl-navidad-packers-bears-bills-broncos-punto-encuentro-sol" className="text-gold underline">
-            Punto de encuentro Navidad vie 25 dic: Packers–Bears 19:00 y Bills–Broncos 22:30
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-navidad-como-llegar-hora-sol" className="text-gold underline">
-            Navidad vie 25 dic: a qué hora llegar y cómo llegar desde Sol
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-noche-navidad-bills-broncos-rams-seahawks-sol" className="text-gold underline">
-            Noche de Navidad vie 25 dic: Bills–Broncos 22:30 y Rams–Seahawks 02:15
-          </Link>
-          {" · "}
           <Link href="/es/noticias/nfl-semana-16-sabado-llegada-plan-sol" className="text-gold underline">
             NFL sáb 26 dic junto a Sol: llegada y plan de noche (Bengals–Colts 22:30, Commanders–Vikings 02:00)
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-navidad-hoy-partidos-sol" className="text-gold underline">
-            Hoy día de Navidad en directo vie 25 dic (16:00–03:30)
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">

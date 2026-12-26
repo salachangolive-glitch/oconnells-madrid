@@ -10,7 +10,6 @@ import { PageShell } from "@/components/PageShell";
 import { PageHero, Section } from "@/components/Prose";
 import { buildMetadata } from "@/lib/seo";
 import { DateBound } from "@/components/DateBound";
-import { NflBearsPackersVideoFlyer } from "@/components/NflBearsPackersVideoFlyer";
 import { RECURRING } from "@/lib/fixtures";
 import { ADDRESS, GBP_MAPS_CID_URL, MAPS_URL, SITE_NAME } from "@/lib/venue";
 import { sat28Nov14NoticeActive } from "@/lib/hours-exceptions";
@@ -35,40 +34,6 @@ export default function WhatsOnPage() {
       </p>
 
       <PostMatchBanner locale="en" />
-      {/* Owner order 23 Dec 2026 21:04: NFL Christmas Day featured — Chicago Bears vs Green Bay Packers, Friday 25 December 2026, 19:00 CET. Auto-hides after 25 Dec 2026 (Madrid). */}
-      <div data-date-bound-wrap="">
-        <DateBound throughYmd="2026-12-25">
-          <section className="mb-6 rounded-md border border-gold/40 bg-[#140a10] p-4 text-sm text-cream-muted sm:text-base" data-nfl-christmas-bears-packers="1">
-            <div className="mx-auto mb-3 w-full max-w-2xl">
-              <NflBearsPackersVideoFlyer locale="en" />
-            </div>
-            <p>
-              <strong className="text-gold">Chicago Bears vs Green Bay Packers</strong>
-              {" "}— NFL Week 16, Christmas Day, Soldier Field · Friday 25 December 2026, 19:00 CET.
-            </p>
-            <p className="mt-2">
-              Second game of Christmas Day: Buffalo Bills vs Denver Broncos, Friday 25 December 2026, 22:30 CET.
-            </p>
-            <p className="mt-2">
-              Fans&apos; meeting point at O&apos;Connell St, Calle de Espoz y Mina 7, less than a minute from Sol. Friday opening hours: 16:00–03:30.{" "}
-              <Link href="/news/nfl-christmas-day-packers-bears-bills-broncos-meeting-point-sol" className="text-gold underline">
-                Chicago Bears vs Green Bay Packers: Christmas Day meeting point near Sol
-              </Link>
-            </p>
-            <p className="mt-3">
-              <a
-                href={MAPS_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-event="directions"
-                className="inline-flex items-center rounded-md bg-pub-green px-4 py-2 font-semibold text-cream hover:bg-pub-green-light"
-              >
-                Get directions
-              </a>
-            </p>
-          </section>
-        </DateBound>
-      </div>
       {/* Nations Championship Sat 21 Nov: featured block, auto-hides after 21 Nov (Madrid). */}
       <RugbyHomeBanner locale="en" />
       <RugbyFinalsWeekendBanner locale="en" />
@@ -363,24 +328,8 @@ export default function WhatsOnPage() {
             US fans in Madrid: Week 16 ET/PT to Madrid time guide
           </Link>
           {" · "}
-          <Link href="/news/nfl-christmas-day-packers-bears-bills-broncos-meeting-point-sol" className="text-gold underline">
-            Christmas Day Fri 25 Dec meeting point: Packers–Bears 19:00 &amp; Bills–Broncos 22:30
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-christmas-day-arrival-metro-sol" className="text-gold underline">
-            Christmas Day Fri 25 Dec: arrival times &amp; how to get here from Sol
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-christmas-night-bills-broncos-rams-seahawks-sol" className="text-gold underline">
-            Christmas night Fri 25 Dec: Bills–Broncos 22:30 &amp; Rams–Seahawks 02:15
-          </Link>
-          {" · "}
           <Link href="/news/nfl-week-16-saturday-arrival-plan-sol" className="text-gold underline">
             Sat 26 Dec NFL near Sol: arrival times & evening plan (Bengals–Colts 22:30, Commanders–Vikings 02:00)
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-christmas-day-tonight-game-day-sol" className="text-gold underline">
-            Christmas Day live today Fri 25 Dec (16:00–03:30)
           </Link>
           {" · "}
           <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-gold underline">

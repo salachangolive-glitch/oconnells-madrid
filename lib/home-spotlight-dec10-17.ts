@@ -136,19 +136,6 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-25",
-    en: {
-      line: "Fri 25 Dec · 19:00 & 22:30 — NFL Christmas Day",
-      href: "/news/nfl-christmas-day-friday-25-december-sol",
-      label: "NFL Christmas Day",
-    },
-    es: {
-      line: "Vie 25 dic · 19:00 y 22:30 — NFL día de Navidad",
-      href: "/es/noticias/nfl-dia-navidad-viernes-25-diciembre-sol",
-      label: "NFL en Navidad",
-    },
-  },
-  {
     throughYmd: "2026-12-26",
     en: {
       line: "Sat 26 Dec · 18:30 & 21:00 — Premier League Boxing Day",
