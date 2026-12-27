@@ -40,7 +40,7 @@ export const NFL_WEEK17_LIONS_BEARS_LATE: MatchArticleData = {
           title: "US Eastern & Pacific times converted to Madrid (Sun 3 Jan 2027)",
           list: [
             "16:00 Madrid — O'Connell St opens near Puerta del Sol",
-            "19:00 Madrid (1:00 PM ET / 10:00 AM PT) — seven early games, including Giants at Cowboys and Bills at Dolphins",
+            "19:00 Madrid (1:00 PM ET / 10:00 AM PT) — eight early games, including Giants at Cowboys and Bills at Dolphins",
             "22:05 Madrid (4:05 PM ET / 1:05 PM PT) — Las Vegas Raiders at Arizona Cardinals",
             "22:25 Madrid (4:25 PM ET / 1:25 PM PT) — Detroit Lions at Chicago Bears",
             "03:00 Madrid — Sunday closing time (plenty of time for the full 22:25 game)",
@@ -66,7 +66,7 @@ export const NFL_WEEK17_LIONS_BEARS_LATE: MatchArticleData = {
       more: "More NFL Week 17 near Sol",
       links: [
         { href: "/news/nfl-week-17-saturday-night-full-schedule-sol", label: "NFL Week 17 full confirmed schedule & Sat 2 Jan night near Sol" },
-        { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): seven confirmed Week 17 games" },
+        { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): eight confirmed Week 17 games" },
         { href: "/news/nfl-week-17-new-year-sunday-sol", label: "NFL Week 17 New Year's Sunday: full 3 Jan schedule" },
         { href: "/nfl-madrid", label: "NFL in Madrid hub" },
         { href: "/whats-on", label: "What's On" },
@@ -94,7 +94,7 @@ export const NFL_WEEK17_LIONS_BEARS_LATE: MatchArticleData = {
           title: "Conversión de horarios de EE. UU. a hora de Madrid (dom 3 ene 2027)",
           list: [
             "16:00 Madrid — apertura de O'Connell St junto a la Puerta del Sol",
-            "19:00 Madrid (1:00 PM ET / 10:00 AM PT) — siete partidos iniciales, con Giants–Cowboys y Bills–Dolphins",
+            "19:00 Madrid (1:00 PM ET / 10:00 AM PT) — ocho partidos iniciales, con Giants–Cowboys y Bills–Dolphins",
             "22:05 Madrid (4:05 PM ET / 1:05 PM PT) — Las Vegas Raiders en Arizona Cardinals",
             "22:25 Madrid (4:25 PM ET / 1:25 PM PT) — Detroit Lions en Chicago Bears",
             "03:00 Madrid — cierre del domingo (margen de sobra para ver entero el turno de las 22:25)",
@@ -120,7 +120,7 @@ export const NFL_WEEK17_LIONS_BEARS_LATE: MatchArticleData = {
       more: "Más sobre la NFL semana 17 en Sol",
       links: [
         { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene en Sol" },
-        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los siete partidos confirmados de la semana 17" },
+        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los ocho partidos confirmados de la semana 17" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "NFL semana 17 domingo de Año Nuevo: horarios completos" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/whats-on", label: "What's On" },

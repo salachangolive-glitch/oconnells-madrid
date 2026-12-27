@@ -230,14 +230,14 @@ export default function NflMadridPageEs() {
         {madridTodayYmd(agendaBuildNow()) <= "2027-01-03" ? (
           <p>
             <strong>Semana 17, domingo de Año Nuevo 3 de enero (hora de Madrid):</strong>{" "}
-            siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05
+            ocho partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05
             Cardinals–Raiders y 22:25 Bears–Lions — en directo en nuestras pantallas.{" "}
             <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-cream underline">
               NFL semana 17: domingo de Año Nuevo en Sol
             </Link>
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-partidos-domingo-19h-sol" className="text-cream underline">
-              Franja de las 19:00: siete partidos confirmados
+              Franja de las 19:00: ocho partidos confirmados
             </Link>
             {" · "}
             <Link href="/es/noticias/nfl-semana-17-sabado-noche-horarios-sol" className="text-cream underline">

@@ -110,6 +110,7 @@ function ComingUpRow({ f, locale, visible }: RowProps) {
     <li
       data-fx-key={`list:week:${f.id}`}
       data-fx-slot="week"
+      {...(f.id === "2027-01-04-broncos-patriots" ? { "data-fx-publish-from": "2026-12-27" } : {})}
       {...fixtureDataAttrs(f)}
       data-fx-off={!visible ? "" : undefined}
     >

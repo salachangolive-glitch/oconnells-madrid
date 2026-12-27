@@ -942,6 +942,7 @@ export const FIXTURES: Fixture[] = [
   { id: "2027-01-03-manchester-city-tottenham", competition: "Premier League", homeTeam: "Manchester City", awayTeam: "Tottenham Hotspur", date: "2027-01-03", kickoffMadrid: "17:30", note: "Premier MW19; footballapi.pulselive.com fixture 129110 kickoff Sun 3 Jan 2027, 16:30 GMT = 17:30 Madrid, cross-checked ESPN eng.1 scoreboard (read 2026-12-25). Channel not named.", line: { en: "Manchester City v Tottenham Hotspur on Sunday afternoon: Premier League live on our screens near Sol.", es: "Manchester City–Tottenham Hotspur el domingo por la tarde: Premier League en directo en nuestras pantallas junto a Sol." } },
   // NFL Week 17, 1–5 Jan 2027 (Radar 24 Dec + DG 25 Dec): ESPN NFL scoreboard dates 20261231, 20270102, 20270103, 20270104 (read 25 Dec 2026). Eagles at 49ers now Sun 3 Jan 22:25 Madrid (was Mon 4 Jan 02:20). Overnight kick-offs after 02:00 on nights closing 03:00 use listThroughClose, same as Week 14/16 rows (Bills at Packers 14 Dec, Jaguars at Cowboys 28 Dec, Giants at Lions 29 Dec).
   { id: "2027-01-01-ravens-bengals", competition: "NFL", homeTeam: "Cincinnati Bengals", awayTeam: "Baltimore Ravens", date: "2027-01-01", kickoffMadrid: "02:15", listThroughClose: true, note: "NFL Week 17; ESPN NFL scoreboard 2027-01-01T01:15Z = 02:15 Madrid (read 2026-12-25). Channel not named; LIVE: owner order 26 Nov 2026 11:13.", line: { en: "Ravens at Bengals, NFL Week 17, Friday 1 January, 02:15 Madrid: live on our screens near Sol.", es: "Ravens–Bengals, NFL semana 17, viernes 1 de enero, 02:15 Madrid: en directo en nuestras pantallas junto a Sol." } },
+  { id: "2027-01-02-real-madrid-laguna-tenerife", competition: "Liga Endesa", homeTeam: "Real Madrid", awayTeam: "Laguna Tenerife", date: "2027-01-02", kickoffMadrid: "21:00", note: "Liga Endesa J16; Radar 27 Dec 2026; https://www.movistararena.es/programacion/. Channel not named; LIVE: owner order 26 Nov 2026; Saturday doors 16:00.", line: { en: "Real Madrid v Laguna Tenerife, Saturday 2 January 2027, 21:00 Madrid: live on our screens. Fans' meeting point near Sol.", es: "Real Madrid–Laguna Tenerife, sábado 2 de enero de 2027, 21:00 hora de Madrid: en directo en nuestras pantallas. Punto de encuentro para aficionados junto a Sol." } },
   { id: "2027-01-02-commanders-jaguars", competition: "NFL", homeTeam: "Jacksonville Jaguars", awayTeam: "Washington Commanders", date: "2027-01-02", kickoffMadrid: "22:30", note: "NFL Week 17; ESPN NFL scoreboard 2027-01-02T21:30Z = 22:30 Madrid (read 2026-12-25). Channel not named; LIVE: owner order 26 Nov 2026 11:13.", line: { en: "Commanders at Jaguars, NFL Week 17, Saturday 2 January, 22:30 Madrid: live on our screens near Sol.", es: "Commanders–Jaguars, NFL semana 17, sábado 2 de enero, 22:30 Madrid: en directo en nuestras pantallas junto a Sol." } },
   { id: "2027-01-03-chiefs-chargers", competition: "NFL", homeTeam: "Los Angeles Chargers", awayTeam: "Kansas City Chiefs", date: "2027-01-03", kickoffMadrid: "02:00", note: "NFL Week 17; ESPN NFL scoreboard 2027-01-03T01:00Z = 02:00 Madrid (read 2026-12-25). Channel not named; LIVE: owner order 26 Nov 2026 11:13.", line: { en: "Chiefs at Chargers, NFL Week 17, Sunday 3 January, 02:00 Madrid: live on our screens near Sol.", es: "Chiefs–Chargers, NFL semana 17, domingo 3 de enero, 02:00 Madrid: en directo en nuestras pantallas junto a Sol." } },
   { id: "2027-01-03-saints-falcons", competition: "NFL", homeTeam: "Atlanta Falcons", awayTeam: "New Orleans Saints", date: "2027-01-03", kickoffMadrid: "19:00", note: "NFL Week 17; ESPN NFL scoreboard 2027-01-03T18:00Z = 19:00 Madrid (read 2026-12-25). Channel not named; LIVE: owner order 26 Nov 2026 11:13.", line: { en: "Saints at Falcons, NFL Week 17, Sunday 3 January, 19:00 Madrid: live on our screens near Sol.", es: "Saints–Falcons, NFL semana 17, domingo 3 de enero, 19:00 Madrid: en directo en nuestras pantallas junto a Sol." } },
@@ -1144,6 +1145,7 @@ const COMPETITION_SPORT: Record<string, Sport> = {
   "NCAA Football": "collegefootball",
   NBA: "nba",
   EuroLeague: "basketball",
+  "Liga Endesa": "basketball",
   "MLB World Series": "baseball",
   NHL: "hockey",
   "Formula 1": "f1",
@@ -1305,6 +1307,9 @@ export function isTodaySlot(f: Fixture, today: string, now = new Date()): boolea
 export function isWeekSlot(f: Fixture, today: string, now = new Date()): boolean {
   if (!isConfirmedFixture(f) || !isNotFinished(f, now)) return false;
   if (isTodaySlot(f, today, now)) return false;
+  // The Sunday 27 December publication includes the final overnight game
+  // of the 28 December–3 January week (Monday 4 January, 02:20).
+  if (f.id === "2027-01-04-broncos-patriots" && today >= "2026-12-27" && f.date > today) return true;
   return f.date > today && f.date <= agendaWindowEnd(today);
 }
 

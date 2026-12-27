@@ -6,6 +6,7 @@ import { HomeSpotlightDec1017Block } from "@/components/HomeSpotlightDec1017Bloc
 import { HomeGetafeEscaldesDec10Block } from "@/components/HomeGetafeEscaldesDec10Block";
 import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNotice";
 import { HomeComingUp } from "@/components/HomeComingUp";
+import { HomeWeeklySports } from "@/components/HomeWeeklySports";
 import { FixtureStrip } from "@/components/FixtureStrip";
 import { HomeCtaBand } from "@/components/HomeCtaBand";
 import { HomeGalleryPreview } from "@/components/GalleryMedia";
@@ -112,6 +113,7 @@ export default function HomePage() {
 
       {/* Live Sports / What's On */}
       <HowToGetHere locale="en" />
+      <HomeWeeklySports locale="en" />
       <FixtureStrip locale="en" windowOnly homeHighlight />
       <HomeComingUp locale="en" />
       <p className="mb-12 max-w-2xl text-sm text-cream-muted sm:text-base">

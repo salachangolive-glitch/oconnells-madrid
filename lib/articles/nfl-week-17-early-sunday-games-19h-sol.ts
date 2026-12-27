@@ -2,7 +2,7 @@ import type { MatchArticleData } from "@/components/MatchNewsArticle";
 
 /**
  * Third article for NFL Week 17 (T-11 for Sun 3 Jan 2027):
- * Early Sunday window at 19:00 Madrid — all seven verified 19:00 kick-offs live near Sol.
+ * Early Sunday window at 19:00 Madrid — all eight verified 19:00 kick-offs live near Sol.
  * Kick-offs verified via Radar 22 Dec 2026 (nfl.com/schedules/2026/by-week/week-17), EST + 6 h = Madrid CET:
  *   Sun 3 Jan 2027 19:00: Saints at Falcons, Seahawks at Panthers, Colts at Browns,
  *     Giants at Cowboys, Bills at Dolphins, Vikings at Jets, Steelers at Titans (7 confirmed games).
@@ -29,15 +29,15 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
     en: {
       title: "NFL Week 17 early Sunday games (19:00) near Sol · 3 Jan 2027",
       description:
-        "NFL Week 17 early window on Sunday 3 Jan 2027 at 19:00 Madrid time: seven games incl. Giants at Cowboys and Bills at Dolphins. Fans' meeting point at O'Connell St, less than a minute from Sol.",
+        "NFL Week 17 early window on Sunday 3 Jan 2027 at 19:00 Madrid time: eight games incl. Giants at Cowboys and Bills at Dolphins. Fans' meeting point at O'Connell St, less than a minute from Sol.",
       eyebrow: "NFL · Week 17 · Sunday 3 January 2027 · 19:00 Madrid",
-      h1: "NFL Week 17 at 19:00 on Sunday 3 January: seven early games live near Sol",
+      h1: "NFL Week 17 at 19:00 on Sunday 3 January: eight early games live near Sol",
       lead:
-        "New Year's Sunday opens with a packed 19:00 Madrid kick-off window (1:00 PM ET / 10:00 AM PT) featuring seven confirmed Week 17 matchups, including Giants at Cowboys and Bills at Dolphins. O'Connell St at Espoz y Mina 7, less than a minute from Sol, opens at 16:00 and stays open until 03:00 so you can follow the early slate live and roll straight into the late games.",
+        "New Year's Sunday opens with a packed 19:00 Madrid kick-off window (1:00 PM ET / 10:00 AM PT) featuring eight confirmed Week 17 matchups, including Giants at Cowboys and Bills at Dolphins. O'Connell St at Espoz y Mina 7, less than a minute from Sol, opens at 16:00 and stays open until 03:00 so you can follow the early slate live and roll straight into the late games.",
       screeningName: "NFL Week 17 early Sunday 19:00 games live on screen at O'Connell St",
       sections: [
         {
-          title: "All seven confirmed 19:00 kick-offs (Sunday 3 January 2027)",
+          title: "All eight confirmed 19:00 kick-offs (Sunday 3 January 2027)",
           list: [
             "19:00 Madrid — New Orleans Saints at Atlanta Falcons",
             "19:00 Madrid — Seattle Seahawks at Carolina Panthers",
@@ -46,6 +46,7 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
             "19:00 Madrid — Buffalo Bills at Miami Dolphins",
             "19:00 Madrid — Minnesota Vikings at New York Jets",
             "19:00 Madrid — Pittsburgh Steelers at Tennessee Titans",
+            "19:00 Madrid — Los Angeles Rams at Tampa Bay Buccaneers",
           ],
           note: "Verified Week 17 kick-off times from nfl.com, converted from Eastern Standard Time (+6 hours) to Madrid time.",
         },
@@ -84,15 +85,15 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
     es: {
       title: "NFL semana 17 a las 19:00 junto a Sol · dom 3 ene 2027",
       description:
-        "Franja de las 19:00 de la NFL semana 17 el domingo 3 ene 2027 en Madrid: siete partidos con Giants–Cowboys y Bills–Dolphins. Punto de encuentro en O'Connell St, a menos de un minuto de Sol.",
+        "Franja de las 19:00 de la NFL semana 17 el domingo 3 ene 2027 en Madrid: ocho partidos con Giants–Cowboys y Bills–Dolphins. Punto de encuentro en O'Connell St, a menos de un minuto de Sol.",
       eyebrow: "NFL · Semana 17 · Domingo 3 de enero de 2027 · 19:00 Madrid",
-      h1: "NFL semana 17 el domingo 3 de enero a las 19:00: siete partidos en directo junto a Sol",
+      h1: "NFL semana 17 el domingo 3 de enero a las 19:00: ocho partidos en directo junto a Sol",
       lead:
-        "El primer domingo del año arranca con siete partidos confirmados de la semana 17 a las 19:00 en hora de Madrid (13:00 ET / 10:00 PT), con cruces como Giants–Cowboys y Bills–Dolphins. O'Connell St en Espoz y Mina 7, a menos de un minuto de Sol, abre a las 16:00 y cierra a las 03:00 para ver toda la tanda temprana y enlazar después con los encuentros de la noche.",
+        "El primer domingo del año arranca con ocho partidos confirmados de la semana 17 a las 19:00 en hora de Madrid (13:00 ET / 10:00 PT), con cruces como Giants–Cowboys y Bills–Dolphins. O'Connell St en Espoz y Mina 7, a menos de un minuto de Sol, abre a las 16:00 y cierra a las 03:00 para ver toda la tanda temprana y enlazar después con los encuentros de la noche.",
       screeningName: "NFL semana 17 franja de las 19:00 en directo en O'Connell St",
       sections: [
         {
-          title: "Los siete partidos confirmados a las 19:00 (domingo 3 de enero de 2027)",
+          title: "Los ocho partidos confirmados a las 19:00 (domingo 3 de enero de 2027)",
           list: [
             "19:00 Madrid — New Orleans Saints at Atlanta Falcons",
             "19:00 Madrid — Seattle Seahawks at Carolina Panthers",
@@ -101,6 +102,7 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
             "19:00 Madrid — Buffalo Bills at Miami Dolphins",
             "19:00 Madrid — Minnesota Vikings at New York Jets",
             "19:00 Madrid — Pittsburgh Steelers at Tennessee Titans",
+            "19:00 Madrid — Los Angeles Rams at Tampa Bay Buccaneers",
           ],
           note: "Horarios verificados de la semana 17 en nfl.com, pasados de hora del Este (+6 horas) a hora de Madrid.",
         },

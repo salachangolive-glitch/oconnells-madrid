@@ -35,18 +35,18 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
     en: {
       title: "NFL Week 17 New Year's Sunday near Sol: 3 January 2027 in Madrid time",
       description:
-        "NFL Week 17 on Sunday 3 January 2027 in Madrid time: seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, Raiders at Cardinals 22:05, Lions at Bears 22:25. Fans' meeting point at O'Connell St, Espoz y Mina 7, less than a minute from Sol.",
+        "NFL Week 17 on Sunday 3 January 2027 in Madrid time: eight games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, Raiders at Cardinals 22:05, Lions at Bears 22:25. Fans' meeting point at O'Connell St, Espoz y Mina 7, less than a minute from Sol.",
       eyebrow: "NFL · Week 17 · Sunday 3 January 2027 · 19:00 / 22:05 / 22:25 Madrid",
       h1: "NFL Week 17 on New Year's Sunday: fans' meeting point near Sol, 3 January 2027",
       lead:
-        "The first Sunday of 2027 is NFL Week 17 — nine confirmed games across the evening in Madrid time. On Sunday 3 January, seven kick-offs start at 19:00, followed by Raiders at Cardinals at 22:05 and Lions at Bears at 22:25. O'Connell St at Espoz y Mina 7, less than a minute from Sol, is a fans' meeting point open from 16:00 to 03:00, with the games live on our screens.",
+        "The first Sunday of 2027 is NFL Week 17 — eleven confirmed games across the evening in Madrid time. On Sunday 3 January, eight kick-offs start at 19:00, followed by Raiders at Cardinals at 22:05 and Lions at Bears at 22:25. O'Connell St at Espoz y Mina 7, less than a minute from Sol, is a fans' meeting point open from 16:00 to 03:00, with the games live on our screens.",
       screeningName: "NFL Week 17 Sunday games live on screen at O'Connell St",
       sections: [
         {
           title: "Sunday 3 January 2027, Madrid time",
           list: [
             "16:00 — doors open",
-            "19:00 — Saints at Falcons, Seahawks at Panthers, Colts at Browns, Giants at Cowboys, Bills at Dolphins, Vikings at Jets and Steelers at Titans",
+            "19:00 — Saints at Falcons, Seahawks at Panthers, Colts at Browns, Giants at Cowboys, Bills at Dolphins, Vikings at Jets, Steelers at Titans and Rams at Buccaneers",
             "22:05 — Las Vegas Raiders at Arizona Cardinals",
             "22:25 — Detroit Lions at Chicago Bears",
             "03:00 — closing time on Sunday",
@@ -56,7 +56,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
         {
           title: "Starting 2027 with the penultimate Sunday of the regular season",
           paras: [
-            "Week 17 lands right in the middle of the New Year holiday weekend in Madrid, with divisional games shaping the final playoff spots: Giants at Cowboys and Bills at Dolphins headline the seven-game 19:00 slate, and NFC North rivals Lions and Bears close the Sunday late window at 22:25 after Raiders at Cardinals at 22:05.",
+            "Week 17 lands right in the middle of the New Year holiday weekend in Madrid, with divisional games shaping the final playoff spots: Giants at Cowboys and Bills at Dolphins headline the eight-game 19:00 slate, and NFC North rivals Lions and Bears close the Sunday late window at 22:25 after Raiders at Cardinals at 22:05.",
             "Whether you are visiting Madrid for New Year's or back in town before Three Kings, drop in any time from 16:00 and ask at the bar which screen is showing your team.",
           ],
         },
@@ -73,7 +73,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
       links: [
         { href: "/news/nfl-week-17-eagles-49ers-late-sunday-sol", label: "Sun 3 Jan night: Eagles–49ers 22:25 & Broncos–Patriots 02:20" },
         { href: "/news/nfl-week-17-saturday-night-full-schedule-sol", label: "NFL Week 17 full confirmed schedule & Sat 2 Jan night near Sol" },
-        { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): seven confirmed Week 17 games" },
+        { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early Sunday window (19:00): eight confirmed Week 17 games" },
         { href: "/news/nfl-week-17-lions-bears-late-games-sol", label: "Late window: Raiders–Cardinals 22:05 & Lions–Bears 22:25" },
         { href: "/nfl-madrid", label: "NFL in Madrid" },
         { href: "/news/nfl-week-16-christmas-in-madrid-sol", label: "NFL Week 16: Christmas in Madrid, Sat 26 and Sun 27 Dec" },
@@ -91,18 +91,18 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
     es: {
       title: "NFL semana 17, domingo de Año Nuevo en Sol: 3 de enero de 2027 en hora de Madrid",
       description:
-        "NFL semana 17 el domingo 3 de enero de 2027 en hora de Madrid: siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, Cardinals–Raiders 22:05 y Bears–Lions 22:25. Punto de encuentro en O'Connell St, Espoz y Mina 7, a menos de un minuto de Sol.",
+        "NFL semana 17 el domingo 3 de enero de 2027 en hora de Madrid: ocho partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, Cardinals–Raiders 22:05 y Bears–Lions 22:25. Punto de encuentro en O'Connell St, Espoz y Mina 7, a menos de un minuto de Sol.",
       eyebrow: "NFL · Semana 17 · Domingo 3 de enero de 2027 · 19:00 / 22:05 / 22:25 Madrid",
       h1: "NFL semana 17 el domingo de Año Nuevo: punto de encuentro junto a Sol, 3 de enero de 2027",
       lead:
-        "El primer domingo de 2027 trae la semana 17 de la NFL con nueve partidos con hora confirmada en horario de Madrid. El domingo 3 de enero arrancan siete partidos a las 19:00, seguidos de Cardinals–Raiders a las 22:05 y Bears–Lions a las 22:25. O'Connell St, en Espoz y Mina 7, a menos de un minuto de Sol, es punto de encuentro abierto de 16:00 a 03:00, con los partidos en directo en nuestras pantallas.",
+        "El primer domingo de 2027 trae la semana 17 de la NFL con once partidos con hora confirmada en horario de Madrid. El domingo 3 de enero arrancan ocho partidos a las 19:00, seguidos de Cardinals–Raiders a las 22:05 y Bears–Lions a las 22:25. O'Connell St, en Espoz y Mina 7, a menos de un minuto de Sol, es punto de encuentro abierto de 16:00 a 03:00, con los partidos en directo en nuestras pantallas.",
       screeningName: "Partidos del domingo de la semana 17 de la NFL en directo en O'Connell St",
       sections: [
         {
           title: "Domingo 3 de enero de 2027, hora de Madrid",
           list: [
             "16:00 — apertura",
-            "19:00 — Falcons–Saints, Panthers–Seahawks, Browns–Colts, Cowboys–Giants, Dolphins–Bills, Jets–Vikings y Titans–Steelers",
+            "19:00 — Falcons–Saints, Panthers–Seahawks, Browns–Colts, Cowboys–Giants, Dolphins–Bills, Jets–Vikings, Titans–Steelers y Buccaneers–Rams",
             "22:05 — Arizona Cardinals – Las Vegas Raiders",
             "22:25 — Chicago Bears – Detroit Lions",
             "03:00 — cierre del domingo",
@@ -129,7 +129,7 @@ export const NFL_WEEK17_NEW_YEAR_SUNDAY: MatchArticleData = {
       links: [
         { href: "/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol", label: "Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20" },
         { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene en Sol" },
-        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los siete partidos confirmados de la semana 17" },
+        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Franja de las 19:00: los ocho partidos confirmados de la semana 17" },
         { href: "/es/noticias/nfl-semana-17-lions-bears-noche-sol", label: "Franja nocturna: Raiders–Cardinals 22:05 y Lions–Bears 22:25" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol", label: "NFL semana 16: Navidad en Madrid, sáb 26 y dom 27 dic" },

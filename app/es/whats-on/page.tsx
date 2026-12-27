@@ -344,13 +344,13 @@ export default function EsWhatsOnPage() {
       {/* NFL semana 17 (domingo de Año Nuevo 3 ene 2027): nfl.com by-week/week-17 verificado 18 dic 2026, ET+6. Siete partidos 19:00, Cardinals-Raiders 22:05, Bears-Lions 22:25. Abierto 16:00-03:00. Sin partidos TBD ni madrugadas 02:15/02:20. */}
       <DateBound throughYmd="2027-01-03">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL semana 17, domingo de Año Nuevo 3 de enero:</strong> siete partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05 Cardinals–Raiders y 22:25 Bears–Lions y 49ers–Eagles (hora de Madrid). Punto de encuentro a menos de un minuto de Sol, abierto de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
+          <strong className="text-cream">NFL semana 17, domingo de Año Nuevo 3 de enero:</strong> ocho partidos a las 19:00 con Cowboys–Giants y Dolphins–Bills, 22:05 Cardinals–Raiders y 22:25 Bears–Lions y 49ers–Eagles (hora de Madrid). Punto de encuentro a menos de un minuto de Sol, abierto de 16:00 a 03:00, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol" className="text-gold underline">
             NFL semana 17: domingo de Año Nuevo en Sol
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-17-partidos-domingo-19h-sol" className="text-gold underline">
-            Franja de las 19:00: siete partidos confirmados
+            Franja de las 19:00: ocho partidos confirmados
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-17-sabado-noche-horarios-sol" className="text-gold underline">

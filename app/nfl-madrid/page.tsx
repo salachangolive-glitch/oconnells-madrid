@@ -229,14 +229,14 @@ export default function NflMadridPage() {
         {madridTodayYmd(agendaBuildNow()) <= "2027-01-03" ? (
           <p>
             <strong>Week 17, New Year&apos;s Sunday 3 January (Madrid time):</strong>{" "}
-            seven games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05
+            eight games at 19:00 incl. Giants at Cowboys and Bills at Dolphins, 22:05
             Raiders at Cardinals, 22:25 Lions at Bears — live on our screens.{" "}
             <Link href="/news/nfl-week-17-new-year-sunday-sol" className="text-cream underline">
               NFL Week 17: New Year&apos;s Sunday near Sol
             </Link>
             {" · "}
             <Link href="/news/nfl-week-17-early-sunday-games-19h-sol" className="text-cream underline">
-              Early window 19:00: seven confirmed games
+              Early window 19:00: eight confirmed games
             </Link>
             {" · "}
             <Link href="/news/nfl-week-17-saturday-night-full-schedule-sol" className="text-cream underline">
