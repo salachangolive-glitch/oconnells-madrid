@@ -311,7 +311,7 @@ export default function WhatsOnPage() {
       {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}
       <DateBound throughYmd="2026-12-27">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL Week 16, Christmas week:</strong> Saturday 26 December 22:30 Bengals at Colts and 02:00 Commanders at Vikings; Sunday 27 December six games at 19:00, 22:05 Titans at Raiders, 22:25 49ers at Chiefs (Madrid time). Fans&apos; meeting point near Sol, live on our screens.{" "}
+          <strong className="text-cream">NFL Week 16, Sunday 27 December:</strong> six games at 19:00, 22:05 Titans at Raiders, 22:25 49ers at Chiefs (Madrid time). Fans&apos; meeting point near Sol, live on our screens.{" "}
           <Link href="/news/nfl-week-16-christmas-in-madrid-sol" className="text-gold underline">
             NFL Week 16: Christmas in Madrid
           </Link>
@@ -328,24 +328,12 @@ export default function WhatsOnPage() {
             US fans in Madrid: Week 16 ET/PT to Madrid time guide
           </Link>
           {" · "}
-          <Link href="/news/nfl-week-16-saturday-arrival-plan-sol" className="text-gold underline">
-            Sat 26 Dec NFL near Sol: arrival times & evening plan (Bengals–Colts 22:30, Commanders–Vikings 02:00)
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-16-saturday-tonight-live-sol" className="text-gold underline">
-            NFL live tonight Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
-          </Link>
-          {" · "}
           <Link href="/news/nfl-week-16-sunday-arrival-plan-sol" className="text-gold underline">
             Sun 27 Dec NFL near Sol: arrival times &amp; evening plan (19:00 to 49ers–Chiefs 22:25)
           </Link>
           {" · "}
           <Link href="/news/nfl-week-16-49ers-chiefs-late-window-sol" className="text-gold underline">
             Sun 27 Dec late window: Titans–Raiders 22:05 &amp; 49ers–Chiefs 22:25
-          </Link>
-          {" · "}
-          <Link href="/news/nfl-week-16-saturday-night-sol" className="text-gold underline">
-            Saturday night Sat 26 Dec: Bengals–Colts 22:30 &amp; Commanders–Vikings 02:00
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-16-navidad-en-madrid-sol" hrefLang="es" className="text-gold underline">

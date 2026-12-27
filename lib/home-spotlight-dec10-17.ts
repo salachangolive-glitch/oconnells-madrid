@@ -136,16 +136,16 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-26",
+    throughYmd: "2026-12-27",
     en: {
-      line: "Sat 26 Dec · 18:30 & 21:00 — Premier League Boxing Day",
-      href: "/news/premier-league-boxing-day-saturday-26-december-sol",
-      label: "Boxing Day Premier",
+      line: "Sun 27 Dec · 17:30 & 20:00 — Premier; NFL from 19:00 to 49ers–Chiefs 22:25",
+      href: "/news/nfl-week-16-sunday-27-december-sol",
+      label: "Sunday NFL & Premier",
     },
     es: {
-      line: "Sáb 26 dic · 18:30 y 21:00 — Premier League Boxing Day",
-      href: "/es/noticias/premier-league-boxing-day-sabado-26-diciembre-sol",
-      label: "Premier Boxing Day",
+      line: "Dom 27 dic · 17:30 y 20:00 — Premier; NFL desde las 19:00 a 49ers–Chiefs 22:25",
+      href: "/es/noticias/nfl-semana-16-domingo-27-diciembre-sol",
+      label: "NFL y Premier domingo",
     },
   },
 ];

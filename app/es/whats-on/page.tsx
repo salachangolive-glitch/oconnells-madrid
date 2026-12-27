@@ -311,7 +311,7 @@ export default function EsWhatsOnPage() {
       {/* NFL Week 16 (Christmas week): nfl.com by-week/week-16 read 16 Dec 2026 ~10:20 Madrid, ET+6. Sat 26 22:30 Bengals at Colts, Sun 27 02:00 Commanders at Vikings (Sat close 03:30), Sun 27 19:00 x6, 22:05, 22:25. Fri 25 games only as already listed in lib/fixtures (DG decides 24/25 Dec hours). Not announced (kick-off <60 min before close or hours not fixed): Texans-Eagles Fri 02:15, Rams-Seahawks Sat 02:15, SNF Mon 02:20, MNF Tue 02:15. Article 16 Dec 2026 (T-9). */}
       <DateBound throughYmd="2026-12-27">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">NFL semana 16, semana de Navidad:</strong> sábado 26 de diciembre, 22:30 Colts–Bengals y 02:00 Vikings–Commanders; domingo 27 de diciembre, seis partidos a las 19:00, 22:05 Raiders–Titans y 22:25 Chiefs–49ers (hora de Madrid). Punto de encuentro junto a Sol, en directo en nuestras pantallas.{" "}
+          <strong className="text-cream">NFL semana 16, domingo 27 de diciembre:</strong> seis partidos a las 19:00, 22:05 Raiders–Titans y 22:25 Chiefs–49ers (hora de Madrid). Punto de encuentro junto a Sol, en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/nfl-semana-16-navidad-en-madrid-sol" className="text-gold underline">
             NFL semana 16: Navidad en Madrid
           </Link>
@@ -328,24 +328,12 @@ export default function EsWhatsOnPage() {
             Aficionados de EE. UU. en Madrid: horarios ET/PT de la semana 16
           </Link>
           {" · "}
-          <Link href="/es/noticias/nfl-semana-16-sabado-llegada-plan-sol" className="text-gold underline">
-            NFL sáb 26 dic junto a Sol: llegada y plan de noche (Bengals–Colts 22:30, Commanders–Vikings 02:00)
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-16-sabado-hoy-directo-sol" className="text-gold underline">
-            NFL hoy en directo sáb 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
-          </Link>
-          {" · "}
           <Link href="/es/noticias/nfl-semana-16-domingo-llegada-plan-sol" className="text-gold underline">
             NFL dom 27 dic junto a Sol: llegada y plan (19:00 a 49ers–Chiefs 22:25)
           </Link>
           {" · "}
           <Link href="/es/noticias/nfl-semana-16-49ers-chiefs-noche-sol" className="text-gold underline">
             Franja nocturna dom 27 dic: Titans–Raiders 22:05 y 49ers–Chiefs 22:25
-          </Link>
-          {" · "}
-          <Link href="/es/noticias/nfl-semana-16-sabado-noche-sol" className="text-gold underline">
-            Sábado noche 26 dic: Bengals–Colts 22:30 y Commanders–Vikings 02:00
           </Link>
           {" · "}
           <Link href="/news/nfl-week-16-christmas-in-madrid-sol" hrefLang="en" className="text-gold underline">
