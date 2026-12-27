@@ -243,6 +243,10 @@ export default function NflMadridPage() {
               Full confirmed schedule &amp; Sat 2 Jan night
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-saturday-beginners-guide-sol" className="text-cream underline">
+              New to the NFL? Saturday 2 Jan beginners&apos; guide near Sol
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-eagles-49ers-late-sunday-sol" className="text-cream underline">
               Sun 3 Jan night: Eagles–49ers 22:25 &amp; Broncos–Patriots 02:20
             </Link>

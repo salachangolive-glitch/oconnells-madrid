@@ -61,6 +61,7 @@ export const RM_DUBAI_AFTER_THE_GAME: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More on Real Madrid v Dubai Basketball",
       links: [
+        { href: "/news/real-madrid-laguna-tenerife-after-game-arena-to-sol", label: "After Real Madrid v Laguna Tenerife: from Movistar Arena to Sol" },
         { href: "/news/real-madrid-dubai-visiting-fans-sol-guide", label: "Visiting Dubai Basketball fans in Madrid: central meeting point near Sol (Tue 29 Dec)" },
         { href: "/news/real-madrid-dubai-sol-hotels-evening-plan", label: "Evening plan from hotels near Sol (Tue 29 Dec)" },
         { href: "/news/real-madrid-dubai-watch-without-ticket-sol", label: "Watch live near Sol without an arena ticket (Tue 29 Dec, 21:00)" },
@@ -117,6 +118,7 @@ export const RM_DUBAI_AFTER_THE_GAME: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre el Real Madrid–Dubai Basketball",
       links: [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-despues-partido-sol", label: "Después del Real Madrid–Laguna Tenerife: del Movistar Arena a Sol" },
         { href: "/es/noticias/real-madrid-dubai-aficionados-visitantes-sol", label: "Aficionados visitantes de Dubai Basketball en Madrid: punto de encuentro en Sol (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-plan-noche-centro-sol", label: "Plan de noche desde hoteles junto a Sol (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-ver-sin-entrada-sol", label: "Ver el partido en directo junto a Sol sin entrada (mar 29 dic, 21:00)" },

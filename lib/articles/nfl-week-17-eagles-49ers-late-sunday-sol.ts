@@ -59,6 +59,7 @@ export const NFL_WEEK17_EAGLES_49ERS_LATE_SUNDAY_SOL: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/nfl-week-17-saturday-beginners-guide-sol", label: "New to the NFL? Saturday 2 Jan beginners' guide near Sol" },
         { href: "/news/nfl-week-17-saturday-night-full-schedule-sol", label: "NFL Week 17 full schedule & Sat 2 Jan night near Sol" },
         { href: "/news/nfl-week-17-new-year-sunday-sol", label: "NFL Week 17: New Year's Sunday 3 Jan near Sol" },
         { href: "/news/nfl-week-17-early-sunday-games-19h-sol", label: "Early window 19:00: Sunday 3 Jan games" },
@@ -111,6 +112,7 @@ export const NFL_WEEK17_EAGLES_49ERS_LATE_SUNDAY_SOL: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol", label: "¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol" },
         { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "NFL semana 17: domingo 3 de enero junto a Sol" },
         { href: "/es/noticias/nfl-semana-17-partidos-19h-domingo-sol", label: "Primera franja 19:00: partidos del domingo 3 ene" },

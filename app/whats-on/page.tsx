@@ -357,6 +357,10 @@ export default function WhatsOnPage() {
             Full confirmed schedule &amp; Sat 2 Jan night
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-saturday-beginners-guide-sol" className="text-gold underline">
+            New to the NFL? Saturday 2 Jan beginners&apos; guide near Sol
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-eagles-49ers-late-sunday-sol" className="text-gold underline">
             Sun 3 Jan night: Eagles–49ers 22:25 &amp; Broncos–Patriots 02:20
           </Link>
@@ -434,6 +438,10 @@ export default function WhatsOnPage() {
             Visiting Dubai Basketball fans guide (Tue 29 Dec)
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-solo-fans-tuesday-sol" className="text-gold underline">
+            Watching on your own? Solo fans guide for Real Madrid v Dubai (Tue 29 Dec)
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-three-days-matchday-checklist-sol" className="text-gold underline">
             3 days out: Tuesday 29 Dec matchday checklist near Sol
           </Link>
@@ -473,12 +481,29 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, Saturday 2 January 2027:</strong> Real Madrid v Laguna Tenerife at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/real-madrid-laguna-tenerife-after-game-arena-to-sol" className="text-gold underline">
+            After Real Madrid v Laguna Tenerife: from Movistar Arena to Sol
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol" className="text-gold underline">
             Real Madrid v Laguna Tenerife: fans&apos; meeting point near Sol
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol" hrefLang="es" className="text-gold underline">
             Real Madrid–Laguna Tenerife (Español)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Champions Cup rugby round 3: 8–10 Jan 2027 (Radar 27 Dec 2026, EPCR). Article 27 Dec 2026 (T-12). */}
+      <DateBound throughYmd="2027-01-10">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Champions Cup rugby, 8–10 January 2027:</strong> Glasgow v Leicester Fri 21:00; Leinster v Pau Sat 18:30; Connacht v Toulouse Sat 21:00; Bordeaux v Munster Sun 16:15. Irish rugby fans&apos; meeting point near Sol — live on our screens.{" "}
+          <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" className="text-gold underline">
+            Champions Cup 8–10 Jan: Irish rugby weekend near Sol
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" hrefLang="es" className="text-gold underline">
+            Champions Cup (Español)
           </Link>
         </p>
       </DateBound>
@@ -536,6 +561,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-olympiacos-after-the-game-sol" className="text-gold underline">
             After the game near Sol (Metro L2)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-split-group-greek-fans-sol" className="text-gold underline">
+            Olympiacos fans with and without tickets: a plan for your whole group
           </Link>
           {" · "}
           <Link href="/news/real-madrid-olympiacos-watch-live-sol-without-ticket" className="text-gold underline">

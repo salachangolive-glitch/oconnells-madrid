@@ -85,6 +85,7 @@ export const LEINSTER_SALE_SATURDAY: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/champions-cup-round-3-irish-rugby-weekend-sol", label: "Champions Cup 8–10 Jan: Irish rugby weekend near Sol" },
         { href: "/es/noticias/sabado-12-diciembre-rugby-premier-sol", label: "Sábado 12 de diciembre hora a hora: rugby y Premier" },
         { href: "/news/saturday-12-december-rugby-premier-league-sol", label: "Saturday 12 December hour by hour: rugby and Premier League" },
         { href: "/news/sale-sharks-fans-madrid-meeting-point-sol", label: "Sale Sharks fans: meeting point near Sol" },
@@ -149,6 +150,7 @@ export const LEINSTER_SALE_SATURDAY: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol", label: "Champions Cup 8–10 ene: fin de semana de rugby irlandés junto a Sol" },
         { href: "/es/noticias/aficion-sale-sharks-madrid-punto-encuentro-sol", label: "Afición de Sale Sharks: punto de encuentro en Sol" },
         { href: "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol", label: "¿Primer partido de rugby? Leinster–Sale explicado" },
         { href: "/es/noticias/leinster-sale-sabado-llegada-y-despues-sol", label: "Sábado: a qué hora llegar y después del partido" },

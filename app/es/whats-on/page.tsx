@@ -357,6 +357,10 @@ export default function EsWhatsOnPage() {
             Horarios confirmados y noche del sáb 2 ene
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol" className="text-gold underline">
+            ¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol" className="text-gold underline">
             Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20
           </Link>
@@ -434,6 +438,10 @@ export default function EsWhatsOnPage() {
             Guía para aficionados visitantes de Dubai Basketball (mar 29 dic)
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-ver-solo-martes-sol" className="text-gold underline">
+            ¿Vienes por tu cuenta? Guía del Real Madrid–Dubai (mar 29 dic)
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol" className="text-gold underline">
             A 3 días: guía práctica del martes 29 dic junto a Sol
           </Link>
@@ -473,12 +481,29 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, sábado 2 de enero de 2027:</strong> Real Madrid–Laguna Tenerife a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 16:00, antes y después del partido — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-despues-partido-sol" className="text-gold underline">
+            Después del Real Madrid–Laguna Tenerife: del Movistar Arena a Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol" className="text-gold underline">
             Real Madrid–Laguna Tenerife: punto de encuentro junto a Sol
           </Link>
           {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol" hrefLang="en" className="text-gold underline">
             Real Madrid v Laguna Tenerife (English)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Champions Cup rugby round 3: 8–10 Jan 2027 (Radar 27 Dec 2026, EPCR). Article 27 Dec 2026 (T-12). */}
+      <DateBound throughYmd="2027-01-10">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Rugby Champions Cup, 8–10 de enero de 2027:</strong> Glasgow–Leicester vie 21:00; Leinster–Pau sáb 18:30; Connacht–Toulouse sáb 21:00; Bordeaux–Munster dom 16:15. Punto de encuentro del rugby irlandés junto a Sol — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" className="text-gold underline">
+            Champions Cup 8–10 ene: fin de semana de rugby irlandés junto a Sol
+          </Link>
+          {" · "}
+          <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" hrefLang="en" className="text-gold underline">
+            Champions Cup (English)
           </Link>
         </p>
       </DateBound>
@@ -536,6 +561,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-despues-del-partido-sol" className="text-gold underline">
             Después del partido junto a Sol (Metro L2)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-grupo-dividido-aficion-griega-sol" className="text-gold underline">
+            Afición del Olympiacos con y sin entrada: un plan para todo el grupo
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-ver-en-directo-sol" className="text-gold underline">

@@ -82,6 +82,7 @@ export const CHAMPIONS_CUP_SATURDAY_LEINSTER_MUNSTER: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/champions-cup-round-3-irish-rugby-weekend-sol", label: "Champions Cup 8–10 Jan: Irish rugby weekend near Sol" },
         { href: "/news/leinster-sale-champions-cup-saturday-sol", label: "Leinster v Sale: Irish rugby Saturday near Sol" },
         { href: "/news/leinster-sale-saturday-arrival-and-after-sol", label: "Saturday: when to arrive and after the match" },
         { href: "/news/saturday-12-december-rugby-premier-league-sol", label: "Saturday 12 December hour by hour: rugby and Premier League" },
@@ -151,6 +152,7 @@ export const CHAMPIONS_CUP_SATURDAY_LEINSTER_MUNSTER: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol", label: "Champions Cup 8–10 ene: fin de semana de rugby irlandés junto a Sol" },
         { href: "/es/noticias/leinster-sale-champions-cup-sabado-sol", label: "Leinster–Sale: sábado de rugby irlandés en Sol" },
         { href: "/es/noticias/leinster-sale-sabado-llegada-y-despues-sol", label: "Sábado: a qué hora llegar y después del partido" },
         { href: "/es/noticias/sabado-12-diciembre-rugby-premier-sol", label: "El sábado 12 de diciembre hora a hora: rugby y Premier" },

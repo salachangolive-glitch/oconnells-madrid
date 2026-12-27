@@ -244,6 +244,10 @@ export default function NflMadridPageEs() {
               Horarios confirmados y noche del sáb 2 ene
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol" className="text-cream underline">
+              ¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol" className="text-cream underline">
               Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20
             </Link>
