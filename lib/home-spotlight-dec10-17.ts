@@ -136,16 +136,16 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-27",
+    throughYmd: "2026-12-29",
     en: {
-      line: "Sun 27 Dec · 17:30 & 20:00 — Premier; NFL from 19:00 to 49ers–Chiefs 22:25",
-      href: "/news/nfl-week-16-sunday-27-december-sol",
-      label: "Sunday NFL & Premier",
+      line: "Mon 28 Dec · MNF Giants–Lions 02:15; Tue 29 Premier & Real Madrid–Dubai 21:00",
+      href: "/news/nfl-week-16-christmas-in-madrid-sol",
+      label: "MNF & Tuesday basketball",
     },
     es: {
-      line: "Dom 27 dic · 17:30 y 20:00 — Premier; NFL desde las 19:00 a 49ers–Chiefs 22:25",
-      href: "/es/noticias/nfl-semana-16-domingo-27-diciembre-sol",
-      label: "NFL y Premier domingo",
+      line: "Lun 28 dic · MNF Giants–Lions 02:15; mar 29 Premier y Real Madrid–Dubai 21:00",
+      href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol",
+      label: "MNF y baloncesto martes",
     },
   },
 ];
