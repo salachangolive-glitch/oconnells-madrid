@@ -450,6 +450,10 @@ export default function WhatsOnPage() {
             Tomorrow: Real Madrid v Dubai predictions night with friends
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-join-after-tip-off-catch-up-sol" className="text-gold underline">
+            Joining Real Madrid v Dubai after tip-off: how to catch up
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-solo-fans-tuesday-sol" className="text-gold underline">
             Watching on your own? Solo fans guide for Real Madrid v Dubai (Tue 29 Dec)
           </Link>

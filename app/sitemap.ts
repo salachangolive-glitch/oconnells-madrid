@@ -186,6 +186,8 @@ const EVENT_LAST_DAY: Record<string, string> = {
   "/news/real-madrid-dubai-three-days-matchday-checklist-sol": "2026-12-29",
   "/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol": "2026-12-29",
   "/news/real-madrid-dubai-solo-fans-tuesday-sol": "2026-12-29",
+  "/es/noticias/real-madrid-dubai-llegar-con-partido-empezado-sol": "2026-12-29",
+  "/news/real-madrid-dubai-join-after-tip-off-catch-up-sol": "2026-12-29",
   "/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol": "2027-01-14",
   "/news/real-madrid-anadolu-efes-turkish-residents-students-sol": "2027-01-14",
   "/es/noticias/cabalgata-reyes-madrid-2027-despues-sol": "2027-01-05",

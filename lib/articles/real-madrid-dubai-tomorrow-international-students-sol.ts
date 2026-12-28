@@ -60,6 +60,7 @@ export const REAL_MADRID_DUBAI_TOMORROW_INTERNATIONAL_STUDENTS_SOL: MatchArticle
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-dubai-join-after-tip-off-catch-up-sol", label: "Joining Real Madrid v Dubai after tip-off: how to catch up" },
         {
           "href": "/news/real-madrid-dubai-basketball-fans-meeting-point-sol",
           "label": "Real Madrid v Dubai: fans' meeting point near Sol"
@@ -134,6 +135,7 @@ export const REAL_MADRID_DUBAI_TOMORROW_INTERNATIONAL_STUDENTS_SOL: MatchArticle
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-dubai-llegar-con-partido-empezado-sol", label: "Real Madrid–Dubai: cómo ponerte al día si llegas con el partido empezado" },
         {
           "href": "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol",
           "label": "Real Madrid–Dubai: punto de encuentro junto a Sol"

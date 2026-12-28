@@ -88,6 +88,7 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   ...pair("/news/nfl-week-16-sunday-arrival-plan-sol", "/es/noticias/nfl-semana-16-domingo-llegada-plan-sol", "2026-12-27T22:25:00+01:00"),
   ...pair("/news/real-madrid-dubai-three-days-matchday-checklist-sol", "/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/real-madrid-dubai-solo-fans-tuesday-sol", "/es/noticias/real-madrid-dubai-ver-solo-martes-sol", "2026-12-29T21:00:00+01:00"),
+  ...pair("/news/real-madrid-dubai-join-after-tip-off-catch-up-sol", "/es/noticias/real-madrid-dubai-llegar-con-partido-empezado-sol", "2026-12-29T21:00:00+01:00"),
   ...pair("/news/real-madrid-anadolu-efes-turkish-residents-students-sol", "/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol", "2027-01-14T20:45:00+01:00"),
   ...pair("/news/three-kings-parade-madrid-2027-after-parade-sol", "/es/noticias/cabalgata-reyes-madrid-2027-despues-sol", "2027-01-05T18:00:00+01:00"),
   ...pair("/news/nfl-week-17-sunday-mixed-fans-groups-sol", "/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol", "2027-01-04T02:20:00+01:00"),

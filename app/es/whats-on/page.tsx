@@ -450,6 +450,10 @@ export default function EsWhatsOnPage() {
             Mañana: pronósticos entre amigos para el Real Madrid–Dubai
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-llegar-con-partido-empezado-sol" className="text-gold underline">
+            Real Madrid–Dubai: cómo ponerte al día si llegas con el partido empezado
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-ver-solo-martes-sol" className="text-gold underline">
             ¿Vienes por tu cuenta? Guía del Real Madrid–Dubai (mar 29 dic)
           </Link>
