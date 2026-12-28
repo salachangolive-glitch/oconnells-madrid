@@ -86,6 +86,8 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-dubai-friends-predictions-night-sol", label: "Tomorrow: Real Madrid v Dubai predictions night with friends" },
+        { href: "/news/real-madrid-dubai-tomorrow-international-students-sol", label: "Tomorrow: Real Madrid v Dubai for international students" },
         { href: "/news/real-madrid-dubai-solo-fans-tuesday-sol", label: "Watching on your own? Solo fans guide for Real Madrid v Dubai (Tue 29 Dec)" },
         { href: "/news/real-madrid-dubai-three-days-matchday-checklist-sol", label: "3 days out: Tuesday 29 Dec matchday checklist near Sol" },
         { href: "/news/real-madrid-dubai-visiting-fans-sol-guide", label: "Visiting Dubai Basketball fans in Madrid: central meeting point near Sol (Tue 29 Dec)" },
@@ -156,6 +158,8 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-dubai-pronosticos-entre-amigos-sol", label: "Mañana: pronósticos entre amigos para el Real Madrid–Dubai" },
+        { href: "/es/noticias/real-madrid-dubai-manana-estudiantes-internacionales-sol", label: "Mañana: Real Madrid–Dubai para estudiantes internacionales" },
         { href: "/es/noticias/real-madrid-dubai-ver-solo-martes-sol", label: "¿Vienes por tu cuenta? Guía del Real Madrid–Dubai (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-tres-dias-guia-partido-sol", label: "A 3 días: guía práctica del martes 29 dic junto a Sol" },
         { href: "/es/noticias/real-madrid-dubai-aficionados-visitantes-sol", label: "Aficionados visitantes de Dubai Basketball en Madrid: punto de encuentro en Sol (mar 29 dic)" },

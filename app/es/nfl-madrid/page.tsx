@@ -244,6 +244,10 @@ export default function NflMadridPageEs() {
               Horarios confirmados y noche del sáb 2 ene
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-cream underline">
+              NFL dom 3 ene: guía para amigos de distintos equipos
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol" className="text-cream underline">
               ¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol
             </Link>

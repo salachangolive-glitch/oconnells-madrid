@@ -50,8 +50,8 @@ export const ORGANIC_CHRISTMAS_LIGHTS_PLANS: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/three-kings-parade-madrid-2027-after-parade-sol", label: "Three Kings parade, Tue 5 Jan: meet near Sol afterwards" },
         { href: "/news/tardeo-and-drinks-near-sol", label: "Tardeo and drinks near Sol" },
-        { href: "/news/weekend-matches-18-21-december-sol", label: "Weekend matches 18–21 December near Sol" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Location and hours" },
       ],
@@ -93,8 +93,8 @@ export const ORGANIC_CHRISTMAS_LIGHTS_PLANS: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más en O'Connell St",
       links: [
+        { href: "/es/noticias/cabalgata-reyes-madrid-2027-despues-sol", label: "Cabalgata de Reyes, mar 5 ene: quedad después junto a Sol" },
         { href: "/es/noticias/tardeo-y-copas-junto-sol", label: "Tardeo y copas junto a Sol" },
-        { href: "/es/noticias/partidos-finde-18-21-diciembre-sol", label: "Partidos del finde 18–21 diciembre en Sol" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación y horarios" },
       ],

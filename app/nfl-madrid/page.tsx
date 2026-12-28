@@ -243,6 +243,10 @@ export default function NflMadridPage() {
               Full confirmed schedule &amp; Sat 2 Jan night
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-cream underline">
+              NFL Sun 3 Jan: guide for friends supporting different teams
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-saturday-beginners-guide-sol" className="text-cream underline">
               New to the NFL? Saturday 2 Jan beginners&apos; guide near Sol
             </Link>

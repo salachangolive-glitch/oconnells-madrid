@@ -66,6 +66,7 @@ export const RM_LAGUNA_TENERIFE_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/laguna-tenerife-fans-madrid-real-madrid-acb-sol", label: "Laguna Tenerife fans in Madrid: Sat 2 Jan near Sol" },
         { href: "/news/real-madrid-laguna-tenerife-after-game-arena-to-sol", label: "After Real Madrid v Laguna Tenerife: from Movistar Arena to Sol" },
         { href: "/news/real-madrid-dubai-basketball-fans-meeting-point-sol", label: "Real Madrid v Dubai (Tue 29 Dec): fans' meeting point near Sol" },
         { href: "/news/real-madrid-olympiacos-fans-meeting-point-sol", label: "Real Madrid v Olympiacos (Thu 7 Jan): meeting point near Sol" },
@@ -125,6 +126,7 @@ export const RM_LAGUNA_TENERIFE_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/aficion-laguna-tenerife-madrid-real-madrid-acb-sol", label: "Afición del Laguna Tenerife en Madrid: sáb 2 ene junto a Sol" },
         { href: "/es/noticias/real-madrid-laguna-tenerife-despues-partido-sol", label: "Después del Real Madrid–Laguna Tenerife: del Movistar Arena a Sol" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Real Madrid–Dubai (mar 29 dic): punto de encuentro en Sol" },
         { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Real Madrid–Olympiacos (jue 7 ene): punto de encuentro en Sol" },

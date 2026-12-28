@@ -59,6 +59,7 @@ export const RM_LAGUNA_TENERIFE_AFTER_GAME_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/laguna-tenerife-fans-madrid-real-madrid-acb-sol", label: "Laguna Tenerife fans in Madrid: Sat 2 Jan near Sol" },
         {
           "href": "/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol",
           "label": "Real Madrid v Laguna Tenerife: fans' meeting point near Sol"
@@ -128,6 +129,7 @@ export const RM_LAGUNA_TENERIFE_AFTER_GAME_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/aficion-laguna-tenerife-madrid-real-madrid-acb-sol", label: "Afición del Laguna Tenerife en Madrid: sáb 2 ene junto a Sol" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol",
           "label": "Real Madrid–Laguna Tenerife: punto de encuentro junto a Sol"

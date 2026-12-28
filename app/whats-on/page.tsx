@@ -357,6 +357,10 @@ export default function WhatsOnPage() {
             Full confirmed schedule &amp; Sat 2 Jan night
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-gold underline">
+            NFL Sun 3 Jan: guide for friends supporting different teams
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-saturday-beginners-guide-sol" className="text-gold underline">
             New to the NFL? Saturday 2 Jan beginners&apos; guide near Sol
           </Link>
@@ -438,6 +442,14 @@ export default function WhatsOnPage() {
             Visiting Dubai Basketball fans guide (Tue 29 Dec)
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-tomorrow-international-students-sol" className="text-gold underline">
+            Tomorrow: Real Madrid v Dubai for international students
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-dubai-friends-predictions-night-sol" className="text-gold underline">
+            Tomorrow: Real Madrid v Dubai predictions night with friends
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-solo-fans-tuesday-sol" className="text-gold underline">
             Watching on your own? Solo fans guide for Real Madrid v Dubai (Tue 29 Dec)
           </Link>
@@ -481,6 +493,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, Saturday 2 January 2027:</strong> Real Madrid v Laguna Tenerife at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/laguna-tenerife-fans-madrid-real-madrid-acb-sol" className="text-gold underline">
+            Laguna Tenerife fans in Madrid: Sat 2 Jan near Sol
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-after-game-arena-to-sol" className="text-gold underline">
             After Real Madrid v Laguna Tenerife: from Movistar Arena to Sol
           </Link>
@@ -507,10 +523,23 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Cabalgata de Reyes: Tue 5 Jan 2027 from 18:00 (Radar 27 Dec 2026, esmadrid). Article 28 Dec 2026 (T-8). */}
+      <DateBound throughYmd="2027-01-05">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Three Kings parade, Tuesday 5 January 2027:</strong> from 18:00, Castellana to Cibeles. Meeting point for adult visitors near Sol afterwards.{" "}
+          <Link href="/news/three-kings-parade-madrid-2027-after-parade-sol" className="text-gold underline">
+            Three Kings parade, Tue 5 Jan: meet near Sol afterwards
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid v Anadolu Efes, EuroLeague R23: E2026 game 224, Thu 14 Jan 2027 20:45 Madrid, confirmedHour, Movistar Arena (Radar 24 Dec 2026). Article 24 Dec 2026 (T-21), visiting Anadolu Efes fans. */}
       <DateBound throughYmd="2027-01-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 14 January 2027:</strong> Real Madrid v Anadolu Efes at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/real-madrid-anadolu-efes-turkish-residents-students-sol" className="text-gold underline">
+            Turkish fans living in Madrid: Real Madrid v Anadolu Efes, Thu 14 Jan
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-anadolu-efes-fans-meeting-point-sol" className="text-gold underline">
             Anadolu Efes fans in Madrid: meeting point near Sol
           </Link>

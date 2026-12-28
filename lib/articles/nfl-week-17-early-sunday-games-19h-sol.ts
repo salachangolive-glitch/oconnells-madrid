@@ -68,6 +68,7 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 17 near Sol",
       links: [
+        { href: "/news/nfl-week-17-sunday-mixed-fans-groups-sol", label: "NFL Sun 3 Jan: guide for friends supporting different teams" },
         { href: "/news/nfl-week-17-saturday-night-full-schedule-sol", label: "NFL Week 17 full confirmed schedule & Sat 2 Jan night near Sol" },
         { href: "/news/nfl-week-17-new-year-sunday-sol", label: "NFL Week 17: New Year's Sunday near Sol (full guide)" },
         { href: "/news/nfl-week-17-lions-bears-late-games-sol", label: "Late window: Raiders–Cardinals 22:05 & Lions–Bears 22:25" },
@@ -124,6 +125,7 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 17 en Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol", label: "NFL dom 3 ene: guía para amigos de distintos equipos" },
         { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene en Sol" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "NFL semana 17: domingo de Año Nuevo en Sol (guía general)" },
         { href: "/es/noticias/nfl-semana-17-lions-bears-noche-sol", label: "Franja nocturna: Raiders–Cardinals 22:05 y Lions–Bears 22:25" },

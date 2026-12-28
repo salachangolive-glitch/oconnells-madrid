@@ -65,6 +65,7 @@ export const RM_ANADOLU_EFES_SOL_TO_ARENA_METRO: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-anadolu-efes-turkish-residents-students-sol", label: "Turkish fans living in Madrid: Real Madrid v Anadolu Efes, Thu 14 Jan" },
         { href: "/news/real-madrid-anadolu-efes-fans-meeting-point-sol", label: "Anadolu Efes fans in Madrid: meeting point near Sol (Thu 14 Jan)" },
         { href: "/news/real-madrid-olympiacos-sol-to-arena-metro", label: "Sol to Movistar Arena Metro guide: Real Madrid v Olympiacos (Thu 7 Jan)" },
         { href: "/whats-on", label: "What's On" },
@@ -121,6 +122,7 @@ export const RM_ANADOLU_EFES_SOL_TO_ARENA_METRO: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol", label: "Aficionados turcos en Madrid: Real Madrid–Anadolu Efes, jue 14 ene" },
         { href: "/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol", label: "Afición del Anadolu Efes en Madrid: punto de encuentro en Sol (jue 14 ene)" },
         { href: "/es/noticias/real-madrid-olympiacos-metro-sol-arena", label: "De Sol al Movistar Arena en Metro: Real Madrid–Olympiacos (jue 7 ene)" },
         { href: "/es/whats-on", label: "Agenda" },

@@ -357,6 +357,10 @@ export default function EsWhatsOnPage() {
             Horarios confirmados y noche del sáb 2 ene
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-gold underline">
+            NFL dom 3 ene: guía para amigos de distintos equipos
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol" className="text-gold underline">
             ¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol
           </Link>
@@ -438,6 +442,14 @@ export default function EsWhatsOnPage() {
             Guía para aficionados visitantes de Dubai Basketball (mar 29 dic)
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-manana-estudiantes-internacionales-sol" className="text-gold underline">
+            Mañana: Real Madrid–Dubai para estudiantes internacionales
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-pronosticos-entre-amigos-sol" className="text-gold underline">
+            Mañana: pronósticos entre amigos para el Real Madrid–Dubai
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-ver-solo-martes-sol" className="text-gold underline">
             ¿Vienes por tu cuenta? Guía del Real Madrid–Dubai (mar 29 dic)
           </Link>
@@ -481,6 +493,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, sábado 2 de enero de 2027:</strong> Real Madrid–Laguna Tenerife a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 16:00, antes y después del partido — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/aficion-laguna-tenerife-madrid-real-madrid-acb-sol" className="text-gold underline">
+            Afición del Laguna Tenerife en Madrid: sáb 2 ene junto a Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-despues-partido-sol" className="text-gold underline">
             Después del Real Madrid–Laguna Tenerife: del Movistar Arena a Sol
           </Link>
@@ -507,10 +523,23 @@ export default function EsWhatsOnPage() {
           </Link>
         </p>
       </DateBound>
+      {/* Cabalgata de Reyes: Tue 5 Jan 2027 from 18:00 (Radar 27 Dec 2026, esmadrid). Article 28 Dec 2026 (T-8). */}
+      <DateBound throughYmd="2027-01-05">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Cabalgata de Reyes, martes 5 de enero de 2027:</strong> desde las 18:00, de la Castellana a Cibeles. Después, punto de encuentro para visitantes adultos junto a Sol.{" "}
+          <Link href="/es/noticias/cabalgata-reyes-madrid-2027-despues-sol" className="text-gold underline">
+            Cabalgata de Reyes, mar 5 ene: quedad después junto a Sol
+          </Link>
+        </p>
+      </DateBound>
       {/* Real Madrid–Anadolu Efes, Euroliga J23: E2026 partido 224, jue 14 ene 2027 20:45 Madrid, hora confirmada, Movistar Arena (Radar 24 dic 2026). Artículo 24 dic 2026 (T-21), afición visitante del Anadolu Efes. */}
       <DateBound throughYmd="2027-01-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 14 de enero de 2027:</strong> Real Madrid–Anadolu Efes a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol" className="text-gold underline">
+            Aficionados turcos en Madrid: Real Madrid–Anadolu Efes, jue 14 ene
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol" className="text-gold underline">
             Afición del Anadolu Efes en Madrid: punto de encuentro en Sol
           </Link>

@@ -68,6 +68,8 @@ export type MatchArticleData = {
   fourBars?: boolean;
   /** Past screening: keep the page, drop Event JSON-LD, show archive notice. */
   pastEvent?: boolean;
+  /** Non-sport city event: describe it without sports teams. */
+  culturalEvent?: boolean;
   /** Owner photo override (path under public/). */
   interiorSrc?: string;
   interiorPosition?: string;
@@ -116,6 +118,10 @@ function jsonLd(d: MatchArticleData, l: MatchLocale) {
     publisher: org,
   };
   if (d.pastEvent) {
+    return { "@context": "https://schema.org", "@graph": [article] };
+  }
+  if (d.culturalEvent) {
+    article.about = { "@type": "Thing", name: d.sportsEventName };
     return { "@context": "https://schema.org", "@graph": [article] };
   }
   article.about = { "@id": `${url}#screening` };
