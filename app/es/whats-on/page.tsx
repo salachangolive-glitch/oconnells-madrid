@@ -357,6 +357,10 @@ export default function EsWhatsOnPage() {
             Horarios confirmados y noche del sáb 2 ene
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-domingo-americanos-en-madrid-sol" className="text-gold underline">
+            NFL del domingo 3 de enero para estadounidenses en Madrid
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-gold underline">
             NFL dom 3 ene: guía para amigos de distintos equipos
           </Link>
@@ -450,6 +454,10 @@ export default function EsWhatsOnPage() {
             Mañana: pronósticos entre amigos para el Real Madrid–Dubai
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-dubai-esta-noche-plan-en-pareja-sol" className="text-gold underline">
+            Esta noche: Real Madrid–Dubai, un plan en pareja
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-dubai-llegar-con-partido-empezado-sol" className="text-gold underline">
             Real Madrid–Dubai: cómo ponerte al día si llegas con el partido empezado
           </Link>
@@ -497,6 +505,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, sábado 2 de enero de 2027:</strong> Real Madrid–Laguna Tenerife a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 16:00, antes y después del partido — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol" className="text-gold underline">
+            Descubre la Liga Endesa: Real Madrid–Laguna Tenerife
+          </Link>
+          {" · "}
           <Link href="/es/noticias/aficion-laguna-tenerife-madrid-real-madrid-acb-sol" className="text-gold underline">
             Afición del Laguna Tenerife en Madrid: sáb 2 ene junto a Sol
           </Link>
@@ -518,6 +530,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-10">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Rugby Champions Cup, 8–10 de enero de 2027:</strong> Glasgow–Leicester vie 21:00; Leinster–Pau sáb 18:30; Connacht–Toulouse sáb 21:00; Bordeaux–Munster dom 16:15. Punto de encuentro del rugby irlandés junto a Sol — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/champions-cup-jornada-3-clubes-franceses-pau-toulouse-bordeaux-sol" className="text-gold underline">
+            Pau, Toulouse y Bordeaux: Champions Cup 9–10 de enero
+          </Link>
+          {" · "}
           <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" className="text-gold underline">
             Champions Cup 8–10 ene: fin de semana de rugby irlandés junto a Sol
           </Link>
@@ -531,6 +547,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-05">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Cabalgata de Reyes, martes 5 de enero de 2027:</strong> desde las 18:00, de la Castellana a Cibeles. Después, punto de encuentro para visitantes adultos junto a Sol.{" "}
+          <Link href="/es/noticias/noche-de-reyes-madrid-2027-plan-alternativo-sol" className="text-gold underline">
+            ¿No vas a la Cabalgata? Una noche junto a Sol el 5 de enero
+          </Link>
+          {" · "}
           <Link href="/es/noticias/cabalgata-reyes-madrid-2027-despues-sol" className="text-gold underline">
             Cabalgata de Reyes, mar 5 ene: quedad después junto a Sol
           </Link>
@@ -594,6 +614,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-despues-del-partido-sol" className="text-gold underline">
             Después del partido junto a Sol (Metro L2)
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-griegos-residentes-madrid-sol" className="text-gold underline">
+            Residentes griegos en Madrid: Real Madrid–Olympiacos, 7 de enero
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-grupo-dividido-aficion-griega-sol" className="text-gold underline">

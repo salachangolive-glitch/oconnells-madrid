@@ -243,6 +243,10 @@ export default function NflMadridPage() {
               Full confirmed schedule &amp; Sat 2 Jan night
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-sunday-american-expats-madrid-sol" className="text-cream underline">
+              NFL Sunday 3 January for Americans in Madrid
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-cream underline">
               NFL Sun 3 Jan: guide for friends supporting different teams
             </Link>

@@ -96,6 +96,7 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-olympiacos-greek-residents-madrid-sol", label: "Greek residents in Madrid: Real Madrid v Olympiacos, 7 January" },
         { href: "/news/real-madrid-olympiacos-split-group-greek-fans-sol", label: "Olympiacos fans with and without tickets: a plan for your whole group" },
         { href: "/news/real-madrid-olympiacos-watch-live-sol-without-ticket", label: "Watch Real Madrid v Olympiacos live near Sol without a ticket (Thu 7 Jan)" },
         { href: "/news/real-madrid-olympiacos-after-the-game-sol", label: "After the game near Sol: Movistar Arena to Sol on Metro line 2" },
@@ -179,6 +180,7 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-olympiacos-griegos-residentes-madrid-sol", label: "Residentes griegos en Madrid: Real Madrid–Olympiacos, 7 de enero" },
         { href: "/es/noticias/real-madrid-olympiacos-grupo-dividido-aficion-griega-sol", label: "Afición del Olympiacos con y sin entrada: un plan para todo el grupo" },
         { href: "/es/noticias/real-madrid-olympiacos-ver-en-directo-sol", label: "Ver Real Madrid–Olympiacos en directo junto a Sol sin entrada (jue 7 ene)" },
         { href: "/es/noticias/real-madrid-olympiacos-despues-del-partido-sol", label: "Después del partido junto a Sol: del Movistar Arena en Metro línea 2" },

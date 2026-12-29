@@ -244,6 +244,10 @@ export default function NflMadridPageEs() {
               Horarios confirmados y noche del sáb 2 ene
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-17-domingo-americanos-en-madrid-sol" className="text-cream underline">
+              NFL del domingo 3 de enero para estadounidenses en Madrid
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-cream underline">
               NFL dom 3 ene: guía para amigos de distintos equipos
             </Link>

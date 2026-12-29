@@ -65,14 +65,7 @@ export const CHAMPIONS_CUP_ROUND3_IRISH_RUGBY_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
-        {
-          "href": "/news/champions-cup-saturday-leinster-munster-sol",
-          "label": "Champions Cup round 2: Leinster and Munster near Sol"
-        },
-        {
-          "href": "/news/leinster-sale-first-rugby-match-guide-sol",
-          "label": "First rugby match? A beginner's guide"
-        },
+        { href: "/news/champions-cup-round-3-french-clubs-pau-toulouse-bordeaux-sol", label: "Pau, Toulouse and Bordeaux: Champions Cup 9–10 January" },
         {
           "href": "/whats-on",
           "label": "What's On"
@@ -136,14 +129,7 @@ export const CHAMPIONS_CUP_ROUND3_IRISH_RUGBY_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
-        {
-          "href": "/es/noticias/champions-cup-sabado-leinster-munster-sol",
-          "label": "Champions Cup jornada 2: Leinster y Munster junto a Sol"
-        },
-        {
-          "href": "/es/noticias/leinster-sale-primer-partido-rugby-guia-sol",
-          "label": "¿Tu primer partido de rugby? Guía para principiantes"
-        },
+        { href: "/es/noticias/champions-cup-jornada-3-clubes-franceses-pau-toulouse-bordeaux-sol", label: "Pau, Toulouse y Bordeaux: Champions Cup 9–10 de enero" },
         {
           "href": "/es/whats-on",
           "label": "Agenda"

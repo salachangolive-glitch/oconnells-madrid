@@ -86,6 +86,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-dubai-tonight-evening-for-two-sol", label: "Tonight: Real Madrid v Dubai as an evening for two" },
         { href: "/news/real-madrid-dubai-join-after-tip-off-catch-up-sol", label: "Joining Real Madrid v Dubai after tip-off: how to catch up" },
         { href: "/news/real-madrid-dubai-friends-predictions-night-sol", label: "Tomorrow: Real Madrid v Dubai predictions night with friends" },
         { href: "/news/real-madrid-dubai-tomorrow-international-students-sol", label: "Tomorrow: Real Madrid v Dubai for international students" },
@@ -159,6 +160,7 @@ export const RM_DUBAI_BASKET_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-dubai-esta-noche-plan-en-pareja-sol", label: "Esta noche: Real Madrid–Dubai, un plan en pareja" },
         { href: "/es/noticias/real-madrid-dubai-llegar-con-partido-empezado-sol", label: "Real Madrid–Dubai: cómo ponerte al día si llegas con el partido empezado" },
         { href: "/es/noticias/real-madrid-dubai-pronosticos-entre-amigos-sol", label: "Mañana: pronósticos entre amigos para el Real Madrid–Dubai" },
         { href: "/es/noticias/real-madrid-dubai-manana-estudiantes-internacionales-sol", label: "Mañana: Real Madrid–Dubai para estudiantes internacionales" },

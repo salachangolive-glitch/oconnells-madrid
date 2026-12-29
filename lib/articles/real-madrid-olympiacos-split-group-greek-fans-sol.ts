@@ -63,6 +63,7 @@ export const RM_OLYMPIACOS_SPLIT_GROUP_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-olympiacos-greek-residents-madrid-sol", label: "Greek residents in Madrid: Real Madrid v Olympiacos, 7 January" },
         {
           "href": "/news/real-madrid-olympiacos-fans-meeting-point-sol",
           "label": "Olympiacos fans in Madrid: meeting point near Sol"
@@ -132,6 +133,7 @@ export const RM_OLYMPIACOS_SPLIT_GROUP_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-olympiacos-griegos-residentes-madrid-sol", label: "Residentes griegos en Madrid: Real Madrid–Olympiacos, 7 de enero" },
         {
           "href": "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol",
           "label": "Afición del Olympiacos en Madrid: punto de encuentro junto a Sol"

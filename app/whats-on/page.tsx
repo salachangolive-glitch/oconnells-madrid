@@ -357,6 +357,10 @@ export default function WhatsOnPage() {
             Full confirmed schedule &amp; Sat 2 Jan night
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-sunday-american-expats-madrid-sol" className="text-gold underline">
+            NFL Sunday 3 January for Americans in Madrid
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-gold underline">
             NFL Sun 3 Jan: guide for friends supporting different teams
           </Link>
@@ -450,6 +454,10 @@ export default function WhatsOnPage() {
             Tomorrow: Real Madrid v Dubai predictions night with friends
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-dubai-tonight-evening-for-two-sol" className="text-gold underline">
+            Tonight: Real Madrid v Dubai as an evening for two
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-dubai-join-after-tip-off-catch-up-sol" className="text-gold underline">
             Joining Real Madrid v Dubai after tip-off: how to catch up
           </Link>
@@ -497,6 +505,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, Saturday 2 January 2027:</strong> Real Madrid v Laguna Tenerife at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol" className="text-gold underline">
+            Discover Liga Endesa: Real Madrid v Laguna Tenerife
+          </Link>
+          {" · "}
           <Link href="/news/laguna-tenerife-fans-madrid-real-madrid-acb-sol" className="text-gold underline">
             Laguna Tenerife fans in Madrid: Sat 2 Jan near Sol
           </Link>
@@ -518,6 +530,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-10">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Champions Cup rugby, 8–10 January 2027:</strong> Glasgow v Leicester Fri 21:00; Leinster v Pau Sat 18:30; Connacht v Toulouse Sat 21:00; Bordeaux v Munster Sun 16:15. Irish rugby fans&apos; meeting point near Sol — live on our screens.{" "}
+          <Link href="/news/champions-cup-round-3-french-clubs-pau-toulouse-bordeaux-sol" className="text-gold underline">
+            Pau, Toulouse and Bordeaux: Champions Cup 9–10 January
+          </Link>
+          {" · "}
           <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" className="text-gold underline">
             Champions Cup 8–10 Jan: Irish rugby weekend near Sol
           </Link>
@@ -531,6 +547,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-05">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Three Kings parade, Tuesday 5 January 2027:</strong> from 18:00, Castellana to Cibeles. Meeting point for adult visitors near Sol afterwards.{" "}
+          <Link href="/news/three-kings-eve-madrid-2027-alternative-evening-sol" className="text-gold underline">
+            Skipping the Three Kings parade? An evening near Sol on 5 January
+          </Link>
+          {" · "}
           <Link href="/news/three-kings-parade-madrid-2027-after-parade-sol" className="text-gold underline">
             Three Kings parade, Tue 5 Jan: meet near Sol afterwards
           </Link>
@@ -594,6 +614,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-olympiacos-after-the-game-sol" className="text-gold underline">
             After the game near Sol (Metro L2)
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-greek-residents-madrid-sol" className="text-gold underline">
+            Greek residents in Madrid: Real Madrid v Olympiacos, 7 January
           </Link>
           {" · "}
           <Link href="/news/real-madrid-olympiacos-split-group-greek-fans-sol" className="text-gold underline">

@@ -59,6 +59,7 @@ export const NFL_WEEK_17_SUNDAY_MIXED_FANS_GROUPS_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/nfl-week-17-sunday-american-expats-madrid-sol", label: "NFL Sunday 3 January for Americans in Madrid" },
         {
           "href": "/news/nfl-week-17-early-sunday-games-19h-sol",
           "label": "NFL Week 17: the 19:00 Sunday games"
@@ -132,6 +133,7 @@ export const NFL_WEEK_17_SUNDAY_MIXED_FANS_GROUPS_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/nfl-semana-17-domingo-americanos-en-madrid-sol", label: "NFL del domingo 3 de enero para estadounidenses en Madrid" },
         {
           "href": "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol",
           "label": "NFL semana 17: partidos del domingo a las 19:00"
