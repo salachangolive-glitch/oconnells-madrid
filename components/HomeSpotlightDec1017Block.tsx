@@ -83,6 +83,7 @@ export function HomeSpotlightDec1017Block({ locale }: { locale: "en" | "es" }) {
               <li
                 key={row.href + row.line}
                 data-through-ymd={row.throughYmd}
+                {...(row.fromYmd ? { "data-from-ymd": row.fromYmd } : {})}
                 className="rounded-md border border-gold/25 bg-pub-burgundy-deep/60 px-4 py-3 leading-snug"
               >
                 <p className="font-semibold">{row.line}</p>

@@ -10,6 +10,8 @@ export const HOME_SPOTLIGHT_LAST_YMD = "2027-01-06";
 export type SpotlightRow = {
   /** Last day (Madrid) this row appears on the home spotlight. */
   throughYmd: string;
+  /** Optional first day (Madrid) this row may appear (avoids stale Mon promos on Tue builds). */
+  fromYmd?: string;
   en: { line: string; href: string; label: string };
   es: { line: string; href: string; label: string };
 };
@@ -137,6 +139,7 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
   },
   {
     throughYmd: "2026-12-29",
+    fromYmd: "2026-12-29",
     en: {
       line: "Tue 29 Dec · Premier MW18 from 20:30; Everton–Man City 21:15 & Real Madrid–Dubai 21:00",
       href: "/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol",
@@ -162,12 +165,21 @@ export function homeSpotlightHeadline(locale: "en" | "es", now = agendaBuildNow(
 export function getVisibleSpotlightRows(
   locale: "en" | "es",
   now = agendaBuildNow(),
-): Array<{ line: string; href: string; label: string; throughYmd: string }> {
+): Array<{
+  line: string;
+  href: string;
+  label: string;
+  throughYmd: string;
+  fromYmd?: string;
+}> {
   const today = madridTodayYmd(now);
   if (today < HOME_SPOTLIGHT_SHOW_FROM_YMD || today > HOME_SPOTLIGHT_LAST_YMD) return [];
   return HOME_SPOTLIGHT_ROWS.filter((r) =>
-    isVisibleThroughMadridYmd({ throughYmd: r.throughYmd }, now),
-  ).map((r) => ({ ...r[locale], throughYmd: r.throughYmd }));
+    isVisibleThroughMadridYmd(
+      { throughYmd: r.throughYmd, fromYmd: r.fromYmd },
+      now,
+    ),
+  ).map((r) => ({ ...r[locale], throughYmd: r.throughYmd, fromYmd: r.fromYmd }));
 }
 
 export const HOME_SPOTLIGHT_GATE_SCRIPT = `(function(){var t=Date.now(),on=t<${HOME_SPOTLIGHT_HIDE_MS};var e=document.querySelectorAll("[data-home-spotlight-dec10-17='2026']");for(var i=0;i<e.length;i++){if(on){e[i].style.display="";e[i].removeAttribute("hidden")}else{e[i].style.display="none";e[i].setAttribute("hidden","")}}})();`;
