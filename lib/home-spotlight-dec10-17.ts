@@ -138,14 +138,14 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
   {
     throughYmd: "2026-12-29",
     en: {
-      line: "Mon 28 Dec · MNF Giants–Lions 02:15; Tue 29 Premier & Real Madrid–Dubai 21:00",
-      href: "/news/nfl-week-16-christmas-in-madrid-sol",
-      label: "MNF & Tuesday basketball",
+      line: "Tue 29 Dec · Premier MW18 from 20:30; Everton–Man City 21:15 & Real Madrid–Dubai 21:00",
+      href: "/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol",
+      label: "Tuesday Premier & EuroLeague",
     },
     es: {
-      line: "Lun 28 dic · MNF Giants–Lions 02:15; mar 29 Premier y Real Madrid–Dubai 21:00",
-      href: "/es/noticias/nfl-semana-16-navidad-en-madrid-sol",
-      label: "MNF y baloncesto martes",
+      line: "Mar 29 dic · Premier jornada 18 desde 20:30; Everton–Man City 21:15 y Real Madrid–Dubai 21:00",
+      href: "/es/noticias/premier-league-jornada-18-martes-miercoles-29-30-diciembre-sol",
+      label: "Premier y Euroliga martes",
     },
   },
 ];

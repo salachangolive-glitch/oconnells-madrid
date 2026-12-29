@@ -11,7 +11,7 @@ import { MAPS_URL } from "@/lib/venue";
 
 // Weekly agenda published 27 Dec 2026. The early hours of Monday 4 January
 // belong to Sunday 3 January's night.
-const WEEK_START = "2026-12-28";
+const WEEK_START = "2026-12-29";
 const WEEK_END = "2027-01-03";
 const OVERNIGHT_FINAL = "2027-01-04-broncos-patriots";
 const EXCLUDED = new Set(["NHL", "NBA", "Darts"]);
@@ -56,8 +56,8 @@ export function HomeWeeklySports({ locale }: { locale: "en" | "es" }) {
       <div className="pub-rule my-3" />
       <p className="mb-5 max-w-2xl text-sm text-cream-muted sm:text-base">
         {es
-          ? "Del lunes 28 de diciembre de 2026 al domingo 3 de enero de 2027 (incluida la madrugada del lunes 4 de enero). Fútbol, NFL y baloncesto en directo. Todas las horas son de Madrid. O'Connell St, Calle de Espoz y Mina 7: tu punto de encuentro a menos de un minuto de Sol."
-          : "Monday 28 December 2026 to Sunday 3 January 2027 (including the early hours of Monday 4 January). Live football, NFL and basketball. All times are Madrid time. O'Connell St, Calle de Espoz y Mina 7: your meeting point less than a minute from Sol."}
+          ? "Del martes 29 de diciembre de 2026 al domingo 3 de enero de 2027 (incluida la madrugada del lunes 4 de enero). Fútbol, NFL y baloncesto en directo. Todas las horas son de Madrid. O'Connell St, Calle de Espoz y Mina 7: tu punto de encuentro a menos de un minuto de Sol."
+          : "Tuesday 29 December 2026 to Sunday 3 January 2027 (including the early hours of Monday 4 January). Live football, NFL and basketball. All times are Madrid time. O'Connell St, Calle de Espoz y Mina 7: your meeting point less than a minute from Sol."}
       </p>
       <div className="grid gap-4 md:grid-cols-2 md:items-start">
         {[...days.entries()].map(([date, list]) => (
