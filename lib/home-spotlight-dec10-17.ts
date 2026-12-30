@@ -138,17 +138,17 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2026-12-29",
-    fromYmd: "2026-12-29",
+    throughYmd: "2026-12-30",
+    fromYmd: "2026-12-30",
     en: {
-      line: "Tue 29 Dec · Premier MW18 from 20:30; Everton–Man City 21:15 & Real Madrid–Dubai 21:00",
+      line: "Wed 30 Dec · Premier MW18 from 20:30; Aston Villa–Liverpool & Ipswich–Chelsea 21:15",
       href: "/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol",
-      label: "Tuesday Premier & EuroLeague",
+      label: "Wednesday Premier MW18",
     },
     es: {
-      line: "Mar 29 dic · Premier jornada 18 desde 20:30; Everton–Man City 21:15 y Real Madrid–Dubai 21:00",
+      line: "Mié 30 dic · Premier jornada 18 desde 20:30; Aston Villa–Liverpool e Ipswich–Chelsea 21:15",
       href: "/es/noticias/premier-league-jornada-18-martes-miercoles-29-30-diciembre-sol",
-      label: "Premier y Euroliga martes",
+      label: "Premier MW18 miércoles",
     },
   },
 ];

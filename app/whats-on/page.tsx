@@ -475,12 +475,12 @@ export default function WhatsOnPage() {
           </Link>
         </p>
       </DateBound>
-      {/* Premier MW18 Tue 29 & Wed 30 Dec 2026: ESPN eng.1 scoreboard 20261229–20261230 (read 22 Dec 2026 09:30). Deactivate after last kick-off night → through Wed 30 Dec. */}
-      <DateBound throughYmd="2026-12-30">
+      {/* Premier MW18 Wed 30 Dec 2026: ESPN eng.1 scoreboard 20261230 (read 22 Dec 2026). Through Wed 30; Tue 29 games off agenda daily 30 Dec 2026. */}
+      <DateBound fromYmd="2026-12-30" throughYmd="2026-12-30">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Premier League matchweek 18:</strong> Tuesday 29 and Wednesday 30 December — ten evening games at 20:30 and 21:15 Madrid time, live on our screens from 18:00 at Espoz y Mina 7.{" "}
+          <strong className="text-cream">Premier League matchweek 18:</strong> Wednesday 30 December — seven evening games at 20:30 and 21:15 Madrid time, live on our screens from 18:00 at Espoz y Mina 7.{" "}
           <Link href="/news/premier-league-matchweek-18-tuesday-wednesday-29-30-december-sol" className="text-gold underline">
-            Premier MW18: Tue 29 &amp; Wed 30 Dec near Sol
+            Premier MW18: Wed 30 Dec near Sol
           </Link>
           {" · "}
           <Link href="/es/noticias/premier-league-jornada-18-martes-miercoles-29-30-diciembre-sol" hrefLang="es" className="text-gold underline">
