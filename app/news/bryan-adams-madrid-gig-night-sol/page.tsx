@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { InteriorPhoto } from "@/components/InteriorPhoto";
 import { PageShell } from "@/components/PageShell";
-import { PageHero, Section } from "@/components/Prose";
+import { EventPastHero } from "@/components/EventPastHero";
+import { PastEventNotice } from "@/components/PastEventNotice";
+import { Section } from "@/components/Prose";
+import { displayHeadlines, resolveEventPast } from "@/lib/event-past";
 import { buildMetadata } from "@/lib/seo";
 import { MAPS_URL } from "@/lib/venue";
 
@@ -12,14 +15,27 @@ export const metadata = buildMetadata({
   path: "/news/bryan-adams-madrid-gig-night-sol",
 });
 
+const EVENT_START = "2026-11-10T20:30:00+01:00";
+const LIVE = {
+  eyebrow: "Gig night · Tuesday 10 November 2026 · 20:30",
+  title: "Bryan Adams in Madrid, Tue 10 Nov: an Irish pub near Sol before and after the gig",
+  description:
+    "Going to Bryan Adams' Roll with the Punches tour at the Movistar Arena, Tuesday 10 November 2026, 20:30? Meet at O'Connell St, Espoz y Mina 7 by Puerta del Sol, before or after the show.",
+  h1: "Bryan Adams in Madrid: a Tuesday gig night that starts at Sol",
+  lead:
+    "Bryan Adams plays the Movistar Arena on Tuesday 10 November with his Roll with the Punches tour. A weeknight gig means people coming straight from work, from hotels and from the airport, so it helps to pick one easy place in the centre to meet first.",
+};
+
 export default function NewsBryanAdamsGigNightPage() {
+  const pastEvent = resolveEventPast(EVENT_START);
+  const headlines = displayHeadlines(LIVE, "en", EVENT_START);
   return (
     <PageShell locale="en">
-      <PageHero
-        eyebrow="Gig night · Tuesday 10 November 2026 · 20:30"
-        title="Bryan Adams in Madrid: a Tuesday gig night that starts at Sol"
-        lead="Bryan Adams plays the Movistar Arena on Tuesday 10 November with his Roll with the Punches tour. A weeknight gig means people coming straight from work, from hotels and from the airport, so it helps to pick one easy place in the centre to meet first."
-      />
+      <div data-oc-event-start={EVENT_START} data-oc-event-past={pastEvent ? "1" : "0"}>
+        <div data-oc-past-notice="" {...(!pastEvent ? { hidden: true } : {})}>
+          <PastEventNotice locale="en" />
+        </div>
+        <EventPastHero live={headlines.live} past={headlines.past} isPast={pastEvent} />
       <InteriorPhoto
         src="/images/interior/bar-taps.webp"
         alt="Beer taps at the bar of O'Connell St Irish pub by Puerta del Sol"
@@ -98,6 +114,7 @@ export default function NewsBryanAdamsGigNightPage() {
           </Link>
         </p>
       </Section>
+      </div>
     </PageShell>
   );
 }

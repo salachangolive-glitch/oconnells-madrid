@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { InteriorPhoto } from "@/components/InteriorPhoto";
 import { PageShell } from "@/components/PageShell";
-import { PageHero, Section } from "@/components/Prose";
+import { EventPastHero } from "@/components/EventPastHero";
+import { PastEventNotice } from "@/components/PastEventNotice";
+import { Section } from "@/components/Prose";
+import { displayHeadlines, resolveEventPast } from "@/lib/event-past";
 import { buildMetadata } from "@/lib/seo";
 import { MAPS_URL } from "@/lib/venue";
 
@@ -12,14 +15,27 @@ export const metadata = buildMetadata({
   path: "/news/tokio-hotel-madrid-gig-night-sol",
 });
 
+const EVENT_START = "2026-11-23T20:00:00+01:00";
+const LIVE = {
+  eyebrow: "Gig night · Monday 23 November 2026",
+  title: "Tokio Hotel in Madrid, Mon 23 Nov: an Irish pub near Sol before and after the gig",
+  description:
+    "Tokio Hotel play Palacio Vistalegre on Monday 23 November 2026, their only date in Spain. Travelling from Germany or across Madrid? Meet at O'Connell St, Espoz y Mina 7 by Puerta del Sol.",
+  h1: "Tokio Hotel in Madrid: a Monday gig night that starts at Sol",
+  lead:
+    "Tokio Hotel bring their only Spanish date of the year to Palacio Vistalegre on Monday 23 November. Plenty of fans will be flying in from Germany and the rest of Europe for it, so it helps to have one easy place in the centre of Madrid to meet up first.",
+};
+
 export default function NewsTokioHotelGigNightPage() {
+  const pastEvent = resolveEventPast(EVENT_START);
+  const headlines = displayHeadlines(LIVE, "en", EVENT_START);
   return (
     <PageShell locale="en">
-      <PageHero
-        eyebrow="Gig night · Monday 23 November 2026"
-        title="Tokio Hotel in Madrid: a Monday gig night that starts at Sol"
-        lead="Tokio Hotel bring their only Spanish date of the year to Palacio Vistalegre on Monday 23 November. Plenty of fans will be flying in from Germany and the rest of Europe for it, so it helps to have one easy place in the centre of Madrid to meet up first."
-      />
+      <div data-oc-event-start={EVENT_START} data-oc-event-past={pastEvent ? "1" : "0"}>
+        <div data-oc-past-notice="" {...(!pastEvent ? { hidden: true } : {})}>
+          <PastEventNotice locale="en" />
+        </div>
+        <EventPastHero live={headlines.live} past={headlines.past} isPast={pastEvent} />
       <InteriorPhoto
         src="/images/interior/bar-taps.webp"
         alt="Beer taps at the bar of O'Connell St Irish pub by Puerta del Sol"
@@ -101,6 +117,7 @@ export default function NewsTokioHotelGigNightPage() {
           </Link>
         </p>
       </Section>
+      </div>
     </PageShell>
   );
 }

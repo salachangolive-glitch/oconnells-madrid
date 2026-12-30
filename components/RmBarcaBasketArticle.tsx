@@ -4,7 +4,9 @@ import { InteriorPhoto } from "@/components/InteriorPhoto";
 import { JsonLd } from "@/components/JsonLd";
 import { PageShell } from "@/components/PageShell";
 import { PastEventNotice } from "@/components/PastEventNotice";
-import { PageHero, Section } from "@/components/Prose";
+import { EventPastHero } from "@/components/EventPastHero";
+import { Section } from "@/components/Prose";
+import { displayHeadlines, resolveEventPast } from "@/lib/event-past";
 import { RM_BARCA_BASKET_DEC3 } from "@/lib/articles/real-madrid-barcelona-basket-dec3";
 import type { RmBarcaBasketData } from "@/lib/articles/rm-barca-basket-types";
 import { visitingFansNewsJsonLd } from "@/lib/jsonld";
@@ -18,9 +20,16 @@ export function RmBarcaBasketArticle({
   locale: "es" | "en";
   data?: RmBarcaBasketData;
 }) {
-  const { paths, published, start, arenaUrl, pastEvent, copy } = data;
+  const { paths, published, start, arenaUrl, pastEvent: manualPast, copy } = data;
   const c = copy[locale];
   const s = c.sections;
+  const pastEvent = resolveEventPast(start, manualPast);
+  const headlines = displayHeadlines(
+    { eyebrow: c.eyebrow, title: c.title, description: c.description, h1: c.h1, lead: c.lead },
+    locale,
+    start,
+    manualPast,
+  );
   return (
     <PageShell locale={locale} altLangHref={c.other.href}>
       <JsonLd
@@ -39,8 +48,11 @@ export function RmBarcaBasketArticle({
           inLanguage: locale,
         })}
       />
-      <PageHero eyebrow={c.eyebrow} title={c.h1} lead={c.lead} />
-      {pastEvent ? <PastEventNotice locale={locale} /> : null}
+      <div data-oc-event-start={start} data-oc-event-past={pastEvent ? "1" : "0"}>
+        <div data-oc-past-notice="" {...(!pastEvent ? { hidden: true } : {})}>
+          <PastEventNotice locale={locale} />
+        </div>
+        <EventPastHero live={headlines.live} past={headlines.past} isPast={pastEvent} />
       <p className="mb-8">
         <DirectionsButton locale={locale} />
       </p>
@@ -103,6 +115,7 @@ export function RmBarcaBasketArticle({
         </p>
       </Section>
       <HowToGetHere locale={locale} />
+      </div>
     </PageShell>
   );
 }

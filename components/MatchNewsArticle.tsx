@@ -6,7 +6,9 @@ import { Saturday28NovOpeningNotice } from "@/components/Saturday28NovOpeningNot
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { PageShell } from "@/components/PageShell";
 import { PastEventNotice } from "@/components/PastEventNotice";
-import { PageHero, Section } from "@/components/Prose";
+import { EventPastHero } from "@/components/EventPastHero";
+import { Section } from "@/components/Prose";
+import { displayHeadlines, resolveEventPast } from "@/lib/event-past";
 import { absoluteUrl } from "@/lib/seo";
 import { ADDRESS, MAPS_URL, SITE_NAME } from "@/lib/venue";
 import { DateBound } from "@/components/DateBound";
@@ -100,7 +102,7 @@ const PUB = {
   },
 };
 
-function jsonLd(d: MatchArticleData, l: MatchLocale) {
+function jsonLd(d: MatchArticleData, l: MatchLocale, pastEvent: boolean) {
   const url = absoluteUrl(d.paths[l]);
   const c = d.copy[l];
   const org = { "@type": "Organization", name: SITE_NAME, url: "https://oconnellsmadrid.es/" };
@@ -117,7 +119,7 @@ function jsonLd(d: MatchArticleData, l: MatchLocale) {
     author: org,
     publisher: org,
   };
-  if (d.pastEvent) {
+  if (pastEvent) {
     return { "@context": "https://schema.org", "@graph": [article] };
   }
   if (d.culturalEvent) {
@@ -198,9 +200,17 @@ function MatchMeetingFoldBlock({
 export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; locale: MatchLocale }) {
   const c = data.copy[locale];
   const fold = data.meetingFold?.[locale];
+  const pastEvent = resolveEventPast(data.startDate, data.pastEvent);
+  const headlines = displayHeadlines(
+    { eyebrow: c.eyebrow, title: c.title, description: c.description, h1: c.h1, lead: c.lead },
+    locale,
+    data.startDate,
+    data.pastEvent,
+  );
+  const showEventClock = Boolean(data.startDate);
   return (
     <PageShell locale={locale} altLangHref={c.other.href}>
-      <JsonLd data={jsonLd(data, locale)} />
+      <JsonLd data={jsonLd(data, locale, pastEvent)} />
       {data.upcomingNotice ? (
         <div data-date-bound-wrap="">
           <DateBound throughYmd={data.upcomingNotice.throughYmd}>
@@ -215,7 +225,34 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
           </DateBound>
         </div>
       ) : null}
-      <PageHero eyebrow={c.eyebrow} title={c.h1} lead={c.lead} />
+      <div
+        {...(showEventClock
+          ? {
+              "data-oc-event-start": data.startDate,
+              "data-oc-event-past": pastEvent ? "1" : "0",
+            }
+          : {})}
+      >
+        {showEventClock ? (
+          <div data-oc-past-notice="" {...(!pastEvent ? { hidden: true } : {})}>
+            <PastEventNotice locale={locale} />
+          </div>
+        ) : pastEvent ? (
+          <PastEventNotice locale={locale} />
+        ) : null}
+        {showEventClock ? (
+          <EventPastHero live={headlines.live} past={headlines.past} isPast={pastEvent} />
+        ) : (
+          <header className="mb-8 max-w-3xl">
+            {c.eyebrow ? (
+              <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-gold">{c.eyebrow}</p>
+            ) : null}
+            <h1 className="font-serif text-2xl font-bold leading-snug text-cream sm:text-3xl lg:text-4xl">{c.h1}</h1>
+            {c.lead ? (
+              <p className="mt-3 text-sm leading-relaxed text-cream-muted sm:mt-4 sm:text-base lg:text-lg">{c.lead}</p>
+            ) : null}
+          </header>
+        )}
       {data.videoFlyer ? (
         <div className="mx-auto mb-8 w-full max-w-2xl" data-article-videoflyer="">
           <NflBearsPackersVideoFlyer locale={locale} />
@@ -265,7 +302,6 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
           {s.note ? <p className="text-sm text-cream-muted">{s.note}</p> : null}
         </Section>
       ))}
-      {data.pastEvent ? <PastEventNotice locale={locale} /> : null}
       {c.whatsOnNext ? (
         <Section title={c.whatsOnNext.title}>
           {c.whatsOnNext.paras.map((p) => (
@@ -302,6 +338,7 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
           ))}
         </ul>
       </Section>
+      </div>
     </PageShell>
   );
 }

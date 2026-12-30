@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist_Mono, Libre_Baskerville, Source_Sans_3 } from "next/font/google";
 import { AgendaClock } from "@/components/AgendaClock";
 import { DateBoundClock } from "@/components/DateBound";
+import { EventPastClock } from "@/components/EventPastClock";
 import { Analytics } from "@/components/Analytics";
 import { TrackClicks } from "@/components/TrackClicks";
 import {
@@ -60,6 +61,7 @@ export default function RootLayout({
         <TrackClicks />
         {children}
         <DateBoundClock />
+        <EventPastClock />
         <AgendaClock />
       </body>
     </html>

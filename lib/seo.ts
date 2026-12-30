@@ -1,5 +1,6 @@
 import { SEO_SHORT } from "@/lib/seo-short";
 import type { Metadata } from "next";
+import { isEventPast, pastEventMetaTitle, type EventPastLocale } from "./event-past";
 import { isPlayedMatchPage, MATCH_PAGE_LAST_KICKOFF } from "./match-pages";
 import {
   getSiteUrl,
@@ -93,7 +94,13 @@ export function buildMetadata({
   const canonical = absoluteUrl(canonicalPath ?? path);
   const o = SEO_SHORT[path];
   if (o?.description) description = o.description;
-  const base = o?.title ?? title;
+  const localeForPast: EventPastLocale =
+    path.startsWith("/es") || path === "/es" ? "es" : "en";
+  const kickoff = MATCH_PAGE_LAST_KICKOFF[path];
+  let base = o?.title ?? title;
+  if (kickoff && isEventPast(kickoff)) {
+    base = pastEventMetaTitle(base, localeForPast);
+  }
   const long = `${base} | ${SITE_NAME} Madrid`;
   const fullTitle = base.includes(SITE_NAME)
     ? base

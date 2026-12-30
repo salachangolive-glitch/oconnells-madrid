@@ -159,6 +159,9 @@ export const MATCH_PAGE_LAST_KICKOFF: Record<string, string> = Object.fromEntrie
   // Finals weekend: last match is the final, Sun 29 Nov 17:40.
   ...pair("/news/nations-championship-finals-twickenham-sol", "/es/noticias/nations-championship-finals-fin-de-semana-sol", "2026-11-29T17:40:00+01:00"),
   // Own-layout /news match pages (EN only) — kickoff from page metadata/comments.
+  ...pair("/news/bryan-adams-madrid-gig-night-sol", null, "2026-11-10T20:30:00+01:00"),
+  ...pair("/news/tokio-hotel-madrid-gig-night-sol", null, "2026-11-23T20:00:00+01:00"),
+  ...pair("/news/duran-duran-madrid-gig-night-sol", null, "2026-11-06T21:00:00+01:00"),
   ...pair("/news/atletico-barcelona-sunday-night-sol", null, "2026-11-08T21:00:00+01:00"),
   ...pair("/news/england-croatia-thursday-night-sol", null, "2026-11-12T20:45:00+01:00"),
   ...pair("/news/serbia-germany-friday-night-sol", null, "2026-11-13T20:45:00+01:00"),

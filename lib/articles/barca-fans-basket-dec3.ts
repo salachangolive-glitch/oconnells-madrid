@@ -18,7 +18,6 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
   start: "2026-12-03T20:45:00+01:00",
   arenaUrl:
     "https://www.movistararena.es/programacion/evento/real-madrid-vs-fc-barcelona-jornada-15-euroliga-26-27/3-12-2026/20:45",
-  pastEvent: true,
   copy: {
     es: {
       title: "Afición del Barça en Madrid, 3 dic: evento pasado · Sol",
