@@ -361,6 +361,10 @@ export default function WhatsOnPage() {
             NFL Sunday 3 January for Americans in Madrid
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-sunday-for-football-fans-sol" className="text-gold underline">
+            NFL Week 17 for football fans: Sunday 3 January
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-gold underline">
             NFL Sun 3 Jan: guide for friends supporting different teams
           </Link>
@@ -505,6 +509,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, Saturday 2 January 2027:</strong> Real Madrid v Laguna Tenerife at 21:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00, before and after the game — live on our screens.{" "}
+          <Link href="/news/real-madrid-laguna-tenerife-watch-tactics-quarter-by-quarter-sol" className="text-gold underline">
+            Real Madrid v Laguna Tenerife: the tactics to watch for
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol" className="text-gold underline">
             Discover Liga Endesa: Real Madrid v Laguna Tenerife
           </Link>
@@ -551,6 +559,10 @@ export default function WhatsOnPage() {
             Skipping the Three Kings parade? An evening near Sol on 5 January
           </Link>
           {" · "}
+          <Link href="/news/three-kings-madrid-2027-traditions-adult-visitors-sol" className="text-gold underline">
+            Three Kings 2027: the traditions behind the parade
+          </Link>
+          {" · "}
           <Link href="/news/three-kings-parade-madrid-2027-after-parade-sol" className="text-gold underline">
             Three Kings parade, Tue 5 Jan: meet near Sol afterwards
           </Link>
@@ -560,6 +572,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 14 January 2027:</strong> Real Madrid v Anadolu Efes at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/anadolu-efes-travelling-fans-madrid-trip-checklist-sol" className="text-gold underline">
+            Travelling from Türkiye for Real Madrid v Anadolu Efes: trip checklist
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-anadolu-efes-turkish-residents-students-sol" className="text-gold underline">
             Turkish fans living in Madrid: Real Madrid v Anadolu Efes, Thu 14 Jan
           </Link>

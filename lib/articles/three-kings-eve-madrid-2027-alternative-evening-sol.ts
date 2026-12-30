@@ -60,6 +60,7 @@ export const THREE_KINGS_EVE_MADRID_2027_ALTERNATIVE_EVENING_SOL: MatchArticleDa
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/three-kings-madrid-2027-traditions-adult-visitors-sol", label: "Three Kings 2027: the traditions behind the parade" },
         {
           "href": "/news/three-kings-parade-madrid-2027-after-parade-sol",
           "label": "Madrid Three Kings parade 2027: after the parade"
@@ -121,6 +122,7 @@ export const THREE_KINGS_EVE_MADRID_2027_ALTERNATIVE_EVENING_SOL: MatchArticleDa
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/cabalgata-reyes-madrid-2027-tradiciones-visitantes-sol", label: "Reyes 2027: las tradiciones que hay detrás de la cabalgata" },
         {
           "href": "/es/noticias/cabalgata-reyes-madrid-2027-despues-sol",
           "label": "Cabalgata de Reyes de Madrid 2027: después del desfile"

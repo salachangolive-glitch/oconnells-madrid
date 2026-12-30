@@ -66,6 +66,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_DISCOVER_LIGA_ENDESA_SOL: MatchArticleD
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-laguna-tenerife-watch-tactics-quarter-by-quarter-sol", label: "Real Madrid v Laguna Tenerife: the tactics to watch for" },
         {
           "href": "/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol",
           "label": "Real Madrid v Laguna Tenerife: fans' meeting point"
@@ -142,6 +143,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_DISCOVER_LIGA_ENDESA_SOL: MatchArticleD
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-tactica-cuarto-a-cuarto-sol", label: "Real Madrid–Laguna Tenerife: la táctica en la que fijarse" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol",
           "label": "Real Madrid–Laguna Tenerife: punto de encuentro"

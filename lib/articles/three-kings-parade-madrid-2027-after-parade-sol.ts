@@ -61,6 +61,7 @@ export const THREE_KINGS_PARADE_MADRID_2027_AFTER_PARADE_SOL: MatchArticleData =
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/three-kings-madrid-2027-traditions-adult-visitors-sol", label: "Three Kings 2027: the traditions behind the parade" },
         { href: "/news/three-kings-eve-madrid-2027-alternative-evening-sol", label: "Skipping the Three Kings parade? An evening near Sol on 5 January" },
         {
           "href": "/news/christmas-lights-plans-near-sol",
@@ -128,6 +129,7 @@ export const THREE_KINGS_PARADE_MADRID_2027_AFTER_PARADE_SOL: MatchArticleData =
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/cabalgata-reyes-madrid-2027-tradiciones-visitantes-sol", label: "Reyes 2027: las tradiciones que hay detrás de la cabalgata" },
         { href: "/es/noticias/noche-de-reyes-madrid-2027-plan-alternativo-sol", label: "¿No vas a la Cabalgata? Una noche junto a Sol el 5 de enero" },
         {
           "href": "/es/noticias/planes-luces-navidad-junto-sol",

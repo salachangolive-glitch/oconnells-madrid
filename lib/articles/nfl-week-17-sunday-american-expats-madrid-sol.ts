@@ -59,6 +59,7 @@ export const NFL_WEEK_17_SUNDAY_AMERICAN_EXPATS_MADRID_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/nfl-week-17-sunday-for-football-fans-sol", label: "NFL Week 17 for football fans: Sunday 3 January" },
         {
           "href": "/news/nfl-week-17-new-year-sunday-sol",
           "label": "NFL Week 17: Sunday 3 January overview"
@@ -132,6 +133,7 @@ export const NFL_WEEK_17_SUNDAY_AMERICAN_EXPATS_MADRID_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/nfl-semana-17-domingo-para-aficionados-al-futbol-sol", label: "NFL semana 17 para aficionados al fútbol: domingo 3 de enero" },
         {
           "href": "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol",
           "label": "NFL semana 17: resumen del domingo 3 de enero"

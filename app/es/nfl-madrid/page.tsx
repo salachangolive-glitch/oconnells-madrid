@@ -248,6 +248,10 @@ export default function NflMadridPageEs() {
               NFL del domingo 3 de enero para estadounidenses en Madrid
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-17-domingo-para-aficionados-al-futbol-sol" className="text-cream underline">
+              NFL semana 17 para aficionados al fútbol: domingo 3 de enero
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-cream underline">
               NFL dom 3 ene: guía para amigos de distintos equipos
             </Link>

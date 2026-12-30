@@ -361,6 +361,10 @@ export default function EsWhatsOnPage() {
             NFL del domingo 3 de enero para estadounidenses en Madrid
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-domingo-para-aficionados-al-futbol-sol" className="text-gold underline">
+            NFL semana 17 para aficionados al fútbol: domingo 3 de enero
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-gold underline">
             NFL dom 3 ene: guía para amigos de distintos equipos
           </Link>
@@ -505,6 +509,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-02">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa ACB, sábado 2 de enero de 2027:</strong> Real Madrid–Laguna Tenerife a las 21:00 (Movistar Arena). Punto de encuentro junto a Sol desde las 16:00, antes y después del partido — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-tactica-cuarto-a-cuarto-sol" className="text-gold underline">
+            Real Madrid–Laguna Tenerife: la táctica en la que fijarse
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol" className="text-gold underline">
             Descubre la Liga Endesa: Real Madrid–Laguna Tenerife
           </Link>
@@ -551,6 +559,10 @@ export default function EsWhatsOnPage() {
             ¿No vas a la Cabalgata? Una noche junto a Sol el 5 de enero
           </Link>
           {" · "}
+          <Link href="/es/noticias/cabalgata-reyes-madrid-2027-tradiciones-visitantes-sol" className="text-gold underline">
+            Reyes 2027: las tradiciones que hay detrás de la cabalgata
+          </Link>
+          {" · "}
           <Link href="/es/noticias/cabalgata-reyes-madrid-2027-despues-sol" className="text-gold underline">
             Cabalgata de Reyes, mar 5 ene: quedad después junto a Sol
           </Link>
@@ -560,6 +572,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-14">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 14 de enero de 2027:</strong> Real Madrid–Anadolu Efes a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/aficion-anadolu-efes-viaje-madrid-preparativos-sol" className="text-gold underline">
+            De viaje desde Turquía para el Real Madrid–Anadolu Efes: preparativos
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol" className="text-gold underline">
             Aficionados turcos en Madrid: Real Madrid–Anadolu Efes, jue 14 ene
           </Link>

@@ -73,10 +73,10 @@ export const RM_ANADOLU_EFES_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/anadolu-efes-travelling-fans-madrid-trip-checklist-sol", label: "Travelling from Türkiye for Real Madrid v Anadolu Efes: trip checklist" },
         { href: "/news/real-madrid-anadolu-efes-turkish-residents-students-sol", label: "Turkish fans living in Madrid: Real Madrid v Anadolu Efes, Thu 14 Jan" },
         { href: "/news/real-madrid-anadolu-efes-sol-to-arena-metro", label: "Sol to Movistar Arena by Metro line 2 (Thu 14 Jan)" },
         { href: "/news/real-madrid-olympiacos-fans-meeting-point-sol", label: "Olympiacos fans in Madrid: meeting point near Sol (Thu 7 Jan)" },
-        { href: "/news/real-madrid-dubai-basketball-fans-meeting-point-sol", label: "Real Madrid v Dubai: fans' meeting point near Sol" },
         { href: "/whats-on", label: "What's On" },
         { href: "/watch-football-madrid", label: "Watch sport in Sol" },
         { href: "/sports-bar-sol", label: "Sports bar near Sol" },
@@ -139,10 +139,10 @@ export const RM_ANADOLU_EFES_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/aficion-anadolu-efes-viaje-madrid-preparativos-sol", label: "De viaje desde Turquía para el Real Madrid–Anadolu Efes: preparativos" },
         { href: "/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol", label: "Aficionados turcos en Madrid: Real Madrid–Anadolu Efes, jue 14 ene" },
         { href: "/es/noticias/real-madrid-anadolu-efes-metro-sol-arena", label: "De Sol al Movistar Arena en Metro línea 2 (jue 14 ene)" },
         { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Afición del Olympiacos en Madrid: punto de encuentro en Sol (jue 7 ene)" },
-        { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Real Madrid–Dubai: punto de encuentro en Sol" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/watch-football-madrid", label: "Ver deporte en Sol" },
         { href: "/es/sports-bar-sol", label: "Bar deportivo junto a Sol" },

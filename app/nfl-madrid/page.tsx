@@ -247,6 +247,10 @@ export default function NflMadridPage() {
               NFL Sunday 3 January for Americans in Madrid
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-sunday-for-football-fans-sol" className="text-cream underline">
+              NFL Week 17 for football fans: Sunday 3 January
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-cream underline">
               NFL Sun 3 Jan: guide for friends supporting different teams
             </Link>
