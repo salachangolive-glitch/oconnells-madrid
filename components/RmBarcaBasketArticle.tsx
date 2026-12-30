@@ -3,6 +3,7 @@ import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { InteriorPhoto } from "@/components/InteriorPhoto";
 import { JsonLd } from "@/components/JsonLd";
 import { PageShell } from "@/components/PageShell";
+import { PastEventNotice } from "@/components/PastEventNotice";
 import { PageHero, Section } from "@/components/Prose";
 import { RM_BARCA_BASKET_DEC3 } from "@/lib/articles/real-madrid-barcelona-basket-dec3";
 import type { RmBarcaBasketData } from "@/lib/articles/rm-barca-basket-types";
@@ -17,7 +18,7 @@ export function RmBarcaBasketArticle({
   locale: "es" | "en";
   data?: RmBarcaBasketData;
 }) {
-  const { paths, published, start, arenaUrl, copy } = data;
+  const { paths, published, start, arenaUrl, pastEvent, copy } = data;
   const c = copy[locale];
   const s = c.sections;
   return (
@@ -39,6 +40,7 @@ export function RmBarcaBasketArticle({
         })}
       />
       <PageHero eyebrow={c.eyebrow} title={c.h1} lead={c.lead} />
+      {pastEvent ? <PastEventNotice locale={locale} /> : null}
       <p className="mb-8">
         <DirectionsButton locale={locale} />
       </p>

@@ -113,8 +113,8 @@ export const REAL_MADRID_OLYMPIACOS_WATCH_LIVE_SOL_WITHOUT_TICKET: MatchArticleD
       links: [
         { href: "/es/noticias/real-madrid-olympiacos-grupo-dividido-aficion-griega-sol", label: "Afición del Olympiacos con y sin entrada: un plan para todo el grupo" },
         { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Punto de encuentro junto a Sol: Real Madrid–Olympiacos (jue 7 ene)" },
-        { href: "/es/noticias/real-madrid-olympiacos-previa-sol-jueves", label: "Previa en Sol el jueves 7 de enero" },
-        { href: "/es/noticias/real-madrid-olympiacos-metro-sol-arena", label: "Metro línea 2 de Sol al Movistar Arena (Goya)" },
+        { href: "/es/noticias/real-madrid-olympiacos-previa-jueves-sol", label: "Previa en Sol el jueves 7 de enero" },
+        { href: "/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro", label: "Metro línea 2 de Sol al Movistar Arena (Goya)" },
         { href: "/es/noticias/real-madrid-olympiacos-despues-del-partido-sol", label: "Después del partido: vuelta a Sol desde el Movistar Arena (hasta las 03:00)" },
         { href: "/es/whats-on", label: "Agenda" },
       ],

@@ -139,7 +139,7 @@ export const NFL_WEEK_17_SATURDAY_NIGHT_FULL_SCHEDULE_SOL: MatchArticleData = {
         { href: "/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol", label: "¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol" },
         { href: "/es/noticias/nfl-semana-17-eagles-49ers-domingo-noche-sol", label: "Domingo 3 ene noche: Eagles–49ers 22:25 y Broncos–Patriots 02:20" },
         { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Domingo 3 ene franja de las 19:00 junto a Sol" },
-        { href: "/es/noticias/nfl-semana-17-lions-bears-tarde-sol", label: "Domingo 3 ene franja nocturna: Lions–Bears y Raiders–Cardinals" },
+        { href: "/es/noticias/nfl-semana-17-lions-bears-noche-sol", label: "Domingo 3 ene franja nocturna: Lions–Bears y Raiders–Cardinals" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "Resumen NFL semana 17 domingo de Año Nuevo en Sol" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid" },
         { href: "/es/whats-on", label: "Agenda" },

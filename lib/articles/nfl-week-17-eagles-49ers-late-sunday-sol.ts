@@ -115,7 +115,7 @@ export const NFL_WEEK17_EAGLES_49ERS_LATE_SUNDAY_SOL: MatchArticleData = {
         { href: "/es/noticias/nfl-semana-17-sabado-guia-principiantes-sol", label: "¿Nuevo en la NFL? Guía para principiantes del sábado 2 ene junto a Sol" },
         { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene" },
         { href: "/es/noticias/nfl-semana-17-domingo-ano-nuevo-sol", label: "NFL semana 17: domingo 3 de enero junto a Sol" },
-        { href: "/es/noticias/nfl-semana-17-partidos-19h-domingo-sol", label: "Primera franja 19:00: partidos del domingo 3 ene" },
+        { href: "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol", label: "Primera franja 19:00: partidos del domingo 3 ene" },
         { href: "/es/nfl-madrid", label: "NFL en Madrid junto a Sol" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación" },

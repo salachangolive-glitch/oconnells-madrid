@@ -127,7 +127,7 @@ export const RM_DUBAI_THREE_DAYS_CHECKLIST: MatchArticleData = {
         { href: "/es/noticias/real-madrid-dubai-ver-solo-martes-sol", label: "¿Vienes por tu cuenta? Guía del Real Madrid–Dubai (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-baloncesto-punto-encuentro-sol", label: "Real Madrid–Dubai: punto de encuentro junto a Sol" },
         { href: "/es/noticias/real-madrid-dubai-aficionados-visitantes-sol", label: "Guía para afición visitante de Dubai Basketball" },
-        { href: "/es/noticias/real-madrid-dubai-previa-hora-llegar-sol", label: "Previa y a qué hora llegar (mar 29 dic)" },
+        { href: "/es/noticias/real-madrid-dubai-previa-hora-llegada-sol", label: "Previa y a qué hora llegar (mar 29 dic)" },
         { href: "/es/noticias/real-madrid-dubai-ver-sin-entrada-sol", label: "Ver el partido en directo junto a Sol sin entrada" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Ubicación" },

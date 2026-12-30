@@ -23,30 +23,31 @@ export const RM_BARCA_TONIGHT_DEC3: RmBarcaBasketData = {
   start: "2026-12-03T20:45:00+01:00",
   arenaUrl:
     "https://www.movistararena.es/programacion/evento/real-madrid-vs-fc-barcelona-jornada-15-euroliga-26-27/3-12-2026/20:45",
+  pastEvent: true,
   copy: {
     es: {
-      title: "Real Madrid–Barça hoy a las 20:45: horarios de la noche junto a Sol",
+      title: "Real Madrid–Barça 3 dic 20:45: evento pasado · horarios junto a Sol",
       description:
-        "Hoy jueves 3 de diciembre, Real Madrid–FC Barcelona de Euroliga a las 20:45 en el Movistar Arena. Horarios de la noche y punto de encuentro en O'Connell St, a menos de un minuto de Sol, de 18:00 a 03:00.",
-      eyebrow: "Hoy · Euroliga · jornada 15 · jueves 3 de diciembre de 2026 · 20:45",
-      h1: "Real Madrid–Barça hoy: a qué hora llegar y qué hacer después del partido",
+        "El Real Madrid–FC Barcelona de Euroliga del jueves 3 de diciembre de 2026 (20:45, Movistar Arena) ya se jugó. Archivo de los horarios de la noche en O'Connell St junto a Sol. Consulta la Agenda para lo próximo.",
+      eyebrow: "Evento pasado · Euroliga · jornada 15 · jueves 3 de diciembre de 2026 · 20:45",
+      h1: "Real Madrid–Barça del 3 de diciembre: horarios de la noche junto a Sol",
       lead:
-        "Hoy es el día: Real Madrid y FC Barcelona juegan esta noche a las 20:45 en el Movistar Arena. Aquí tienes los horarios de la tarde, de las 18:00 a las 03:00, para organizarte con tu gente desde O'Connell St, pub irlandés en Espoz y Mina 7, a menos de un minuto de la Puerta del Sol.",
+        "El jueves 3 de diciembre de 2026 el Clásico de baloncesto empezó a las 20:45 en el Movistar Arena. Esta página recoge los horarios de la tarde-noche, de las 18:00 a las 03:00, tal como organizaba el grupo en O'Connell St, Espoz y Mina 7, a menos de un minuto de la Puerta del Sol.",
       sportsEventName: "Real Madrid–FC Barcelona (Euroliga)",
       dir: "Cómo llegar",
       sections: {
         game: {
-          title: "El partido de esta noche",
+          title: "El partido",
           bullets: [
             "Real Madrid–FC Barcelona, Euroliga, jornada 15",
-            "Hoy, jueves 3 de diciembre de 2026, 20:45 (hora de Madrid)",
+            "Jueves 3 de diciembre de 2026, 20:45 (hora de Madrid)",
             "Movistar Arena, Avenida de Felipe II, Madrid · apertura de puertas 19:45 según el pabellón",
           ],
-          note: "Fecha, hora y apertura según la Euroliga (partido E2026 / 145) y la web del Movistar Arena. Si algo cambia a última hora, manda lo que publiquen ellos.",
+          note: "Fecha, hora y apertura según la Euroliga (partido E2026 / 145) y la web del Movistar Arena.",
           arenaLabel: "Página del evento en el Movistar Arena",
         },
         plan: {
-          title: "Hoy, hora a hora",
+          title: "Horario de la tarde-noche",
           bullets: [
             "18:00 — abrimos. Punto de encuentro en Espoz y Mina 7: quien llegue antes espera dentro.",
             "19:45 — el Movistar Arena abre puertas. Si tienes entrada, sal desde Sol con margen: Metro línea 2 hasta Goya, directo y sin transbordo.",
@@ -58,15 +59,15 @@ export const RM_BARCA_TONIGHT_DEC3: RmBarcaBasketData = {
         noTicket: {
           title: "Sin entrada: llega pronto",
           paras: [
-            "El Clásico de esta noche sale en directo en nuestras pantallas, con cerveza de grifo y ambiente de pub irlandés. Madridistas y culés, todos bienvenidos.",
-            "No hay reservas: se entra por orden de llegada. En una noche de Clásico, cuanto antes llegues después de las 18:00, más fácil será quedarte con tu grupo junto.",
+            "Esa noche el Clásico salió en directo en nuestras pantallas, con cerveza de grifo y ambiente de pub irlandés. Madridistas y culés, todos bienvenidos.",
+            "No hay reservas: se entra por orden de llegada. En una noche de Clásico conviene llegar con tiempo después de las 18:00.",
           ],
         },
         after: {
           title: "Después del partido",
           paras: [
             "Si vuelves del Movistar Arena, la línea 2 te deja en Sol sin transbordo. Sal a la Puerta del Sol, entra por Espoz y Mina y en menos de un minuto estás en la puerta.",
-            "Esta noche cerramos a las 03:00, como todos los jueves: hay tiempo de sobra para el análisis del partido.",
+            "Ese jueves cerramos a las 03:00, como todos los jueves: había tiempo de sobra para el análisis del partido.",
           ],
         },
       },
@@ -82,28 +83,28 @@ export const RM_BARCA_TONIGHT_DEC3: RmBarcaBasketData = {
       alt: "Barra de O'Connell St, pub irlandés junto a la Puerta del Sol, la noche del Clásico de baloncesto",
     },
     en: {
-      title: "Real Madrid v Barça tonight 20:45: your evening timeline near Sol",
+      title: "Real Madrid v Barça 3 Dec 20:45: past event · evening timeline near Sol",
       description:
-        "Tonight, Thursday 3 December: Real Madrid v FC Barcelona, EuroLeague, 20:45 at the Movistar Arena. Evening timeline and meeting point at O'Connell St, less than a minute from Sol, 18:00–03:00.",
-      eyebrow: "Tonight · EuroLeague · round 15 · Thursday 3 December 2026 · 20:45",
-      h1: "Real Madrid v Barça tonight: when to arrive and what to do after the game",
+        "Real Madrid v FC Barcelona, EuroLeague, Thursday 3 December 2026, 20:45, Movistar Arena, has taken place. Archive of the evening timeline at O'Connell St near Sol. See What's On for what's next.",
+      eyebrow: "Past event · EuroLeague · round 15 · Thursday 3 December 2026 · 20:45",
+      h1: "Real Madrid v Barça on 3 December: evening timeline near Sol",
       lead:
-        "It's game day: Real Madrid and FC Barcelona meet tonight at 20:45 at the Movistar Arena. Here is the evening timeline, from 18:00 to 03:00, to plan your night from O'Connell St, an Irish pub at Espoz y Mina 7, less than a minute from Puerta del Sol.",
+        "On Thursday 3 December 2026 basketball's El Clásico tipped off at 20:45 at the Movistar Arena. This page records the evening timeline from 18:00 to 03:00 as groups planned it from O'Connell St at Espoz y Mina 7, less than a minute from Puerta del Sol.",
       sportsEventName: "Real Madrid v FC Barcelona (EuroLeague)",
       dir: "Get directions",
       sections: {
         game: {
-          title: "Tonight's game",
+          title: "The game",
           bullets: [
             "Real Madrid v FC Barcelona, EuroLeague, round 15",
-            "Tonight, Thursday 3 December 2026, 20:45 Madrid time",
+            "Thursday 3 December 2026, 20:45 Madrid time",
             "Movistar Arena, Avenida de Felipe II, Madrid · arena doors 19:45 as listed by the venue",
           ],
-          note: "Date, tip-off and doors as listed by the EuroLeague (game E2026 / 145) and the Movistar Arena website. If anything changes late, their listing takes priority.",
+          note: "Date, tip-off and doors as listed by the EuroLeague (game E2026 / 145) and the Movistar Arena website.",
           arenaLabel: "Movistar Arena event page",
         },
         plan: {
-          title: "Tonight, hour by hour",
+          title: "Evening timeline",
           bullets: [
             "18:00 — we open. Meeting point at Espoz y Mina 7: whoever arrives first waits inside.",
             "19:45 — Movistar Arena doors open. Got a ticket? Leave Sol with margin: Metro line 2 to Goya, direct with no change.",
@@ -115,15 +116,15 @@ export const RM_BARCA_TONIGHT_DEC3: RmBarcaBasketData = {
         noTicket: {
           title: "No ticket: arrive early",
           paras: [
-            "Tonight's Clásico is live on our screens, with beer on tap and a proper Irish pub atmosphere. Real Madrid and Barça fans all welcome.",
-            "There are no reservations: first come, first served. On a Clásico night, the earlier you arrive after 18:00, the easier it is to keep your group together.",
+            "That night the Clásico was live on our screens, with beer on tap and a proper Irish pub atmosphere. Real Madrid and Barça fans all welcome.",
+            "There are no reservations: first come, first served. On a Clásico night it pays to arrive soon after 18:00.",
           ],
         },
         after: {
           title: "After the game",
           paras: [
             "Coming back from the Movistar Arena? Line 2 takes you to Sol with no change. Walk out onto Puerta del Sol, into Espoz y Mina, and you're at our door in less than a minute.",
-            "Tonight we close at 03:00, like every Thursday: plenty of time for the post-game debate.",
+            "That Thursday we closed at 03:00: plenty of time for the post-game debate.",
           ],
         },
       },

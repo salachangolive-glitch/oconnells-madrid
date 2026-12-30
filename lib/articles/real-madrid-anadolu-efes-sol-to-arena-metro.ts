@@ -124,7 +124,7 @@ export const RM_ANADOLU_EFES_SOL_TO_ARENA_METRO: MatchArticleData = {
       links: [
         { href: "/es/noticias/real-madrid-anadolu-efes-turcos-residentes-estudiantes-sol", label: "Aficionados turcos en Madrid: Real Madrid–Anadolu Efes, jue 14 ene" },
         { href: "/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol", label: "Afición del Anadolu Efes en Madrid: punto de encuentro en Sol (jue 14 ene)" },
-        { href: "/es/noticias/real-madrid-olympiacos-metro-sol-arena", label: "De Sol al Movistar Arena en Metro: Real Madrid–Olympiacos (jue 7 ene)" },
+        { href: "/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro", label: "De Sol al Movistar Arena en Metro: Real Madrid–Olympiacos (jue 7 ene)" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/sports-bar-sol", label: "Bar deportivo junto a Sol" },
         { href: "/es/location", label: "Ubicación" },

@@ -25,5 +25,6 @@ export type RmBarcaBasketData = {
   published: string;
   start: string;
   arenaUrl: string;
+  pastEvent?: boolean;
   copy: { es: RmBarcaBasketCopy; en: RmBarcaBasketCopy };
 };

@@ -18,15 +18,16 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
   start: "2026-12-03T20:45:00+01:00",
   arenaUrl:
     "https://www.movistararena.es/programacion/evento/real-madrid-vs-fc-barcelona-jornada-15-euroliga-26-27/3-12-2026/20:45",
+  pastEvent: true,
   copy: {
     es: {
-      title: "Afición del Barça en Madrid, jue 3 dic: punto de encuentro en Sol",
+      title: "Afición del Barça en Madrid, 3 dic: evento pasado · Sol",
       description:
-        "¿Vienes a Madrid para el Real Madrid–FC Barcelona de Euroliga del jueves 3 de diciembre (20:45, Movistar Arena)? Punto de encuentro en O'Connell St, a menos de un minuto de Sol, de 18:00 a 03:00.",
-      eyebrow: "Euroliga · jornada 15 · jueves 3 de diciembre de 2026 · 20:45 · afición visitante",
-      h1: "Culés en Madrid para el Clásico de baloncesto: vuestro punto de encuentro junto a Sol",
+        "El Real Madrid–FC Barcelona de Euroliga del jueves 3 de diciembre de 2026 (20:45, Movistar Arena) ya se jugó. Archivo del punto de encuentro para culés en O'Connell St junto a Sol. Consulta la Agenda para lo próximo.",
+      eyebrow: "Evento pasado · Euroliga · jornada 15 · jueves 3 de diciembre de 2026 · 20:45 · afición visitante",
+      h1: "Culés en Madrid para el Clásico de baloncesto del 3 de diciembre",
       lead:
-        "Si llegas a Madrid para ver al Barça en el Movistar Arena el jueves 3 de diciembre a las 20:45, necesitas un sitio fácil para reunir al grupo. O'Connell St, pub irlandés en Espoz y Mina 7, está a menos de un minuto de la Puerta del Sol y abre de 18:00 a 03:00: antes y después del partido, aquí tenéis vuestro punto de encuentro.",
+        "El jueves 3 de diciembre de 2026 el Barça jugó en el Movistar Arena a las 20:45. Antes del partido, O'Connell St en Espoz y Mina 7 — a menos de un minuto de la Puerta del Sol — reunía a los grupos de 18:00 a 03:00.",
       sportsEventName: "Real Madrid–FC Barcelona (Euroliga)",
       dir: "Cómo llegar",
       sections: {
@@ -68,7 +69,7 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
       address: "O'Connell St · Calle de Espoz y Mina 7 · junto a la Puerta del Sol, Madrid.",
       links: [
         { href: "/es/noticias/real-madrid-barcelona-baloncesto-jueves-sol", label: "El Clásico de baloncesto: plan de la tarde" },
-        { href: "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol", label: "Hoy: horarios de la noche" },
+        { href: "/es/noticias/real-madrid-barcelona-baloncesto-hoy-horarios-sol", label: "Horarios de la noche del 3 de diciembre" },
         { href: "/es/whats-on", label: "Agenda" },
         { href: "/es/location", label: "Horario y ubicación" },
       ],
@@ -76,13 +77,13 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
       alt: "Barra de O'Connell St, pub irlandés junto a la Puerta del Sol, punto de encuentro antes del partido",
     },
     en: {
-      title: "Barça fans in Madrid, Thu 3 Dec: meeting point near Sol",
+      title: "Barça fans in Madrid, 3 Dec: past event · meeting point near Sol",
       description:
-        "Travelling to Madrid for Real Madrid v FC Barcelona in the EuroLeague on Thursday 3 December (20:45, Movistar Arena)? Meet at O'Connell St, less than a minute from Sol, 18:00–03:00.",
-      eyebrow: "EuroLeague · round 15 · Thursday 3 December 2026 · 20:45 · away fans",
-      h1: "Barça fans in Madrid for basketball's El Clásico: your meeting point near Sol",
+        "Real Madrid v FC Barcelona, EuroLeague, Thursday 3 December 2026, 20:45, Movistar Arena, has taken place. Archive of the fans meeting point at O'Connell St near Sol. See What's On for what's next.",
+      eyebrow: "Past event · EuroLeague · round 15 · Thursday 3 December 2026 · 20:45 · away fans",
+      h1: "Barça fans in Madrid for basketball's El Clásico on 3 December",
       lead:
-        "Coming to Madrid to watch Barça at the Movistar Arena on Thursday 3 December at 20:45? You need one easy place to gather the group. O'Connell St, an Irish pub at Espoz y Mina 7, is less than a minute from Puerta del Sol and open 18:00–03:00: your fans meeting point before and after the game.",
+        "On Thursday 3 December 2026 Barça played at the Movistar Arena at 20:45. Before the game, O'Connell St at Espoz y Mina 7 — less than a minute from Puerta del Sol — gathered visiting groups from 18:00 until 03:00.",
       sportsEventName: "Real Madrid v FC Barcelona (EuroLeague)",
       dir: "Get directions",
       sections: {
@@ -124,7 +125,7 @@ export const RM_BARCA_FANS_DEC3: RmBarcaBasketData = {
       address: "O'Connell St · Calle de Espoz y Mina 7 · near Puerta del Sol, Madrid.",
       links: [
         { href: "/news/real-madrid-barcelona-basketball-thursday-sol", label: "Basketball's El Clásico: your evening plan" },
-        { href: "/news/real-madrid-barcelona-basketball-tonight-timeline-sol", label: "Tonight: evening timeline" },
+        { href: "/news/real-madrid-barcelona-basketball-tonight-timeline-sol", label: "Evening timeline, 3 December" },
         { href: "/whats-on", label: "What's On" },
         { href: "/location", label: "Opening hours and location" },
       ],
