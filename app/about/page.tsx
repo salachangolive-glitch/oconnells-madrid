@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FeaturedMention } from "@/components/FeaturedMention";
 import { InteriorPhoto } from "@/components/InteriorPhoto";
 import { JsonLd } from "@/components/JsonLd";
 import { PageShell } from "@/components/PageShell";
@@ -148,6 +149,7 @@ export default function AboutPage() {
           </Link>
         </p>
       </Section>
+      <FeaturedMention locale="en" />
     </PageShell>
   );
 }

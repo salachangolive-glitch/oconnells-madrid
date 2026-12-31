@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FeaturedMention } from "@/components/FeaturedMention";
 import { DirectionsButton, HowToGetHere } from "@/components/HowToGetHere";
 import { HomeNocheviejaDec31Block } from "@/components/HomeNocheviejaDec31Block";
 import { HomeFuryJoshuaDec11Block } from "@/components/HomeFuryJoshuaDec11Block";
@@ -353,6 +354,7 @@ export default function HomePage() {
           .
         </p>
       </Section>
+      <FeaturedMention locale="en" />
     </PageShell>
   );
 }
