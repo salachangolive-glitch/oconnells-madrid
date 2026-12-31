@@ -109,6 +109,15 @@ export default function EnglishFootballTalkPage() {
           .
         </p>
       </Section>
+      <Section>
+        <p>
+          Visiting Madrid for the football? O&apos;Connell St is an{" "}
+          <Link href="/" className="text-cream underline">
+            Irish pub near Puerta del Sol in central Madrid
+          </Link>
+          where you can meet friends before or after a match.
+        </p>
+      </Section>
     </PageShell>
   );
 }

@@ -37,6 +37,7 @@ export const metadata = buildMetadata({
 export default function HomePage() {
   return (
     <PageShell
+      homeVenueSchema
       locale="en"
       altLangHref="/es"
       cover={
@@ -309,6 +310,17 @@ export default function HomePage() {
                 Google Maps
               </a>
               .
+            </dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-cream">
+              Where can I meet friends at an Irish pub in Madrid?
+            </dt>
+            <dd className="mt-1 text-cream/80">
+              O&apos;Connell St is an Irish bar in Madrid city centre. You will find it at Calle de
+              Espoz y Mina 7, less than a minute from Sol. Visitors, students and
+              groups of friends can meet here to watch live sport; look for the
+              red facade and gold lettering just off Puerta del Sol.
             </dd>
           </div>
         </dl>

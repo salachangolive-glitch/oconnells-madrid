@@ -143,6 +143,15 @@ export function ErasmusOrigin2027Guide({ id }: { id: OriginGuideId }) {
       </Section>
 
       <Section title={g.linksTitle}>
+        {id === "uk-ie" ? (
+          <p>
+            New to the city? Start with{" "}
+            <Link href="/" className="text-gold underline">
+              O&apos;Connell St, an Irish pub in central Madrid
+            </Link>{" "}
+            for photos, opening hours and meeting point details.
+          </p>
+        ) : null}
         <ul className="space-y-1.5">
           {others.map((o) => (
             <li key={o.path}>

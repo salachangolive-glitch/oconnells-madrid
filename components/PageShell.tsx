@@ -1,5 +1,5 @@
 import { ga4Enabled } from "@/lib/analytics";
-import { barOrPubJsonLd } from "@/lib/jsonld";
+import { barOrPubJsonLd, homeVenueJsonLd } from "@/lib/jsonld";
 import { JsonLd } from "./JsonLd";
 import { CookieBanner } from "./CookieBanner";
 import { SiteFooter } from "./SiteFooter";
@@ -14,17 +14,20 @@ export function PageShell({
   locale = "en",
   altLangHref,
   cover,
+  homeVenueSchema = false,
 }: {
   children: React.ReactNode;
   locale?: Locale;
   altLangHref?: string;
+  /** Homes EN/ES: venue schema with areaServed. */
+  homeVenueSchema?: boolean;
   /** Optional full-bleed block under header (Home: photo + CTA band). */
   cover?: React.ReactNode;
 }) {
   return (
     <>
       {/* Site-wide BarOrPub schema, description + hasMenu per page locale */}
-      <JsonLd data={barOrPubJsonLd(locale)} />
+      <JsonLd data={homeVenueSchema ? homeVenueJsonLd(locale) : barOrPubJsonLd(locale)} />
       <SiteHeader locale={locale} altLangHref={altLangHref} />
       {cover}
       <main

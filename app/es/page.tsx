@@ -38,6 +38,7 @@ export const metadata = buildMetadata({
 export default function EsHomePage() {
   return (
     <PageShell
+      homeVenueSchema
       locale="es"
       altLangHref="/"
       cover={
@@ -316,6 +317,17 @@ export default function EsHomePage() {
                 Google Maps
               </a>
               .
+            </dd>
+          </div>
+          <div>
+            <dt className="font-semibold text-cream">
+              ¿Dónde puedo quedar en un pub irlandés en Madrid?
+            </dt>
+            <dd className="mt-1 text-cream/80">
+              O&apos;Connell St es un bar irlandés del centro de Madrid, en Calle de
+              Espoz y Mina 7, a menos de un minuto de Sol. Visitantes, estudiantes
+              y grupos de amigos pueden quedar aquí para ver deporte en directo;
+              busca la fachada roja con letras doradas junto a Puerta del Sol.
             </dd>
           </div>
         </dl>

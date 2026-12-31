@@ -5,6 +5,7 @@ import {
 import {
   ADDRESS,
   FACTS,
+  GBP_CID,
   GBP_GEO,
   GBP_MAPS_CID_URL,
   getSiteUrl,
@@ -202,6 +203,24 @@ export function visitingFansNewsJsonLd(opts: {
 }
 
 /**
+ * Home (/ and /es) only: add the served city and the www CID Maps URL to the
+ * existing site-wide venue entity, without adding a second BarOrPub node.
+ */
+export function homeVenueJsonLd(locale: SchemaLocale = "en") {
+  const venue = barOrPubJsonLd(locale);
+  return {
+    ...venue,
+    areaServed: [
+      { "@type": "City", name: "Madrid" },
+      { "@type": "Place", name: "Puerta del Sol, Madrid" },
+    ],
+    sameAs: [HOME_MAPS_CID_URL],
+  };
+}
+
+const HOME_MAPS_CID_URL = `https://www.google.com/maps?cid=${GBP_CID}`;
+
+/**
  * Home (/ and /es) only: WebSite + Organization. BarOrPub stays in PageShell
  * (same @id /#pub); this graph does not repeat it.
  */
@@ -224,7 +243,7 @@ export function homeBrandJsonLd(): Record<string, unknown> {
         name: SITE_NAME,
         alternateName: [...BRAND_ALTERNATE_NAMES],
         url: `${site}/`,
-        sameAs: [GBP_MAPS_CID_URL],
+        sameAs: [HOME_MAPS_CID_URL],
       },
     ],
   };

@@ -64,6 +64,7 @@ export const ST_PATRICKS_DAY_2027_WEDNESDAY: MatchArticleData = {
       find: "Getting here",
       dir: "Open directions (Google Maps)",
       more: "More",
+      homeLink: {"before": "If you are visiting Madrid at another time of year, you can also meet at this", "href": "/", "label": "Irish bar in Madrid city centre", "after": ", just off Puerta del Sol."},
       links: [
         { href: "/news/six-nations-2027-ireland-madrid-sol", label: "Six Nations 2027: Ireland fixtures near Sol" },
         { href: "/location", label: "Opening hours" },

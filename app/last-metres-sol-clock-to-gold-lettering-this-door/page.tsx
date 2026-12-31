@@ -98,6 +98,14 @@ export default function SolClockToGoldLetteringPage() {
           .
         </p>
       </Section>
+      <Section>
+        <p>
+          Once you spot the red facade, you have reached{" "}
+          <Link href="/" className="text-cream underline">
+            our Irish bar near Sol, Madrid
+          </Link>, less than a minute from Sol. The home page has photos and upcoming matches.
+        </p>
+      </Section>
     </PageShell>
   );
 }

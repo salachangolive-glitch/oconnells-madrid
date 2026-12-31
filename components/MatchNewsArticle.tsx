@@ -29,6 +29,7 @@ export type MatchCopy = {
   lead: string;
   sections: { title: string; paras?: string[]; list?: string[]; note?: string; extra?: { lang: string; text: string } }[];
   links: { href: string; label: string }[];
+  homeLink?: { before: string; href: string; label: string; after: string };
   more: string;
   /** Optional follow-on fixtures after a past (or soon-past) match article. */
   whatsOnNext?: {
@@ -328,6 +329,15 @@ export function MatchNewsArticle({ data, locale }: { data: MatchArticleData; loc
       </Section>
       <HowToGetHere locale={locale} />
       <Section title={c.more}>
+        {c.homeLink ? (
+          <p>
+            {c.homeLink.before}{" "}
+            <Link href={c.homeLink.href} className="text-cream underline">
+              {c.homeLink.label}
+            </Link>
+            {c.homeLink.after}
+          </p>
+        ) : null}
         <ul className="space-y-1">
           {c.links.map((x) => (
             <li key={x.href}>

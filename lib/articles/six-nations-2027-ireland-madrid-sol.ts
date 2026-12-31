@@ -64,6 +64,7 @@ export const SIX_NATIONS_2027_IRELAND_MADRID: MatchArticleData = {
       find: "Getting here",
       dir: "Open directions (Google Maps)",
       more: "More",
+      homeLink: {"before": "See photos and upcoming live sport at O'Connell St, an", "href": "/", "label": "Irish pub in Madrid near Sol", "after": "."},
       links: [
         { href: "/whats-on", label: "What's On — Six Nations fixtures listed" },
         { href: "/location", label: "Opening hours" },
@@ -117,6 +118,7 @@ export const SIX_NATIONS_2027_IRELAND_MADRID: MatchArticleData = {
       find: "Cómo llegar",
       dir: "Cómo llegar (Google Maps)",
       more: "Más",
+      homeLink: {"before": "Consulta fotos, horario y próximos partidos en este", "href": "/es", "label": "pub irlandés en Madrid junto a Sol", "after": "."},
       links: [
         { href: "/es/whats-on", label: "What's On — partidos del Seis Naciones" },
         { href: "/es/location", label: "Horario" },
