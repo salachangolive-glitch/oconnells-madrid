@@ -64,6 +64,7 @@ export const NFL_WEEK_17_SUNDAY_FOR_FOOTBALL_FANS_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/nfl-week-17-watching-solo-weekend-sol", label: "Watching NFL Week 17 on your own? Saturday and Sunday near Sol" },
         {
           "href": "/news/nfl-week-17-early-sunday-games-19h-sol",
           "label": "NFL Week 17: the 19:00 games"
@@ -142,6 +143,7 @@ export const NFL_WEEK_17_SUNDAY_FOR_FOOTBALL_FANS_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/nfl-semana-17-ver-partidos-solo-fin-de-semana-sol", label: "¿Ves solo la semana 17 de la NFL? Sábado y domingo junto a Sol" },
         {
           "href": "/es/noticias/nfl-semana-17-partidos-domingo-19h-sol",
           "label": "NFL semana 17: los partidos de las 19:00"

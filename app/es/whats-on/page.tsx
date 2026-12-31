@@ -365,6 +365,10 @@ export default function EsWhatsOnPage() {
             NFL semana 17 para aficionados al fútbol: domingo 3 de enero
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-ver-partidos-solo-fin-de-semana-sol" className="text-gold underline">
+            ¿Ves solo la semana 17 de la NFL? Sábado y domingo junto a Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-gold underline">
             NFL dom 3 ene: guía para amigos de distintos equipos
           </Link>
@@ -513,6 +517,10 @@ export default function EsWhatsOnPage() {
             Real Madrid–Laguna Tenerife: la táctica en la que fijarse
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-plan-sabado-noche-ano-nuevo-sol" className="text-gold underline">
+            Real Madrid–Laguna Tenerife: a qué hora llegar el sábado 2 de enero
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol" className="text-gold underline">
             Descubre la Liga Endesa: Real Madrid–Laguna Tenerife
           </Link>
@@ -542,12 +550,25 @@ export default function EsWhatsOnPage() {
             Pau, Toulouse y Bordeaux: Champions Cup 9–10 de enero
           </Link>
           {" · "}
+          <Link href="/es/noticias/bordeaux-munster-champions-cup-domingo-entender-rugby-sol" className="text-gold underline">
+            Bordeaux–Munster del domingo: guía para entender el rugby
+          </Link>
+          {" · "}
           <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" className="text-gold underline">
             Champions Cup 8–10 ene: fin de semana de rugby irlandés junto a Sol
           </Link>
           {" · "}
           <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" hrefLang="en" className="text-gold underline">
             Champions Cup (English)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid v FIATC Girona, Liga Endesa R17: Sun 10 Jan 2027 19:00 Madrid, Movistar Arena (Radar 31 Dec 2026; moved from 12:30). */}
+      <DateBound throughYmd="2027-01-10">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Liga Endesa, domingo 10 de enero de 2027:</strong> Real Madrid–FIATC Girona a las 19:00 (Movistar Arena). Punto de encuentro para aficionados junto a Sol desde las 16:00 — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-girona-baloncesto-punto-encuentro-domingo-sol" className="text-gold underline">
+            Real Madrid–Girona: domingo 10 de enero a las 19:00 junto a Sol
           </Link>
         </p>
       </DateBound>
@@ -609,13 +630,20 @@ export default function EsWhatsOnPage() {
       {/* Real Madrid–Maccabi Tel Aviv, Euroliga J24: E2026 partido 236, jue 21 ene 2027 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (api-live.euroleague.net, leído 25 dic 2026). Añadido a lib/fixtures.ts el mismo día. */}
       <DateBound throughYmd="2027-01-21">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">Euroliga, jueves 21 de enero de 2027:</strong> Real Madrid–Maccabi Tel Aviv a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.
+          <strong className="text-cream">Euroliga, jueves 21 de enero de 2027:</strong> Real Madrid–Maccabi Tel Aviv a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-maccabi-tel-aviv-aficion-israeli-punto-encuentro-sol" className="text-gold underline">
+            Afición del Maccabi Tel Aviv: Real Madrid–Maccabi, jueves 21 de enero junto a Sol
+          </Link>
         </p>
       </DateBound>
       {/* Real Madrid–Olympiacos, Euroliga J21: E2026 partido 210, 2027-01-07 20:45 Madrid, fecha y hora confirmadas, Movistar Arena (comprobado 17 dic 2026 10:33). Artículo 17 dic 2026 (T-21), afición visitante del Olympiacos. */}
       <DateBound throughYmd="2027-01-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 7 de enero de 2027:</strong> Real Madrid–Olympiacos a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-olympiacos-descubre-euroliga-primera-vez-sol" className="text-gold underline">
+            Descubre la Euroliga con el Real Madrid–Olympiacos
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" className="text-gold underline">
             Afición del Olympiacos en Madrid: punto de encuentro en Sol
           </Link>

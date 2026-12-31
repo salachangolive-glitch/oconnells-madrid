@@ -66,6 +66,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_DISCOVER_LIGA_ENDESA_SOL: MatchArticleD
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-girona-basketball-sunday-meeting-point-sol", label: "Real Madrid v Girona: Sunday 10 January at 19:00 near Sol" },
         { href: "/news/real-madrid-laguna-tenerife-watch-tactics-quarter-by-quarter-sol", label: "Real Madrid v Laguna Tenerife: the tactics to watch for" },
         {
           "href": "/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol",
@@ -143,6 +144,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_DISCOVER_LIGA_ENDESA_SOL: MatchArticleD
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-girona-baloncesto-punto-encuentro-domingo-sol", label: "Real Madrid–Girona: domingo 10 de enero a las 19:00 junto a Sol" },
         { href: "/es/noticias/real-madrid-laguna-tenerife-tactica-cuarto-a-cuarto-sol", label: "Real Madrid–Laguna Tenerife: la táctica en la que fijarse" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol",

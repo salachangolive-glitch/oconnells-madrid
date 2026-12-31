@@ -251,6 +251,10 @@ export default function NflMadridPage() {
               NFL Week 17 for football fans: Sunday 3 January
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-watching-solo-weekend-sol" className="text-cream underline">
+              Watching NFL Week 17 on your own? Saturday and Sunday near Sol
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-cream underline">
               NFL Sun 3 Jan: guide for friends supporting different teams
             </Link>

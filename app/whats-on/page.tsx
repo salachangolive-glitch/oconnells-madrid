@@ -365,6 +365,10 @@ export default function WhatsOnPage() {
             NFL Week 17 for football fans: Sunday 3 January
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-watching-solo-weekend-sol" className="text-gold underline">
+            Watching NFL Week 17 on your own? Saturday and Sunday near Sol
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-gold underline">
             NFL Sun 3 Jan: guide for friends supporting different teams
           </Link>
@@ -513,6 +517,10 @@ export default function WhatsOnPage() {
             Real Madrid v Laguna Tenerife: the tactics to watch for
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-laguna-tenerife-new-year-saturday-arrival-plan-sol" className="text-gold underline">
+            Real Madrid v Laguna Tenerife: what time to arrive on Saturday 2 January
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol" className="text-gold underline">
             Discover Liga Endesa: Real Madrid v Laguna Tenerife
           </Link>
@@ -542,12 +550,25 @@ export default function WhatsOnPage() {
             Pau, Toulouse and Bordeaux: Champions Cup 9–10 January
           </Link>
           {" · "}
+          <Link href="/news/bordeaux-munster-champions-cup-sunday-rugby-scoring-guide-sol" className="text-gold underline">
+            Bordeaux v Munster on Sunday: a guide to understanding rugby
+          </Link>
+          {" · "}
           <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" className="text-gold underline">
             Champions Cup 8–10 Jan: Irish rugby weekend near Sol
           </Link>
           {" · "}
           <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" hrefLang="es" className="text-gold underline">
             Champions Cup (Español)
+          </Link>
+        </p>
+      </DateBound>
+      {/* Real Madrid v FIATC Girona, Liga Endesa R17: Sun 10 Jan 2027 19:00 Madrid, Movistar Arena (Radar 31 Dec 2026; moved from 12:30). */}
+      <DateBound throughYmd="2027-01-10">
+        <p className="mb-6 text-sm text-cream-muted sm:text-base">
+          <strong className="text-cream">Liga Endesa, Sunday 10 January 2027:</strong> Real Madrid v FIATC Girona at 19:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00 — live on our screens.{" "}
+          <Link href="/news/real-madrid-girona-basketball-sunday-meeting-point-sol" className="text-gold underline">
+            Real Madrid v Girona: Sunday 10 January at 19:00 near Sol
           </Link>
         </p>
       </DateBound>
@@ -609,13 +630,20 @@ export default function WhatsOnPage() {
       {/* Real Madrid v Maccabi Tel Aviv, EuroLeague R24: E2026 game 236, Thu 21 Jan 2027 20:45 Madrid, confirmedDate/confirmedHour true, Movistar Arena (api-live.euroleague.net, read 25 Dec 2026). Added to lib/fixtures.ts the same day. */}
       <DateBound throughYmd="2027-01-21">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
-          <strong className="text-cream">EuroLeague, Thursday 21 January 2027:</strong> Real Madrid v Maccabi Tel Aviv at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.
+          <strong className="text-cream">EuroLeague, Thursday 21 January 2027:</strong> Real Madrid v Maccabi Tel Aviv at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/real-madrid-maccabi-tel-aviv-israeli-fans-meeting-point-sol" className="text-gold underline">
+            Maccabi Tel Aviv fans: Real Madrid v Maccabi, Thu 21 January near Sol
+          </Link>
         </p>
       </DateBound>
       {/* Real Madrid v Olympiacos, EuroLeague R21: E2026 game 210, localDate 2027-01-07T20:45:00, confirmedDate/confirmedHour true, MOVISTAR ARENA (re-checked 17 Dec 2026 10:33). Article 17 Dec 2026 (T-21), visiting Olympiacos fans. */}
       <DateBound throughYmd="2027-01-07">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 7 January 2027:</strong> Real Madrid v Olympiacos at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/real-madrid-olympiacos-discover-euroleague-first-time-sol" className="text-gold underline">
+            Discover the EuroLeague with Real Madrid v Olympiacos
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" className="text-gold underline">
             Olympiacos fans in Madrid: meeting point near Sol
           </Link>

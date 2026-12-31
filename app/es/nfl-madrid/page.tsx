@@ -252,6 +252,10 @@ export default function NflMadridPageEs() {
               NFL semana 17 para aficionados al fútbol: domingo 3 de enero
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-17-ver-partidos-solo-fin-de-semana-sol" className="text-cream underline">
+              ¿Ves solo la semana 17 de la NFL? Sábado y domingo junto a Sol
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-cream underline">
               NFL dom 3 ene: guía para amigos de distintos equipos
             </Link>

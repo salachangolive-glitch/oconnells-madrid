@@ -59,6 +59,7 @@ export const REAL_MADRID_OLYMPIACOS_WATCH_LIVE_SOL_WITHOUT_TICKET: MatchArticleD
       dir: "Get directions (Google Maps)",
       more: "More Real Madrid v Olympiacos guides",
       links: [
+        { href: "/news/real-madrid-olympiacos-discover-euroleague-first-time-sol", label: "Discover the EuroLeague with Real Madrid v Olympiacos" },
         { href: "/news/real-madrid-olympiacos-split-group-greek-fans-sol", label: "Olympiacos fans with and without tickets: a plan for your whole group" },
         { href: "/news/real-madrid-olympiacos-fans-meeting-point-sol", label: "Olympiacos & Real Madrid fans' meeting point near Sol (Thu 7 Jan)" },
         { href: "/news/real-madrid-olympiacos-pre-game-sol-thursday", label: "Pre-game near Sol on Thursday 7 January" },
@@ -111,6 +112,7 @@ export const REAL_MADRID_OLYMPIACOS_WATCH_LIVE_SOL_WITHOUT_TICKET: MatchArticleD
       dir: "Cómo llegar (Google Maps)",
       more: "Más guías del Real Madrid–Olympiacos",
       links: [
+        { href: "/es/noticias/real-madrid-olympiacos-descubre-euroliga-primera-vez-sol", label: "Descubre la Euroliga con el Real Madrid–Olympiacos" },
         { href: "/es/noticias/real-madrid-olympiacos-grupo-dividido-aficion-griega-sol", label: "Afición del Olympiacos con y sin entrada: un plan para todo el grupo" },
         { href: "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol", label: "Punto de encuentro junto a Sol: Real Madrid–Olympiacos (jue 7 ene)" },
         { href: "/es/noticias/real-madrid-olympiacos-previa-jueves-sol", label: "Previa en Sol el jueves 7 de enero" },

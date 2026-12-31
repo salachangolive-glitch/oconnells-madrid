@@ -66,6 +66,7 @@ export const RM_LAGUNA_TENERIFE_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-laguna-tenerife-new-year-saturday-arrival-plan-sol", label: "Real Madrid v Laguna Tenerife: what time to arrive on Saturday 2 January" },
         { href: "/news/real-madrid-laguna-tenerife-watch-tactics-quarter-by-quarter-sol", label: "Real Madrid v Laguna Tenerife: the tactics to watch for" },
         { href: "/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol", label: "Discover Liga Endesa: Real Madrid v Laguna Tenerife" },
         { href: "/news/laguna-tenerife-fans-madrid-real-madrid-acb-sol", label: "Laguna Tenerife fans in Madrid: Sat 2 Jan near Sol" },
@@ -127,6 +128,7 @@ export const RM_LAGUNA_TENERIFE_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-plan-sabado-noche-ano-nuevo-sol", label: "Real Madrid–Laguna Tenerife: a qué hora llegar el sábado 2 de enero" },
         { href: "/es/noticias/real-madrid-laguna-tenerife-tactica-cuarto-a-cuarto-sol", label: "Real Madrid–Laguna Tenerife: la táctica en la que fijarse" },
         { href: "/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol", label: "Descubre la Liga Endesa: Real Madrid–Laguna Tenerife" },
         { href: "/es/noticias/aficion-laguna-tenerife-madrid-real-madrid-acb-sol", label: "Afición del Laguna Tenerife en Madrid: sáb 2 ene junto a Sol" },

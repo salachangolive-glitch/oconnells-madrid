@@ -66,6 +66,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_WATCH_TACTICS_QUARTER_BY_QUARTER_SOL: M
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-laguna-tenerife-new-year-saturday-arrival-plan-sol", label: "Real Madrid v Laguna Tenerife: what time to arrive on Saturday 2 January" },
         {
           "href": "/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol",
           "label": "Discover Liga Endesa: Real Madrid v Laguna Tenerife"
@@ -146,6 +147,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_WATCH_TACTICS_QUARTER_BY_QUARTER_SOL: M
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-plan-sabado-noche-ano-nuevo-sol", label: "Real Madrid–Laguna Tenerife: a qué hora llegar el sábado 2 de enero" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol",
           "label": "Descubre la Liga Endesa: Real Madrid–Laguna Tenerife"
