@@ -60,6 +60,7 @@ export const NFL_WEEK_17_WATCHING_SOLO_WEEKEND_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/nfl-week-17-division-rivalries-weekend-sol", label: "NFL Week 17: the division rivalries to follow this weekend" },
         {
           "href": "/news/nfl-week-17-saturday-night-full-schedule-sol",
           "label": "NFL Week 17: Saturday night and full schedule"
@@ -134,6 +135,7 @@ export const NFL_WEEK_17_WATCHING_SOLO_WEEKEND_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/nfl-semana-17-rivalidades-division-fin-de-semana-sol", label: "NFL semana 17: las rivalidades de división de este fin de semana" },
         {
           "href": "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol",
           "label": "NFL semana 17: sábado por la noche y horarios completos"

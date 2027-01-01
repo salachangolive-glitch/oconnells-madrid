@@ -68,6 +68,7 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More NFL Week 17 near Sol",
       links: [
+        { href: "/news/nfl-week-17-division-rivalries-weekend-sol", label: "NFL Week 17: the division rivalries to follow this weekend" },
         { href: "/news/nfl-week-17-sunday-for-football-fans-sol", label: "NFL Week 17 for football fans: Sunday 3 January" },
         { href: "/news/nfl-week-17-sunday-mixed-fans-groups-sol", label: "NFL Sun 3 Jan: guide for friends supporting different teams" },
         { href: "/news/nfl-week-17-saturday-night-full-schedule-sol", label: "NFL Week 17 full confirmed schedule & Sat 2 Jan night near Sol" },
@@ -126,6 +127,7 @@ export const NFL_WEEK17_EARLY_SUNDAY_19H: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más sobre la NFL semana 17 en Sol",
       links: [
+        { href: "/es/noticias/nfl-semana-17-rivalidades-division-fin-de-semana-sol", label: "NFL semana 17: las rivalidades de división de este fin de semana" },
         { href: "/es/noticias/nfl-semana-17-domingo-para-aficionados-al-futbol-sol", label: "NFL semana 17 para aficionados al fútbol: domingo 3 de enero" },
         { href: "/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol", label: "NFL dom 3 ene: guía para amigos de distintos equipos" },
         { href: "/es/noticias/nfl-semana-17-sabado-noche-horarios-sol", label: "NFL semana 17: horarios confirmados y noche del sáb 2 ene en Sol" },

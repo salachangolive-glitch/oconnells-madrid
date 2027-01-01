@@ -60,6 +60,7 @@ export const LAGUNA_TENERIFE_FANS_MADRID_REAL_MADRID_ACB_SOL: MatchArticleData =
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-laguna-tenerife-english-spanish-basketball-language-exchange-sol", label: "Real Madrid v Laguna Tenerife: practise English and Spanish while you watch" },
         { href: "/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol", label: "Discover Liga Endesa: Real Madrid v Laguna Tenerife" },
         {
           "href": "/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol",
@@ -127,6 +128,7 @@ export const LAGUNA_TENERIFE_FANS_MADRID_REAL_MADRID_ACB_SOL: MatchArticleData =
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-intercambio-idiomas-vocabulario-baloncesto-sol", label: "Real Madrid–Laguna Tenerife: practica inglés y español viendo el partido" },
         { href: "/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol", label: "Descubre la Liga Endesa: Real Madrid–Laguna Tenerife" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol",

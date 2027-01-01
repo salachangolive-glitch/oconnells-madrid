@@ -255,6 +255,10 @@ export default function NflMadridPage() {
               Watching NFL Week 17 on your own? Saturday and Sunday near Sol
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-division-rivalries-weekend-sol" className="text-cream underline">
+              NFL Week 17: the division rivalries to follow this weekend
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-cream underline">
               NFL Sun 3 Jan: guide for friends supporting different teams
             </Link>

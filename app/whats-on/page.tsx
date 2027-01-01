@@ -369,6 +369,10 @@ export default function WhatsOnPage() {
             Watching NFL Week 17 on your own? Saturday and Sunday near Sol
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-division-rivalries-weekend-sol" className="text-gold underline">
+            NFL Week 17: the division rivalries to follow this weekend
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-gold underline">
             NFL Sun 3 Jan: guide for friends supporting different teams
           </Link>
@@ -521,6 +525,10 @@ export default function WhatsOnPage() {
             Real Madrid v Laguna Tenerife: what time to arrive on Saturday 2 January
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-laguna-tenerife-english-spanish-basketball-language-exchange-sol" className="text-gold underline">
+            Real Madrid v Laguna Tenerife: practise English and Spanish while you watch
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol" className="text-gold underline">
             Discover Liga Endesa: Real Madrid v Laguna Tenerife
           </Link>
@@ -552,6 +560,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/bordeaux-munster-champions-cup-sunday-rugby-scoring-guide-sol" className="text-gold underline">
             Bordeaux v Munster on Sunday: a guide to understanding rugby
+          </Link>
+          {" · "}
+          <Link href="/news/glasgow-leicester-champions-cup-scottish-english-rugby-fans-sol" className="text-gold underline">
+            Glasgow v Leicester: Scottish and English rugby fans, Friday 8 January
           </Link>
           {" · "}
           <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" className="text-gold underline">
@@ -601,6 +613,10 @@ export default function WhatsOnPage() {
             Turkish fans living in Madrid: Real Madrid v Anadolu Efes, Thu 14 Jan
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-anadolu-efes-basketball-positions-guide-sol" className="text-gold underline">
+            Real Madrid v Anadolu Efes: a guide to basketball positions
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-anadolu-efes-fans-meeting-point-sol" className="text-gold underline">
             Anadolu Efes fans in Madrid: meeting point near Sol
           </Link>
@@ -642,6 +658,10 @@ export default function WhatsOnPage() {
           <strong className="text-cream">EuroLeague, Thursday 7 January 2027:</strong> Real Madrid v Olympiacos at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
           <Link href="/news/real-madrid-olympiacos-discover-euroleague-first-time-sol" className="text-gold underline">
             Discover the EuroLeague with Real Madrid v Olympiacos
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-after-work-colleagues-thursday-sol" className="text-gold underline">
+            Real Madrid v Olympiacos: a Thursday evening with work colleagues
           </Link>
           {" · "}
           <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" className="text-gold underline">

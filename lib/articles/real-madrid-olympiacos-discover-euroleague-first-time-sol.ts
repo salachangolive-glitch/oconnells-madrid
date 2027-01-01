@@ -64,6 +64,7 @@ export const REAL_MADRID_OLYMPIACOS_DISCOVER_EUROLEAGUE_FIRST_TIME_SOL: MatchArt
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-olympiacos-after-work-colleagues-thursday-sol", label: "Real Madrid v Olympiacos: a Thursday evening with work colleagues" },
         {
           "href": "/news/real-madrid-olympiacos-fans-meeting-point-sol",
           "label": "Olympiacos fans in Madrid: meeting point near Sol"
@@ -138,6 +139,7 @@ export const REAL_MADRID_OLYMPIACOS_DISCOVER_EUROLEAGUE_FIRST_TIME_SOL: MatchArt
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-olympiacos-jueves-companeros-trabajo-sol", label: "Real Madrid–Olympiacos: un jueves con compañeros de trabajo" },
         {
           "href": "/es/noticias/real-madrid-olympiacos-punto-encuentro-sol",
           "label": "Afición del Olympiacos en Madrid: punto de encuentro junto a Sol"

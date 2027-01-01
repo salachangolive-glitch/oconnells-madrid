@@ -62,6 +62,7 @@ export const REAL_MADRID_ANADOLU_EFES_TURKISH_RESIDENTS_STUDENTS_SOL: MatchArtic
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-anadolu-efes-basketball-positions-guide-sol", label: "Real Madrid v Anadolu Efes: a guide to basketball positions" },
         { href: "/news/anadolu-efes-travelling-fans-madrid-trip-checklist-sol", label: "Travelling from Türkiye for Real Madrid v Anadolu Efes: trip checklist" },
         {
           "href": "/news/real-madrid-anadolu-efes-fans-meeting-point-sol",
@@ -135,6 +136,7 @@ export const REAL_MADRID_ANADOLU_EFES_TURKISH_RESIDENTS_STUDENTS_SOL: MatchArtic
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-anadolu-efes-guia-posiciones-baloncesto-sol", label: "Real Madrid–Anadolu Efes: guía de las posiciones del baloncesto" },
         { href: "/es/noticias/aficion-anadolu-efes-viaje-madrid-preparativos-sol", label: "De viaje desde Turquía para el Real Madrid–Anadolu Efes: preparativos" },
         {
           "href": "/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol",

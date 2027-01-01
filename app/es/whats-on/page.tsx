@@ -369,6 +369,10 @@ export default function EsWhatsOnPage() {
             ¿Ves solo la semana 17 de la NFL? Sábado y domingo junto a Sol
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-rivalidades-division-fin-de-semana-sol" className="text-gold underline">
+            NFL semana 17: las rivalidades de división de este fin de semana
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-gold underline">
             NFL dom 3 ene: guía para amigos de distintos equipos
           </Link>
@@ -521,6 +525,10 @@ export default function EsWhatsOnPage() {
             Real Madrid–Laguna Tenerife: a qué hora llegar el sábado 2 de enero
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-intercambio-idiomas-vocabulario-baloncesto-sol" className="text-gold underline">
+            Real Madrid–Laguna Tenerife: practica inglés y español viendo el partido
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol" className="text-gold underline">
             Descubre la Liga Endesa: Real Madrid–Laguna Tenerife
           </Link>
@@ -552,6 +560,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/bordeaux-munster-champions-cup-domingo-entender-rugby-sol" className="text-gold underline">
             Bordeaux–Munster del domingo: guía para entender el rugby
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/glasgow-leicester-champions-cup-aficion-escocesa-inglesa-rugby-sol" className="text-gold underline">
+            Glasgow–Leicester: afición escocesa e inglesa de rugby, viernes 8 de enero
           </Link>
           {" · "}
           <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" className="text-gold underline">
@@ -601,6 +613,10 @@ export default function EsWhatsOnPage() {
             Aficionados turcos en Madrid: Real Madrid–Anadolu Efes, jue 14 ene
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-anadolu-efes-guia-posiciones-baloncesto-sol" className="text-gold underline">
+            Real Madrid–Anadolu Efes: guía de las posiciones del baloncesto
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-anadolu-efes-punto-encuentro-sol" className="text-gold underline">
             Afición del Anadolu Efes en Madrid: punto de encuentro en Sol
           </Link>
@@ -642,6 +658,10 @@ export default function EsWhatsOnPage() {
           <strong className="text-cream">Euroliga, jueves 7 de enero de 2027:</strong> Real Madrid–Olympiacos a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
           <Link href="/es/noticias/real-madrid-olympiacos-descubre-euroliga-primera-vez-sol" className="text-gold underline">
             Descubre la Euroliga con el Real Madrid–Olympiacos
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-jueves-companeros-trabajo-sol" className="text-gold underline">
+            Real Madrid–Olympiacos: un jueves con compañeros de trabajo
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" className="text-gold underline">

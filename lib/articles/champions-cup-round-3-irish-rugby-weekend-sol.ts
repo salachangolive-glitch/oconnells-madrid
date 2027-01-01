@@ -65,6 +65,7 @@ export const CHAMPIONS_CUP_ROUND3_IRISH_RUGBY_SOL: MatchArticleData = {
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/glasgow-leicester-champions-cup-scottish-english-rugby-fans-sol", label: "Glasgow v Leicester: Scottish and English rugby fans, Friday 8 January" },
         { href: "/news/real-madrid-girona-basketball-sunday-meeting-point-sol", label: "Real Madrid v Girona: Sunday 10 January at 19:00 near Sol" },
         { href: "/news/bordeaux-munster-champions-cup-sunday-rugby-scoring-guide-sol", label: "Bordeaux v Munster on Sunday: a guide to understanding rugby" },
         { href: "/news/champions-cup-round-3-french-clubs-pau-toulouse-bordeaux-sol", label: "Pau, Toulouse and Bordeaux: Champions Cup 9–10 January" },
@@ -131,6 +132,7 @@ export const CHAMPIONS_CUP_ROUND3_IRISH_RUGBY_SOL: MatchArticleData = {
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/glasgow-leicester-champions-cup-aficion-escocesa-inglesa-rugby-sol", label: "Glasgow–Leicester: afición escocesa e inglesa de rugby, viernes 8 de enero" },
         { href: "/es/noticias/real-madrid-girona-baloncesto-punto-encuentro-domingo-sol", label: "Real Madrid–Girona: domingo 10 de enero a las 19:00 junto a Sol" },
         { href: "/es/noticias/bordeaux-munster-champions-cup-domingo-entender-rugby-sol", label: "Bordeaux–Munster del domingo: guía para entender el rugby" },
         { href: "/es/noticias/champions-cup-jornada-3-clubes-franceses-pau-toulouse-bordeaux-sol", label: "Pau, Toulouse y Bordeaux: Champions Cup 9–10 de enero" },

@@ -64,6 +64,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_NEW_YEAR_SATURDAY_ARRIVAL_PLAN_SOL: Mat
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-laguna-tenerife-english-spanish-basketball-language-exchange-sol", label: "Real Madrid v Laguna Tenerife: practise English and Spanish while you watch" },
         {
           "href": "/news/real-madrid-laguna-tenerife-basketball-meeting-point-sol",
           "label": "Real Madrid v Laguna Tenerife: fans' meeting point"
@@ -138,6 +139,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_NEW_YEAR_SATURDAY_ARRIVAL_PLAN_SOL: Mat
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-intercambio-idiomas-vocabulario-baloncesto-sol", label: "Real Madrid–Laguna Tenerife: practica inglés y español viendo el partido" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-punto-encuentro-sol",
           "label": "Real Madrid–Laguna Tenerife: punto de encuentro de aficionados"

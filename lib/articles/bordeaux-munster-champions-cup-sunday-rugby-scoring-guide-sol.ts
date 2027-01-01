@@ -69,6 +69,7 @@ export const BORDEAUX_MUNSTER_CHAMPIONS_CUP_SUNDAY_RUGBY_SCORING_GUIDE_SOL: Matc
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/glasgow-leicester-champions-cup-scottish-english-rugby-fans-sol", label: "Glasgow v Leicester: Scottish and English rugby fans, Friday 8 January" },
         {
           "href": "/news/champions-cup-round-3-irish-rugby-weekend-sol",
           "label": "Champions Cup round 3: Irish rugby weekend"
@@ -144,6 +145,7 @@ export const BORDEAUX_MUNSTER_CHAMPIONS_CUP_SUNDAY_RUGBY_SCORING_GUIDE_SOL: Matc
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/glasgow-leicester-champions-cup-aficion-escocesa-inglesa-rugby-sol", label: "Glasgow–Leicester: afición escocesa e inglesa de rugby, viernes 8 de enero" },
         {
           "href": "/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol",
           "label": "Champions Cup jornada 3: fin de semana de rugby irlandés"
