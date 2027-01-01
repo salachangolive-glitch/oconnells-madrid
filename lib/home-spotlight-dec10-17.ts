@@ -141,14 +141,14 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     throughYmd: "2027-01-01",
     fromYmd: "2026-12-31",
     en: {
-      line: "Fri 1 Jan · NFL from 02:15 & Premier Leeds–Everton 21:00 — New Year weekend on our screens",
+      line: "Fri 1 Jan · Premier Leeds–Everton 21:00 tonight; LaLiga, Premier & NFL through Sun 3 Jan",
       href: "/whats-on",
-      label: "New Year weekend fixtures",
+      label: "Leeds–Everton tonight & weekend fixtures",
     },
     es: {
-      line: "Vie 1 ene · NFL desde 02:15 y Premier Leeds–Everton 21:00 — fin de año en nuestras pantallas",
+      line: "Vie 1 ene · Premier Leeds–Everton 21:00 esta noche; LaLiga, Premier y NFL hasta dom 3 ene",
       href: "/es/whats-on",
-      label: "Partidos de Año Nuevo",
+      label: "Leeds–Everton esta noche y fin de semana",
     },
   },
 ];
