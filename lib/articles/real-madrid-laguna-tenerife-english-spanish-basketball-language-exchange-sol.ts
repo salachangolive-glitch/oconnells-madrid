@@ -67,6 +67,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_ENGLISH_SPANISH_BASKETBALL_LANGUAGE_EXC
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-laguna-tenerife-tonight-spontaneous-saturday-visitors-sol", label: "Tonight near Sol: a spontaneous plan for Real Madrid v Laguna Tenerife" },
         {
           "href": "/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol",
           "label": "Discover Liga Endesa with Real Madrid v Laguna Tenerife"
@@ -144,6 +145,7 @@ export const REAL_MADRID_LAGUNA_TENERIFE_ENGLISH_SPANISH_BASKETBALL_LANGUAGE_EXC
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-laguna-tenerife-hoy-plan-improvisado-sabado-visitantes-sol", label: "Hoy junto a Sol: plan improvisado para el Real Madrid–Laguna Tenerife" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol",
           "label": "Descubre la Liga Endesa con el Real Madrid–Laguna Tenerife"

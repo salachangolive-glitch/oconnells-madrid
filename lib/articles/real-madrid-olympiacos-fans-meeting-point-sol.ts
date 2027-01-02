@@ -96,6 +96,7 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Get directions (Google Maps)",
       more: "More from O'Connell St",
       links: [
+        { href: "/news/real-madrid-olympiacos-understanding-basketball-statistics-sol", label: "Real Madrid v Olympiacos: understanding the basketball statistics" },
         { href: "/news/real-madrid-maccabi-tel-aviv-israeli-fans-meeting-point-sol", label: "Maccabi Tel Aviv fans: Real Madrid v Maccabi, Thu 21 January near Sol" },
         { href: "/news/real-madrid-olympiacos-discover-euroleague-first-time-sol", label: "Discover the EuroLeague with Real Madrid v Olympiacos" },
         { href: "/news/real-madrid-olympiacos-greek-residents-madrid-sol", label: "Greek residents in Madrid: Real Madrid v Olympiacos, 7 January" },
@@ -182,6 +183,7 @@ export const RM_OLYMPIACOS_FANS_MEETING_POINT: MatchArticleData = {
       dir: "Cómo llegar (Google Maps)",
       more: "Más de O'Connell St",
       links: [
+        { href: "/es/noticias/real-madrid-olympiacos-entender-estadisticas-baloncesto-sol", label: "Real Madrid–Olympiacos: cómo entender las estadísticas" },
         { href: "/es/noticias/real-madrid-maccabi-tel-aviv-aficion-israeli-punto-encuentro-sol", label: "Afición del Maccabi Tel Aviv: Real Madrid–Maccabi, jueves 21 de enero junto a Sol" },
         { href: "/es/noticias/real-madrid-olympiacos-descubre-euroliga-primera-vez-sol", label: "Descubre la Euroliga con el Real Madrid–Olympiacos" },
         { href: "/es/noticias/real-madrid-olympiacos-griegos-residentes-madrid-sol", label: "Residentes griegos en Madrid: Real Madrid–Olympiacos, 7 de enero" },

@@ -373,6 +373,10 @@ export default function EsWhatsOnPage() {
             NFL semana 17: las rivalidades de división de este fin de semana
           </Link>
           {" · "}
+          <Link href="/es/noticias/nfl-semana-17-domingo-defensa-equipos-especiales-guia-sol" className="text-gold underline">
+            NFL semana 17 el domingo: fíjate en la defensa y los equipos especiales
+          </Link>
+          {" · "}
           <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-gold underline">
             NFL dom 3 ene: guía para amigos de distintos equipos
           </Link>
@@ -529,6 +533,10 @@ export default function EsWhatsOnPage() {
             Real Madrid–Laguna Tenerife: practica inglés y español viendo el partido
           </Link>
           {" · "}
+          <Link href="/es/noticias/real-madrid-laguna-tenerife-hoy-plan-improvisado-sabado-visitantes-sol" className="text-gold underline">
+            Hoy junto a Sol: plan improvisado para el Real Madrid–Laguna Tenerife
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol" className="text-gold underline">
             Descubre la Liga Endesa: Real Madrid–Laguna Tenerife
           </Link>
@@ -566,6 +574,10 @@ export default function EsWhatsOnPage() {
             Glasgow–Leicester: afición escocesa e inglesa de rugby, viernes 8 de enero
           </Link>
           {" · "}
+          <Link href="/es/noticias/leinster-pau-champions-cup-sabado-meles-touches-rucks-sol" className="text-gold underline">
+            Leinster–Pau el sábado: cómo entender las melés, las touches y los rucks
+          </Link>
+          {" · "}
           <Link href="/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol" className="text-gold underline">
             Champions Cup 8–10 ene: fin de semana de rugby irlandés junto a Sol
           </Link>
@@ -579,6 +591,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-10">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa, domingo 10 de enero de 2027:</strong> Real Madrid–FIATC Girona a las 19:00 (Movistar Arena). Punto de encuentro para aficionados junto a Sol desde las 16:00 — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-girona-domingo-dos-deportes-rugby-baloncesto-sol" className="text-gold underline">
+            Domingo 10 de enero: rugby con Bordeaux–Munster y baloncesto con Real Madrid–Girona
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-girona-baloncesto-punto-encuentro-domingo-sol" className="text-gold underline">
             Real Madrid–Girona: domingo 10 de enero a las 19:00 junto a Sol
           </Link>
@@ -647,6 +663,10 @@ export default function EsWhatsOnPage() {
       <DateBound throughYmd="2027-01-21">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Euroliga, jueves 21 de enero de 2027:</strong> Real Madrid–Maccabi Tel Aviv a las 20:45 (Movistar Arena). Punto de encuentro junto a Sol desde las 18:00, antes del partido o para verlo con nosotros — en directo en nuestras pantallas.{" "}
+          <Link href="/es/noticias/real-madrid-maccabi-tel-aviv-primera-visita-madrid-visitantes-sol" className="text-gold underline">
+            ¿Primera vez en Madrid? Guía para visitantes del Real Madrid–Maccabi Tel Aviv junto a Sol
+          </Link>
+          {" · "}
           <Link href="/es/noticias/real-madrid-maccabi-tel-aviv-aficion-israeli-punto-encuentro-sol" className="text-gold underline">
             Afición del Maccabi Tel Aviv: Real Madrid–Maccabi, jueves 21 de enero junto a Sol
           </Link>
@@ -662,6 +682,10 @@ export default function EsWhatsOnPage() {
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-jueves-companeros-trabajo-sol" className="text-gold underline">
             Real Madrid–Olympiacos: un jueves con compañeros de trabajo
+          </Link>
+          {" · "}
+          <Link href="/es/noticias/real-madrid-olympiacos-entender-estadisticas-baloncesto-sol" className="text-gold underline">
+            Real Madrid–Olympiacos: cómo entender las estadísticas
           </Link>
           {" · "}
           <Link href="/es/noticias/real-madrid-olympiacos-punto-encuentro-sol" className="text-gold underline">

@@ -59,6 +59,7 @@ export const CHAMPIONS_CUP_ROUND_3_FRENCH_CLUBS_PAU_TOULOUSE_BORDEAUX_SOL: Match
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/leinster-pau-champions-cup-saturday-scrums-lineouts-rucks-sol", label: "Leinster v Pau on Saturday: understanding scrums, line-outs and rucks" },
         { href: "/news/bordeaux-munster-champions-cup-sunday-rugby-scoring-guide-sol", label: "Bordeaux v Munster on Sunday: a guide to understanding rugby" },
         {
           "href": "/news/champions-cup-round-3-irish-rugby-weekend-sol",
@@ -121,6 +122,7 @@ export const CHAMPIONS_CUP_ROUND_3_FRENCH_CLUBS_PAU_TOULOUSE_BORDEAUX_SOL: Match
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/leinster-pau-champions-cup-sabado-meles-touches-rucks-sol", label: "Leinster–Pau el sábado: cómo entender las melés, las touches y los rucks" },
         { href: "/es/noticias/bordeaux-munster-champions-cup-domingo-entender-rugby-sol", label: "Bordeaux–Munster del domingo: guía para entender el rugby" },
         {
           "href": "/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol",

@@ -62,6 +62,7 @@ export const REAL_MADRID_GIRONA_BASKETBALL_SUNDAY_MEETING_POINT_SOL: MatchArticl
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-girona-sunday-two-sports-rugby-then-basketball-sol", label: "Sunday 10 January: Bordeaux v Munster rugby, then Real Madrid v Girona basketball" },
         {
           "href": "/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol",
           "label": "Discover Liga Endesa near Sol"
@@ -130,6 +131,7 @@ export const REAL_MADRID_GIRONA_BASKETBALL_SUNDAY_MEETING_POINT_SOL: MatchArticl
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-girona-domingo-dos-deportes-rugby-baloncesto-sol", label: "Domingo 10 de enero: rugby con Bordeaux–Munster y baloncesto con Real Madrid–Girona" },
         {
           "href": "/es/noticias/real-madrid-laguna-tenerife-descubre-liga-endesa-sol",
           "label": "Descubre la Liga Endesa junto a Sol"

@@ -259,6 +259,10 @@ export default function NflMadridPage() {
               NFL Week 17: the division rivalries to follow this weekend
             </Link>
             {" · "}
+            <Link href="/news/nfl-week-17-sunday-defence-special-teams-watching-guide-sol" className="text-cream underline">
+              NFL Week 17 on Sunday: follow the defence and special teams
+            </Link>
+            {" · "}
             <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-cream underline">
               NFL Sun 3 Jan: guide for friends supporting different teams
             </Link>

@@ -60,6 +60,7 @@ export const REAL_MADRID_MACCABI_TEL_AVIV_ISRAELI_FANS_MEETING_POINT_SOL: MatchA
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-maccabi-tel-aviv-first-visit-madrid-israeli-visitors-sol", label: "First time in Madrid? A visitor's guide to Real Madrid v Maccabi Tel Aviv near Sol" },
         {
           "href": "/news/real-madrid-olympiacos-sol-to-arena-metro",
           "label": "EuroLeague nights: Sol to Movistar Arena by Metro"
@@ -126,6 +127,7 @@ export const REAL_MADRID_MACCABI_TEL_AVIV_ISRAELI_FANS_MEETING_POINT_SOL: MatchA
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-maccabi-tel-aviv-primera-visita-madrid-visitantes-sol", label: "¿Primera vez en Madrid? Guía para visitantes del Real Madrid–Maccabi Tel Aviv junto a Sol" },
         {
           "href": "/es/noticias/real-madrid-olympiacos-sol-a-movistar-arena-metro",
           "label": "Noches de Euroliga: de Sol al Movistar Arena en Metro"

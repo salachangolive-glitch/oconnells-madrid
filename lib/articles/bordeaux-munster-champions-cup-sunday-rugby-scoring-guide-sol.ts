@@ -69,6 +69,7 @@ export const BORDEAUX_MUNSTER_CHAMPIONS_CUP_SUNDAY_RUGBY_SCORING_GUIDE_SOL: Matc
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-girona-sunday-two-sports-rugby-then-basketball-sol", label: "Sunday 10 January: Bordeaux v Munster rugby, then Real Madrid v Girona basketball" },
         { href: "/news/glasgow-leicester-champions-cup-scottish-english-rugby-fans-sol", label: "Glasgow v Leicester: Scottish and English rugby fans, Friday 8 January" },
         {
           "href": "/news/champions-cup-round-3-irish-rugby-weekend-sol",
@@ -145,6 +146,7 @@ export const BORDEAUX_MUNSTER_CHAMPIONS_CUP_SUNDAY_RUGBY_SCORING_GUIDE_SOL: Matc
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-girona-domingo-dos-deportes-rugby-baloncesto-sol", label: "Domingo 10 de enero: rugby con Bordeaux–Munster y baloncesto con Real Madrid–Girona" },
         { href: "/es/noticias/glasgow-leicester-champions-cup-aficion-escocesa-inglesa-rugby-sol", label: "Glasgow–Leicester: afición escocesa e inglesa de rugby, viernes 8 de enero" },
         {
           "href": "/es/noticias/champions-cup-jornada-3-rugby-irlandes-sol",

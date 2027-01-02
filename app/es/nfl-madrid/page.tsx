@@ -260,6 +260,10 @@ export default function NflMadridPageEs() {
               NFL semana 17: las rivalidades de división de este fin de semana
             </Link>
             {" · "}
+            <Link href="/es/noticias/nfl-semana-17-domingo-defensa-equipos-especiales-guia-sol" className="text-cream underline">
+              NFL semana 17 el domingo: fíjate en la defensa y los equipos especiales
+            </Link>
+            {" · "}
             <Link href="/es/noticias/nfl-semana-17-domingo-grupos-distintos-equipos-sol" className="text-cream underline">
               NFL dom 3 ene: guía para amigos de distintos equipos
             </Link>

@@ -373,6 +373,10 @@ export default function WhatsOnPage() {
             NFL Week 17: the division rivalries to follow this weekend
           </Link>
           {" · "}
+          <Link href="/news/nfl-week-17-sunday-defence-special-teams-watching-guide-sol" className="text-gold underline">
+            NFL Week 17 on Sunday: follow the defence and special teams
+          </Link>
+          {" · "}
           <Link href="/news/nfl-week-17-sunday-mixed-fans-groups-sol" className="text-gold underline">
             NFL Sun 3 Jan: guide for friends supporting different teams
           </Link>
@@ -529,6 +533,10 @@ export default function WhatsOnPage() {
             Real Madrid v Laguna Tenerife: practise English and Spanish while you watch
           </Link>
           {" · "}
+          <Link href="/news/real-madrid-laguna-tenerife-tonight-spontaneous-saturday-visitors-sol" className="text-gold underline">
+            Tonight near Sol: a spontaneous plan for Real Madrid v Laguna Tenerife
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-laguna-tenerife-discover-liga-endesa-sol" className="text-gold underline">
             Discover Liga Endesa: Real Madrid v Laguna Tenerife
           </Link>
@@ -566,6 +574,10 @@ export default function WhatsOnPage() {
             Glasgow v Leicester: Scottish and English rugby fans, Friday 8 January
           </Link>
           {" · "}
+          <Link href="/news/leinster-pau-champions-cup-saturday-scrums-lineouts-rucks-sol" className="text-gold underline">
+            Leinster v Pau on Saturday: understanding scrums, line-outs and rucks
+          </Link>
+          {" · "}
           <Link href="/news/champions-cup-round-3-irish-rugby-weekend-sol" className="text-gold underline">
             Champions Cup 8–10 Jan: Irish rugby weekend near Sol
           </Link>
@@ -579,6 +591,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-10">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">Liga Endesa, Sunday 10 January 2027:</strong> Real Madrid v FIATC Girona at 19:00 (Movistar Arena). Fans&apos; meeting point near Sol from 16:00 — live on our screens.{" "}
+          <Link href="/news/real-madrid-girona-sunday-two-sports-rugby-then-basketball-sol" className="text-gold underline">
+            Sunday 10 January: Bordeaux v Munster rugby, then Real Madrid v Girona basketball
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-girona-basketball-sunday-meeting-point-sol" className="text-gold underline">
             Real Madrid v Girona: Sunday 10 January at 19:00 near Sol
           </Link>
@@ -647,6 +663,10 @@ export default function WhatsOnPage() {
       <DateBound throughYmd="2027-01-21">
         <p className="mb-6 text-sm text-cream-muted sm:text-base">
           <strong className="text-cream">EuroLeague, Thursday 21 January 2027:</strong> Real Madrid v Maccabi Tel Aviv at 20:45 (Movistar Arena). Fans&apos; meeting point near Sol from 18:00, before the game or to watch it with us — live on our screens.{" "}
+          <Link href="/news/real-madrid-maccabi-tel-aviv-first-visit-madrid-israeli-visitors-sol" className="text-gold underline">
+            First time in Madrid? A visitor&apos;s guide to Real Madrid v Maccabi Tel Aviv near Sol
+          </Link>
+          {" · "}
           <Link href="/news/real-madrid-maccabi-tel-aviv-israeli-fans-meeting-point-sol" className="text-gold underline">
             Maccabi Tel Aviv fans: Real Madrid v Maccabi, Thu 21 January near Sol
           </Link>
@@ -662,6 +682,10 @@ export default function WhatsOnPage() {
           {" · "}
           <Link href="/news/real-madrid-olympiacos-after-work-colleagues-thursday-sol" className="text-gold underline">
             Real Madrid v Olympiacos: a Thursday evening with work colleagues
+          </Link>
+          {" · "}
+          <Link href="/news/real-madrid-olympiacos-understanding-basketball-statistics-sol" className="text-gold underline">
+            Real Madrid v Olympiacos: understanding the basketball statistics
           </Link>
           {" · "}
           <Link href="/news/real-madrid-olympiacos-fans-meeting-point-sol" className="text-gold underline">

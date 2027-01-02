@@ -62,6 +62,7 @@ export const REAL_MADRID_OLYMPIACOS_AFTER_WORK_COLLEAGUES_THURSDAY_SOL: MatchArt
       "dir": "Get directions (Google Maps)",
       "more": "More from O'Connell St",
       "links": [
+        { href: "/news/real-madrid-olympiacos-understanding-basketball-statistics-sol", label: "Real Madrid v Olympiacos: understanding the basketball statistics" },
         {
           "href": "/news/real-madrid-olympiacos-pre-game-sol-thursday",
           "label": "Real Madrid v Olympiacos: Thursday before the game"
@@ -134,6 +135,7 @@ export const REAL_MADRID_OLYMPIACOS_AFTER_WORK_COLLEAGUES_THURSDAY_SOL: MatchArt
       "dir": "Cómo llegar (Google Maps)",
       "more": "Más de O'Connell St",
       "links": [
+        { href: "/es/noticias/real-madrid-olympiacos-entender-estadisticas-baloncesto-sol", label: "Real Madrid–Olympiacos: cómo entender las estadísticas" },
         {
           "href": "/es/noticias/real-madrid-olympiacos-previa-jueves-sol",
           "label": "Real Madrid–Olympiacos: el jueves antes del partido"
