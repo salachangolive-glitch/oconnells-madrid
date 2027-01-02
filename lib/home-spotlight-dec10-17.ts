@@ -138,17 +138,17 @@ export const HOME_SPOTLIGHT_ROWS: SpotlightRow[] = [
     },
   },
   {
-    throughYmd: "2027-01-01",
-    fromYmd: "2026-12-31",
+    throughYmd: "2027-01-03",
+    fromYmd: "2027-01-02",
     en: {
-      line: "Fri 1 Jan · Premier Leeds–Everton 21:00 tonight; LaLiga, Premier & NFL through Sun 3 Jan",
+      line: "Sat 2 – Sun 3 Jan · LaLiga & Premier from 16:00; Real Madrid–Laguna Tenerife Sat 21:00; NFL Week 17 Sunday",
       href: "/whats-on",
-      label: "Leeds–Everton tonight & weekend fixtures",
+      label: "New Year weekend fixtures",
     },
     es: {
-      line: "Vie 1 ene · Premier Leeds–Everton 21:00 esta noche; LaLiga, Premier y NFL hasta dom 3 ene",
+      line: "Sáb 2 – dom 3 ene · LaLiga y Premier desde 16:00; Real Madrid–Laguna Tenerife sáb 21:00; NFL semana 17 domingo",
       href: "/es/whats-on",
-      label: "Leeds–Everton esta noche y fin de semana",
+      label: "Partidos del fin de año",
     },
   },
 ];
