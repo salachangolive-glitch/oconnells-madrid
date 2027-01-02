@@ -1,0 +1,15 @@
+import { MatchNewsArticle } from "@/components/MatchNewsArticle";
+import { NFL_WEEK16_SATURDAY_ARRIVAL_PLAN_SOL } from "@/lib/articles/nfl-week-16-saturday-arrival-plan-sol";
+import { buildMetadata } from "@/lib/seo";
+
+const c = NFL_WEEK16_SATURDAY_ARRIVAL_PLAN_SOL.copy.es;
+
+export const metadata = buildMetadata({
+  title: c.title,
+  description: c.description,
+  path: NFL_WEEK16_SATURDAY_ARRIVAL_PLAN_SOL.paths.es,
+});
+
+export default function Page() {
+  return <MatchNewsArticle data={NFL_WEEK16_SATURDAY_ARRIVAL_PLAN_SOL} locale="es" />;
+}

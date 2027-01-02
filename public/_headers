@@ -1,0 +1,20 @@
+# Keep the Pages hostname non-indexable even when the production
+# build is indexable (NEXT_PUBLIC_FORCE_NOINDEX=false).
+# Host-scoped: does not apply to oconnellsmadrid.es or www.
+https://oconnells-madrid.pages.dev/*
+	X-Robots-Tag: noindex, nofollow
+
+https://:version.oconnells-madrid.pages.dev/*
+	X-Robots-Tag: noindex, nofollow
+
+/llms.txt
+	Content-Type: text/plain; charset=utf-8
+
+# Security headers (production + preview). CSP omitted: static Next export uses inline scripts;
+# tune at Cloudflare dashboard if needed without breaking GA4, Maps embeds, or Web3Forms.
+/*
+	Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+	X-Frame-Options: SAMEORIGIN
+	Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+	X-Content-Type-Options: nosniff
+	Referrer-Policy: strict-origin-when-cross-origin

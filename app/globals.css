@@ -57,3 +57,87 @@ a {
     transparent
   );
 }
+
+/* Agenda rows (components/AgendaClock.tsx): build-time default state.
+   The inline clock overrides it with !important rules from the real Madrid time. */
+[data-fx-off] {
+  display: none;
+}
+
+/* Date-bound highlights (lib/date-bound.ts): wrapper does not add a box.
+   [hidden] from the Madrid client clock must beat `display: contents`. */
+[data-date-bound] {
+  display: contents;
+}
+[data-date-bound][hidden],
+[data-through-ymd][hidden],
+[data-date-bound-wrap][hidden] {
+  display: none !important;
+}
+
+/* Agenda badges (components/FixtureList.tsx OnNowBadge): label as generated
+   content so the static HTML never contains it as text (bug 4 Nov 2026). */
+[data-fx-soon="en"]::after {
+  content: "Today";
+}
+[data-fx-soon="es"]::after {
+  content: "Hoy";
+}
+[data-fx-on="en"]::after {
+  content: "On now";
+}
+[data-fx-on="es"]::after {
+  content: "En juego";
+}
+
+/* Optional pub music toggle (owner via DG, 23 Dec 2026). Off by default; audio loads only on tap.
+   --pub-music-bottom is set by the component so it stays above the sticky CTA, the cookie banner and video controls. */
+.pub-music-toggle {
+  position: fixed;
+  right: max(12px, env(safe-area-inset-right, 0px));
+  bottom: var(--pub-music-bottom, calc(4.75rem + env(safe-area-inset-bottom, 0px)));
+  z-index: 45; /* above page content, below sticky CTA (50) and cookie banner (60) */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 36px;
+  padding: 0.35rem 0.75rem 0.35rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 55, 0.6);
+  background: #9B1C2E;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.35);
+  opacity: 0.94;
+  transition: bottom 0.15s ease, opacity 0.15s ease;
+}
+.pub-music-toggle:hover,
+.pub-music-toggle:focus-visible {
+  opacity: 1;
+  background: #B32438;
+}
+.pub-music-toggle:focus-visible {
+  outline: 2px solid #e8c66a;
+  outline-offset: 2px;
+}
+.pub-music-toggle__icon {
+  color: #FFFFFF;
+  flex: 0 0 auto;
+}
+.pub-music-toggle.is-playing {
+  background: #7F1625;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 900px) {
+  .pub-music-toggle {
+    right: 18px;
+    font-size: 0.82rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pub-music-toggle { transition: none; }
+}
